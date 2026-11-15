@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78673d47efa0424bb8eac86eb5b8c20f, type: 3}
+  m_Name: Jessica - Phone
+  m_EditorClassIdentifier: Assembly-CSharp::TechCeoDatingSim.DateScene.UI.PhoneContents
+  owner: Jessica
+  notifications:
+  - app: Messages
+    title: Hannah (Work)
+    text: She is going to cry. 30 candles!!
+    time: 8:47 PM
+    opens: Hannah (Work)
+  - app: Email
+    title: Sweet Crumbs Bakery
+    text: Your order is ready to collect
+    time: 8:40 PM
+    opens: Your order is ready to collect
+  - app: Instagram
+    title: yuki.kyoto
+    text: Konnichiwa, Jess! Obaachan says you never call :(
+    time: 8:20 PM
+    opens: yuki.kyoto
+  - app: Messages
+    title: Obaachan
+    text: I'll try! Summers at your house were the best
+    time: 7:15 PM
+    opens: Obaachan
+  - app: Calendar
+    title: Dinner date
+    text: In 30 min (7:30 PM)
+    time: 7:00 PM
+    opens: 
+  - app: Messages
+    title: Priya
+    text: Bring your permit, the new guy at the desk checks everything
+    time: Yesterday
+    opens: Priya
+  instagram:
+  - contact: yuki.kyoto
+    time: 8:20 PM
+    messages:
+    - fromHer: 0
+      text: Konnichiwa, Jess! Obaachan says you never call :(
+    - fromHer: 1
+      text: Konnichiwa! I called on Sunday, she forgot again
+    - fromHer: 0
+      text: Ha! Come this summer, we all miss you
+  - contact: bayarea.trails
+    time: Yesterday
+    messages:
+    - fromHer: 0
+      text: Mission Peak sunrise hike this Sunday, 6am. Who's in?
+    - fromHer: 1
+      text: Me!! Saving you a spot on the summit
+  - contact: brightside.media
+    time: Last week
+    messages:
+    - fromHer: 0
+      text: Congrats to the team on the campaign launch!
+  calendar:
+  - day: TODAY
+    time: 7:30 PM
+    title: Dinner date
+    place: The restaurant
+  - day: TOMORROW
+    time: 8:00 AM
+    title: Pick up the cake
+    place: Sweet Crumbs Bakery
+  - day: TOMORROW
+    time: 12:30 PM
+    title: Megan's surprise party
+    place: Office kitchen
+  - day: SAT
+    time: 10:00 AM
+    title: Range day - Priya
+    place: Bay Area Shooting Range
+  - day: SUN
+    time: 6:00 AM
+    title: Mission Peak hike
+    place: Fremont
+  - day: SUN
+    time: 5:00 PM
+    title: Video call Obaachan
+    place: Kyoto (10 AM Mon there)
+  - day: MON
+    time: 10:00 AM
+    title: Campaign review
+    place: Brightside Media
+  - day: MON 12 OCT
+    time: 9:00 AM
+    title: Marketing summit
+    place: London
+  contacts:
+  - name: Obaachan
+    detail: +81 75 555 0187
+  - name: Brightside Media
+    detail: +1 408 555 0100
+  - name: Dad
+    detail: +81 3 5555 0142
+  - name: Daniel
+    detail: +81 90 5555 0177
+  - name: Granddad (London)
+    detail: +44 20 7946 0555
+  - name: Hannah (Work)
+    detail: +1 408 555 0163
+  - name: Mum
+    detail: +81 3 5555 0142
+  - name: Oliver
+    detail: +81 90 5555 0188
+  - name: Priya
+    detail: +1 669 555 0121
+  - name: Sweet Crumbs Bakery
+    detail: +1 408 555 0190
+  notes:
+  - title: Megan's party
+    time: Today
+    body: 'Cake: Sweet Crumbs, pick up 8am
+
+      Candles x30
+
+      Card - get everyone to sign
+
+      Don''t tell Megan!!'
+  - title: Tonight
+    time: Today
+    body: 'Be yourself!
+
+      Don''t talk about work all night
+
+      Ask about his favourite food
+
+      Don''t mention range day yet lol'
+  - title: Obaachan
+    time: Monday
+    body: 'Call Obaachan Sunday 5pm (Mon 10am in Kyoto)
+
+      Send photos of the new apartment
+
+      Matcha she likes: Uji, from the shop on Valencia'
+  threads:
+  - contact: Hannah (Work)
+    time: 8:47 PM
+    messages:
+    - fromHer: 0
+      text: The package is ready for pickup. Don't tell her!
+    - fromHer: 1
+      text: My lips are sealed. I'll grab it before work tomorrow
+    - fromHer: 0
+      text: She is going to cry. 30 candles!!
+  - contact: Obaachan
+    time: 7:15 PM
+    messages:
+    - fromHer: 0
+      text: Did my letter arrive? I wrote it by hand, like the old days!
+    - fromHer: 1
+      text: It did! I keep it in my purse. Miss you so much
+    - fromHer: 0
+      text: Come to Kyoto this summer. Your old room at my house is waiting
+    - fromHer: 1
+      text: I'll try! Summers at your house were the best
+  - contact: Mum
+    time: 6:02 PM
+    messages:
+    - fromHer: 0
+      text: Have fun on your date tonight! Be nice!
+    - fromHer: 1
+      text: I'm always nice! Love you x
+    - fromHer: 0
+      text: Text us when you're home safe. Dad says hi
+  - contact: Priya
+    time: Yesterday
+    messages:
+    - fromHer: 0
+      text: Range day Saturday 10am? Loser buys brunch!
+    - fromHer: 1
+      text: You're on. I've been practising
+    - fromHer: 0
+      text: Bring your permit, the new guy at the desk checks everything
+  - contact: Dad
+    time: Tuesday
+    messages:
+    - fromHer: 0
+      text: How was London? Did you see Granddad?
+    - fromHer: 1
+      text: Yes! He still gives me pocket money like I'm ten. The pounds are still in my purse
+    - fromHer: 0
+      text: Ha! Typical. He misses you
+  - contact: Oliver
+    time: Sunday
+    messages:
+    - fromHer: 0
+      text: Are you coming home to Tokyo for New Year?
+    - fromHer: 1
+      text: Yes! Tell Daniel he owes me ramen
+  emails:
+  - from: Sweet Crumbs Bakery
+    subject: Your order is ready to collect
+    time: 8:40 PM
+    body: 'Hi Jessica,
+
+
+      Your order (1 x chocolate birthday cake, ''Happy 30th Megan!'') is ready to collect from 8am tomorrow.
+
+
+      Thanks,
+
+      Sweet Crumbs Bakery'
+  - from: Brightside Media
+    subject: Campaign review moved to Monday
+    time: Yesterday
+    body: 'Hi team,
+
+
+      The campaign review has moved to Monday at 10am. Please bring your latest ad ideas.
+
+
+      Thanks,
+
+      Brightside Media'
+  - from: Santa Clara County Sheriff
+    subject: Your CCW license renewal
+    time: Last week
+    body: 'Dear Jessica Brown,
+
+
+      This is a reminder that your concealed carry (CCW) license is valid until March 2028. No action is needed right now.
+
+
+      Santa Clara County Sheriff''s Office'
+  - from: SkyLine Airways
+    subject: 'Trip receipt: San Francisco - London'
+    time: Oct 2
+    body: 'Thank you for flying with us, Jessica.
+
+
+      SFO to London Heathrow, Oct 12
+
+      London Heathrow to SFO, Oct 19
+
+
+      Booked by: Brightside Media travel'
+  photos:
+  - caption: Range day with Priya - Saturday
+    image: {fileID: 2800000, guid: 6270b88b488838a4eb15b82eb74bfbe5, type: 3}
+    scene: 
+    colour: {r: 0.54901963, g: 0.54901963, b: 0.6, a: 1}
+  - caption: Mission Peak sunrise
+    image: {fileID: 2800000, guid: 842acee9e646b574998741a18382f937, type: 3}
+    scene: 
+    colour: {r: 0.4, g: 0.7019608, b: 0.6509804, a: 1}
+  - caption: Golden Gate Bridge
+    image: {fileID: 2800000, guid: c4100178001074641b7ff8d125f10b0b, type: 3}
+    scene: 
+    colour: {r: 0.8509804, g: 0.4509804, b: 0.30588236, a: 1}
+  - caption: Summers at Obaachan's house, Kyoto
+    image: {fileID: 2800000, guid: f2d8ce0599e3e364dbd3ce2e9905ca3a, type: 3}
+    scene: 
+    colour: {r: 0.7882353, g: 0.63529414, b: 0.47843137, a: 1}
+  - caption: Kyoto temples with Mum
+    image: {fileID: 2800000, guid: dbfc7106135257b4eb27926c2fa82f58, type: 3}
+    scene: 
+    colour: {r: 0.56078434, g: 0.7490196, b: 0.47843137, a: 1}
+  - caption: Home - Tokyo
+    image: {fileID: 2800000, guid: bb9a3c39475c6ae4e8521549a8c66c4f, type: 3}
+    scene: 
+    colour: {r: 0.22745098, g: 0.2, b: 0.4, a: 1}
+  - caption: Mum and Dad
+    image: {fileID: 0}
+    scene: parents
+    colour: {r: 0.72156864, g: 0.6, b: 0.52156866, a: 1}

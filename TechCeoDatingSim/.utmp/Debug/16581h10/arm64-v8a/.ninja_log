@@ -1,0 +1,10 @@
+# ninja log v5
+597	637	1794693476183268234	/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/build/intermediates/cxx/Debug/16581h10/obj/arm64-v8a/libgame.so	985b1bee4c8c9a33
+0	597	1794693476141915828	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	513bbc0c4f7e077c
+0	584	1794693476128906875	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8d0fc4215e5c0da
+1	576	1794693476121958064	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	c4515c483f1f62df
+0	554	1794693476100767839	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	2c75748281c7171b
+0	539	1794693476085310255	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	97e0acd04681907a
+1	514	1794693476059290932	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	97f151aec66f5c8d
+0	536	1794693476082148871	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	96d34511d43aad2d
+0	510	1794693476054691670	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	af6c501527939c13

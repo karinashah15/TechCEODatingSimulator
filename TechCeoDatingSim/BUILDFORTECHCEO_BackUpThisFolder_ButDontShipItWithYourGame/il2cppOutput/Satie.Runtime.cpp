@@ -1,0 +1,10856 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16;
+struct Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941;
+struct Dictionary_2_t36B17C1CDA9BE4EE8C94D25A0DC9A7F4C75D51D7;
+struct Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745;
+struct Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491;
+struct Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0;
+struct Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4;
+struct Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9;
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83;
+struct Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4;
+struct Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F;
+struct Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C;
+struct Dictionary_2_t5C32AF17A5801FB3109E5B0E622BA8402A04E08E;
+struct HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178;
+struct HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD;
+struct HashSet_1_t2E820DA94CC6D5A61CA29EBD9BE297C43D691C87;
+struct IEqualityComparer_1_tDBFC8496F14612776AF930DBF84AFE7D06D1F0E9;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct KeyCollection_tC30A34C7C1DC95C47BB40642942E47A258C237D7;
+struct KeyCollection_tF10B99F6E09082A28F0A88CEEFEE8EEC2974C5B1;
+struct KeyCollection_t6309DCCAC3A2694660E17DE21FBF3F9B12D315E5;
+struct KeyCollection_tEA365B33F7B44CDE4AEA948D7CAB8F5CD8FEE2EC;
+struct KeyCollection_tF7AFA52A5757ACA207D06FDC13F9A546812218C5;
+struct KeyCollection_t01FC78BD914B244A874585481788594050CFB0C9;
+struct KeyCollection_tC78C079422A1A521923655A578A8FA3FEC378771;
+struct KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342;
+struct KeyCollection_t0A57B2F148D43C374CEB66B1EE428EB77007DD59;
+struct List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E;
+struct ValueCollection_t6B65D4ABC76BD3E1FFE67DAAFDFDF01831574E67;
+struct ValueCollection_tA72BD7D724CE3349A8B73188A810631DD6C92C68;
+struct ValueCollection_tB6E4CD2F9F07ECB89C3299C8A6FAF954A457B73C;
+struct ValueCollection_t7E57C2FDF87082EBDB884EC17AE2432E757D1DD5;
+struct ValueCollection_t4E7EF5774A68759955CD67610D5747B19CCDC71D;
+struct ValueCollection_tE4D6820DD5D6F5D31083FC17D01659C4A3D4CF9E;
+struct ValueCollection_tA250E7D856E5178DDAACCBBCBBA2BC8EBC5A2EE1;
+struct ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76;
+struct ValueCollection_tD94AE4964757B84F9AA8AC824125DE34C1F0D7F1;
+struct EntryU5BU5D_tD06DE1CBA4FE2ED7832208E3F7D5916045FE4052;
+struct EntryU5BU5D_t2D773360023B366541A954D8D8740BA28904C9FE;
+struct EntryU5BU5D_tCF81E7655F9C24F9DF709EAB768687116B4C50CB;
+struct EntryU5BU5D_t5F1AEB8F057F28C9145A83304AABAB8A7E6E815A;
+struct EntryU5BU5D_t4F5292955149FF82364A2657E4ADCEE25CB89D13;
+struct EntryU5BU5D_tA9A659FED9E29E76D8ADF0DDC615958BFC417508;
+struct EntryU5BU5D_t7ED48D7F5F895684C377F90C33DDD1E0CCACDE61;
+struct EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7;
+struct EntryU5BU5D_tA477E34F31714BE344BB608D37F21ECF74AEF9BF;
+struct SlotU5BU5D_t8B8EE191EEC1575F1F0CAC91A208DBFDF2821D01;
+struct SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4;
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2;
+struct SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C;
+struct SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF;
+struct SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2;
+struct SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE;
+struct SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4;
+struct SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE;
+struct SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129;
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
+struct AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct Exception_t;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D;
+struct SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25;
+struct SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B;
+struct SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C;
+struct SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842;
+struct SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B;
+struct SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581;
+struct SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7;
+struct SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C;
+struct SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D;
+struct SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8;
+struct SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37;
+struct String_t;
+struct StringBuilder_t;
+struct TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E;
+struct PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimeObject_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral08922C2570408DB85168E1253D0675E36DC6D080;
+IL2CPP_EXTERN_C String_t* _stringLiteral20BB16108414FDECF9511CDC62D63B1AD3F65A31;
+IL2CPP_EXTERN_C String_t* _stringLiteral283044DA705B1425B9F6D27ABA386EBC2B935EA5;
+IL2CPP_EXTERN_C String_t* _stringLiteral32A027AD1BBB4FC939D6054E6F9A1BD0AFA4BF9D;
+IL2CPP_EXTERN_C String_t* _stringLiteral3631C14CE115338C878973BBB71BC8A463554102;
+IL2CPP_EXTERN_C String_t* _stringLiteral37C2E56EE258021601C2E66BEEC3EB41F2D3FDF1;
+IL2CPP_EXTERN_C String_t* _stringLiteral64D3D42D176F937B413AAF6BEA3515EF45B0C3E8;
+IL2CPP_EXTERN_C String_t* _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260;
+IL2CPP_EXTERN_C String_t* _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D;
+IL2CPP_EXTERN_C String_t* _stringLiteral7DAE4F58ECABD0DE9C0C05E88CD9EB93B587C8C9;
+IL2CPP_EXTERN_C String_t* _stringLiteral86FA0C1D4136790EF841B73FC293A7B6BFE9C2CE;
+IL2CPP_EXTERN_C String_t* _stringLiteral8BC6D3810B0F59724EA552917219AC092A6ACEE1;
+IL2CPP_EXTERN_C String_t* _stringLiteral8F0388CFB4D91C31A196B5C2324ED4E4198AFC1D;
+IL2CPP_EXTERN_C String_t* _stringLiteralA4D64851DECDA9A83548184BB91A722A1AFAA756;
+IL2CPP_EXTERN_C String_t* _stringLiteralA62DB32F09E7B8D89CAEA60E112028AC199A45BE;
+IL2CPP_EXTERN_C String_t* _stringLiteralAD16C42234012A22269943C3668EE041B0DF0590;
+IL2CPP_EXTERN_C String_t* _stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D;
+IL2CPP_EXTERN_C String_t* _stringLiteralB6AEA0E1C14F83A795D9998880B030CBF2D8172D;
+IL2CPP_EXTERN_C String_t* _stringLiteralC09B8805BDC7B8AA0BCCEAAA3B953527A54FA76C;
+IL2CPP_EXTERN_C String_t* _stringLiteralCB16C63A82974A0231DC688B70781F85752A7AB0;
+IL2CPP_EXTERN_C String_t* _stringLiteralCD8D10A43F599BB540F58A9504C29042454BF483;
+IL2CPP_EXTERN_C String_t* _stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08;
+IL2CPP_EXTERN_C String_t* _stringLiteralE66072CB700DC8779677C938F8038F237BFF6E31;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3E612A7042290396EA9D9BA1333D1D6E8D2B8E1;
+IL2CPP_EXTERN_C String_t* _stringLiteralFB858052FA1700FFBA90C297256E02B328E7BFFD;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m33E4D332840C8B440D851964EC1DA3691EAFC118_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m00D6D868F0770BBF0C19BAC1227F731D4B7DACBA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m33104C7845A73266AC6BCF16A3CC3E7866E8B969_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mBE06E3EDF7DCA89B978C192C8E03455D4358BFE2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mD19A272B7E29A5C74EE2B009A730A415B987C20E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mEA0A95436D96F894A932F060CE67A6F6A635B901_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m0DB1D62CA25E2F4D178C25B04BB75C7C2AACEB1E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m10271D99685FD68E35B93059D64EBE6B682CA0A9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m5F4E3CCFF05D9FC17FC446EF2498E9CB661A07F3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m8E03920BB8FE512DBBD5BD851171DAA9488ACD71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mAF22C7EEE7291D6105DF5BE9A731BCF8ABCE416F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mD3A85A2B819FF2FD658EF6F22DD61BCAAF503D4A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m39D852AABB589BB72647DC9458696BB4A06C3391_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m9A79C0507E5877F2A8A38E51C5C486DF7B88F8A5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mBD7F4AAF4E63CAAE52C89BD3A2C6FADEC6D74F71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0933BC50E883CDEF6FA83FE190DA37CCB2802142_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisSatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8_m2C04E57DCCA730A5AEA6EBB0F6F6C481063488B1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Remove_m97303C08928AB7A9364E7908F34670D92348D9DA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindObjectOfType_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mFDA0D604F7239642B39B6010674A936ADD544912_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SatieSession_MoveHost_m827C66CB8BDF3CF451CB7B6011CF31D1382AF6B7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4;
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2;
+struct SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C;
+struct SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF;
+struct SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2;
+struct SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE;
+struct SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4;
+struct SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE;
+struct SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_t7760CE15DD9B983A02928BD511A52151403B6975 
+{
+};
+struct Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tD06DE1CBA4FE2ED7832208E3F7D5916045FE4052* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tC30A34C7C1DC95C47BB40642942E47A258C237D7* ____keys;
+	ValueCollection_t6B65D4ABC76BD3E1FFE67DAAFDFDF01831574E67* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t2D773360023B366541A954D8D8740BA28904C9FE* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tF10B99F6E09082A28F0A88CEEFEE8EEC2974C5B1* ____keys;
+	ValueCollection_tA72BD7D724CE3349A8B73188A810631DD6C92C68* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tCF81E7655F9C24F9DF709EAB768687116B4C50CB* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t6309DCCAC3A2694660E17DE21FBF3F9B12D315E5* ____keys;
+	ValueCollection_tB6E4CD2F9F07ECB89C3299C8A6FAF954A457B73C* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t5F1AEB8F057F28C9145A83304AABAB8A7E6E815A* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tEA365B33F7B44CDE4AEA948D7CAB8F5CD8FEE2EC* ____keys;
+	ValueCollection_t7E57C2FDF87082EBDB884EC17AE2432E757D1DD5* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t4F5292955149FF82364A2657E4ADCEE25CB89D13* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tF7AFA52A5757ACA207D06FDC13F9A546812218C5* ____keys;
+	ValueCollection_t4E7EF5774A68759955CD67610D5747B19CCDC71D* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tA9A659FED9E29E76D8ADF0DDC615958BFC417508* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t01FC78BD914B244A874585481788594050CFB0C9* ____keys;
+	ValueCollection_tE4D6820DD5D6F5D31083FC17D01659C4A3D4CF9E* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t7ED48D7F5F895684C377F90C33DDD1E0CCACDE61* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_tC78C079422A1A521923655A578A8FA3FEC378771* ____keys;
+	ValueCollection_tA250E7D856E5178DDAACCBBCBBA2BC8EBC5A2EE1* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342* ____keys;
+	ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tA477E34F31714BE344BB608D37F21ECF74AEF9BF* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t0A57B2F148D43C374CEB66B1EE428EB77007DD59* ____keys;
+	ValueCollection_tD94AE4964757B84F9AA8AC824125DE34C1F0D7F1* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	SlotU5BU5D_t8B8EE191EEC1575F1F0CAC91A208DBFDF2821D01* ____slots;
+	int32_t ____count;
+	int32_t ____lastIndex;
+	int32_t ____freeList;
+	RuntimeObject* ____comparer;
+	int32_t ____version;
+	SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37* ____siInfo;
+};
+struct List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E  : public RuntimeObject
+{
+	SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D  : public RuntimeObject
+{
+	bool ____disposed;
+	int32_t ___HashSizeValue;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___HashValue;
+	int32_t ___State;
+};
+struct SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D  : public RuntimeObject
+{
+	int32_t ___source;
+	String_t* ___host;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___surfaces;
+};
+struct SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25  : public RuntimeObject
+{
+	int32_t ___source;
+	int32_t ___slot;
+};
+struct SatieCore_t94417B9B62898186CFC14B0362AD5FFE5C69DEB5  : public RuntimeObject
+{
+};
+struct SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842  : public RuntimeObject
+{
+	String_t* ___name;
+	SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* ___answers;
+};
+struct SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B  : public RuntimeObject
+{
+	String_t* ___id;
+	String_t* ___object;
+	bool ___hasPosition;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___position;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___sources;
+};
+struct SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581  : public RuntimeObject
+{
+	String_t* ___schema;
+	String_t* ___profile;
+	String_t* ___bundleSha256;
+	String_t* ___name;
+	int32_t ___abi;
+	int32_t ___sampleRate;
+	SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* ___sources;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___states;
+	SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* ___eventList;
+	SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* ___signalList;
+	SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* ___hostList;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___notRendered;
+};
+struct SatieNative_t8302E97CC4F064F06FF4BCB2C52581D075A06DC4  : public RuntimeObject
+{
+};
+struct SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C  : public RuntimeObject
+{
+	String_t* ___name;
+	float ___rest;
+	SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* ___bindings;
+};
+struct SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D  : public RuntimeObject
+{
+	int32_t ___index;
+	String_t* ___id;
+	String_t* ___kind;
+	String_t* ___host;
+	String_t* ___event;
+	bool ___atListener;
+	bool ___spatial;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct StringBuilder_t  : public RuntimeObject
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars;
+	StringBuilder_t* ___m_ChunkPrevious;
+	int32_t ___m_ChunkLength;
+	int32_t ___m_ChunkOffset;
+	int32_t ___m_MaxCapacity;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 
+{
+	String_t* ___key;
+	float ___value;
+};
+struct KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 
+{
+	String_t* ___key;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___value;
+};
+struct KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995 
+{
+	Il2CppSharedGenericObject* ___key;
+	float ___value;
+};
+struct KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826 
+{
+	Il2CppSharedGenericObject* ___key;
+	Il2CppSharedGenericObject* ___value;
+};
+typedef Il2CppFullySharedGenericStruct KeyValuePair_2_t28EF90BF7804CE5D7F99A364266351E7DC652669;
+struct Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 
+{
+	bool ___hasValue;
+	int64_t ___value;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9  : public HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D
+{
+};
+struct SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B 
+{
+	uint64_t ___frame;
+	uint32_t ___kind;
+	uint32_t ___source;
+	uint32_t ___slot;
+	uint32_t ___sequence;
+	float ___v0;
+	float ___v1;
+	float ___v2;
+	float ___v3;
+	float ___v4;
+	float ___v5;
+};
+struct SatieStats_tE95182638479195B02E190262D08B3B926680E6C 
+{
+	uint64_t ___frame;
+	uint32_t ___activeVoices;
+	uint32_t ___lateCommands;
+	uint32_t ___duplicateEvents;
+	uint32_t ___droppedVoices;
+	uint32_t ___clippedSamples;
+};
+struct SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E 
+{
+	uint32_t ___active;
+	uint32_t ___generation;
+	uint32_t ___source;
+	uint32_t ___flat;
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___reserved;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF 
+{
+	uint64_t ___m_value;
+};
+struct UIntPtr_t 
+{
+	void* ____pointer;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 
+{
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 ____current;
+	int32_t ____getEnumeratorRetType;
+};
+struct Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78 
+{
+	Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 ____current;
+	int32_t ____getEnumeratorRetType;
+};
+struct Enumerator_t6D114177953925A30B3B50ABF9F23B31C84431F1 
+{
+	Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995 ____current;
+	int32_t ____getEnumeratorRetType;
+};
+struct Enumerator_tF5CB4685E5CE314516C255FB297CA56E9D7408BD 
+{
+	Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826 ____current;
+	int32_t ____getEnumeratorRetType;
+};
+typedef Il2CppFullySharedGenericStruct Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AudioRolloffMode_tA944C7222A7D47A746407C74368B413CDA1B6B7B 
+{
+	int32_t ___value__;
+};
+struct AudioSourceCurveType_t64710ADB803BFCA09E5CC91AB49EAE15D4C708B7 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct PrimitiveType_t72F3E6BA10E41F934F63C4F6DF88388E57911C44 
+{
+	int32_t ___value__;
+};
+struct SatieOutput_t6B3D14F0E836A126B69C9D8859B455615F375667 
+{
+	int32_t ___value__;
+};
+struct SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7  : public RuntimeObject
+{
+	intptr_t ___runtime;
+	SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___manifest;
+	Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* ___events;
+	Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* ___signals;
+	Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* ___hosts;
+	Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* ___hostAt;
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___hostSurface;
+	Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* ___sourceAt;
+	Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* ___sequence;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___ears;
+	int64_t ___rendered;
+	int64_t ___lastFrame;
+	int32_t ___U3CRejectedU3Ek__BackingField;
+	Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 ___FrameOverride;
+	List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* ___Trace;
+	int32_t ___U3COutputRateU3Ek__BackingField;
+	bool ___U3CCanMonitorU3Ek__BackingField;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___scratch;
+	int32_t ___U3CVoiceSlotsU3Ek__BackingField;
+};
+struct StringComparison_tE14A55CCFA001A5AC85D754179BF2888F45CC94D 
+{
+	int32_t ___value__;
+};
+struct AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	String_t* ____paramName;
+};
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20  : public AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A
+{
+	PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E* ___m_PCMReaderCallback;
+	PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072* ___m_PCMSetPositionCallback;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+};
+struct AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35  : public AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941
+{
+};
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299  : public AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941
+{
+};
+struct SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* ___bundle;
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* ___manifestJson;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___listener;
+	float ___masterGain;
+	int32_t ___maxVoices;
+	int32_t ___output;
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___U3CSessionU3Ek__BackingField;
+	Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* ___bound;
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___warned;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___block;
+	bool ___live;
+	RuntimeObject* ___blockLock;
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___voiceNodes;
+	SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* ___voiceBlocks;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___ambientBlock;
+	SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___tableWork;
+	SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___tablePublished;
+	int64_t ___renderedBlocks;
+	int64_t ___ambientTaken;
+	int32_t ___blockFrames;
+	float ___nextBindTry;
+	int32_t ___bindTries;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___levelWork;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___levelHeld;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___trimDb;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___sentGain;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___muted;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___soloed;
+	SatieStats_tE95182638479195B02E190262D08B3B926680E6C ___statsPublished;
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* ___lastSignals;
+	String_t* ___lastState;
+	bool ___stateSet;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___Loaded;
+	int32_t ___U3CLoadsU3Ek__BackingField;
+};
+struct SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___manifest;
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___core;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___ears;
+	bool ___engineSpatializer;
+};
+struct SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___owner;
+	int32_t ___slot;
+	int64_t ___taken;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___mono;
+};
+struct List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E_StaticFields
+{
+	SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* ___s_emptyArray;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct UIntPtr_t_StaticFields
+{
+	uintptr_t ___Zero;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Exception_t_StaticFields
+{
+	RuntimeObject* ___s_EDILock;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields
+{
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___U3CInstanceU3Ek__BackingField;
+};
+struct SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields
+{
+	SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* ___U3CInstanceU3Ek__BackingField;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E m_Items[1];
+
+	inline SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* m_Items[1];
+
+	inline SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* m_Items[1];
+
+	inline SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* m_Items[1];
+
+	inline SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* m_Items[1];
+
+	inline SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* m_Items[1];
+
+	inline SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* m_Items[1];
+
+	inline SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* m_Items[1];
+
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) bool m_Items[1];
+
+	inline bool GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline bool* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, bool value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline bool GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline bool* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, bool value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* m_Items[1];
+
+	inline SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF  : public RuntimeArray
+{
+	ALIGN_FIELD (8) SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B m_Items[1];
+
+	inline SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m543A280CD3F7D7BB017BDEE2AAB95327542DD8A2_gshared (Dictionary_2_t36B17C1CDA9BE4EE8C94D25A0DC9A7F4C75D51D7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, Il2CppSharedGenericObject* ___0_key, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m2BB6CF3A683DE145DB22935870F3C63F3E8E3027_gshared (Dictionary_2_t36B17C1CDA9BE4EE8C94D25A0DC9A7F4C75D51D7* __this, int32_t ___0_key, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mB4991C0F4C2664AB3CB2584DEECF5BCE6AB7757D_inline (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Nullable_1_get_Value_mB475257F3012818AAA61B72B67DA701FACE716DC (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_inline (List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* __this, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsKey_m2719AC789D5D25B4A08674C479D2F2FA27319C77_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, Il2CppSharedGenericObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, Il2CppSharedGenericObject* ___0_key, Il2CppSharedGenericObject** ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Array_IndexOf_TisIl2CppSharedGenericObject_m76E18FF47A02779D14D7794DD3DCD9F59036D217_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605 (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, int32_t ___0_key, uint32_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, int32_t ___0_key, uint32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mE84CAE1C2C3C804992294A454700ECB3273CA55C_gshared (Dictionary_2_t36B17C1CDA9BE4EE8C94D25A0DC9A7F4C75D51D7* __this, int32_t ___0_key, Il2CppSharedGenericObject** ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Resources_Load_TisIl2CppSharedGenericObject_m15A7702F800FD0DA993507C33D68862214337C37_gshared (String_t* ___0_path, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* JsonUtility_FromJson_TisIl2CppSharedGenericObject_m4FD99228283D632E69F8A0B2E1EBED7287197604_gshared (String_t* ___0_json, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashSet_1_Clear_mCD863950F0D273BF34801FDD92CBEC230ECD5A6D_fshared (HashSet_1_t2E820DA94CC6D5A61CA29EBD9BE297C43D691C87* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t6D114177953925A30B3B50ABF9F23B31C84431F1 Dictionary_2_GetEnumerator_m69D19D011ED818784C6A66412FDB188A4764ADE4_gshared (Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m3D89F01AE65EC60062FFB578C0E771C098EF2CB7_fshared (Enumerator_tB3750C37D2E2D54A46142439AF83A76EC665D9B1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995 Enumerator_get_Current_m648171F35B36F2278484AA83A0EDE762D0A07076_gshared_inline (Enumerator_t6D114177953925A30B3B50ABF9F23B31C84431F1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m8A02D25505EBAF47665F8AC98A91DA6328D3A3F2_gshared_inline (KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float KeyValuePair_2_get_Value_mD83875D09A8D60EFE37692EBA25C8D11A977647B_gshared_inline (KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mCCEA1B7EBD629315CC08D067409E9A5BC0D8CA20_gshared (Enumerator_t6D114177953925A30B3B50ABF9F23B31C84431F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m708C423802D3924F562DFFFBD566AEE2FB5580E7_gshared (Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F* __this, Il2CppSharedGenericObject* ___0_key, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_m98DC42D06B629F990CF63FF99210FD84D0512ABC_gshared (Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F* __this, Il2CppSharedGenericObject* ___0_key, float* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m884D981DD9288E9F10D52CCF4F97D62691C58B00_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, Il2CppSharedGenericObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Object_FindObjectOfType_TisIl2CppSharedGenericObject_m524CF1756663DDC45F94A5F30CDCE4DE581FC7F8_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Add_m7BC8346BAB1CD540AAB8BF8A6471F9803B8E26B1_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tF5CB4685E5CE314516C255FB297CA56E9D7408BD Dictionary_2_GetEnumerator_m6936E0CC980D654F028D72ECA7D9E3021E7B2DD9_gshared (Dictionary_2_tB3BF685342B8A1AB5995EE46B7014CBC0B281D5C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826 Enumerator_get_Current_m07BBC92FACF2833ADF73017D627B6F818067DA01_gshared_inline (Enumerator_tF5CB4685E5CE314516C255FB297CA56E9D7408BD* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Value_mC4437F96887FBE0C954234394562430C0CE7747C_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m652AB26F17E6ECED100EADCA06D2352D6612B42B_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mA47B0C6000D01A481E9EA66B22479AF60343B563_gshared (Enumerator_tF5CB4685E5CE314516C255FB297CA56E9D7408BD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Remove_mDC3A8AE64AF65E6FBCBCE40C0B99182BAC550386_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashSet_1__ctor_m0823862A6DDE661D7383395095FB6E793F8C2162_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_mC8980E38EBD6ADDFD9A3F0228B269041D680FF19_gshared (Dictionary_2_t3B175F0E7D1C403B6B4C574B67C31A3A76376A9F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m32BDE8CD800098644DEF681FCA826722C2E06B50 (List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* __this, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Interlocked_Read_m5AE4A3AB140FB3DFDEA62768428A26C4062DEACF (int64_t* ___0_location, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_latency_frames_m56124CD2C7AC607FB5446EE3ED00ED8A23F5005D (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_m5F4E3CCFF05D9FC17FC446EF2498E9CB661A07F3 (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_mD3A85A2B819FF2FD658EF6F22DD61BCAAF503D4A (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m8E03920BB8FE512DBBD5BD851171DAA9488ACD71 (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m10271D99685FD68E35B93059D64EBE6B682CA0A9 (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m0DB1D62CA25E2F4D178C25B04BB75C7C2AACEB1E (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16*, const RuntimeMethod*))Dictionary_2__ctor_m543A280CD3F7D7BB017BDEE2AAB95327542DD8A2_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentNullException__ctor_m4A0936689D360EBC545690326B4DF187196BF2B9 (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_values, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_abi_version_m087B9264EE74A8D0700611146B1D12A61F1FA6E1 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_CanMonitor_m35C53E0C40A67FC1F5E37FCE5BB4DF3791B6D3BD_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SatieSession_Sha256_mB2E629C26EB21A665F075A5F44FCDF653FE2FDD1 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B (String_t* ___0_a, String_t* ___1_b, int32_t ___2_comparisonType, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uintptr_t UIntPtr_op_Explicit_mF1E7911DD5AC13B5E59EE8C7903469D12A3861E8 (uint64_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_create_m37B285ADD7C1601278CE5681590D3014DE36E93F (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bundle, uintptr_t ___1_size, uint32_t ___2_outputSampleRate, uint32_t ___3_maxVoices, int32_t* ___4_result, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_source_count_mB025DF59E774AA91E57359F3B7F8D6254FA65DD7 (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_OutputRate_mFE141A0771FD5A254F653D6DA998EB32F4654EE5_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_m39D852AABB589BB72647DC9458696BB4A06C3391 (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* __this, String_t* ___0_key, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491*, String_t*, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Dictionary_2_set_Item_mBD7F4AAF4E63CAAE52C89BD3A2C6FADEC6D74F71 (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* __this, String_t* ___0_key, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4*, String_t*, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Dictionary_2_set_Item_m9A79C0507E5877F2A8A38E51C5C486DF7B88F8A5 (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* __this, String_t* ___0_key, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0*, String_t*, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199 (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* __this, String_t* ___0_key, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745*, String_t*, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127 (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* __this, int32_t ___0_key, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16*, int32_t, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*, const RuntimeMethod*))Dictionary_2_set_Item_m2BB6CF3A683DE145DB22935870F3C63F3E8E3027_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* SHA256_Create_m41FBBA07C26677E1028E44E3530AC1BA17D26BBC (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5 (StringBuilder_t* __this, int32_t ___0_capacity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB (HashAlgorithm_t299ECE61BBF4582B1F75734D43A96DDEC9B2004D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buffer, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310 (uint8_t* __this, String_t* ___0_format, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mB4991C0F4C2664AB3CB2584DEECF5BCE6AB7757D_inline (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Nullable_1_get_Value_mB475257F3012818AAA61B72B67DA701FACE716DC (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t SatieSession_get_Frame_m78817BB22DC92F62092079C983042E79661BEDEF (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Math_Max_mD37411571F0547F04F280D5A8D1F044819AFA597 (int64_t ___0_val1, int64_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t SatieSession_Stamp_m1BCD4AE61FCD03FBE8223B9CADCFBFA20CA78B6F (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_enqueue_mB6E161F072CD5628BE5608FE14A1893763F625DD (intptr_t ___0_runtime, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B* ___1_command, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieSession_get_Rejected_mE8C508891137B35515196F8C5A952993B723EBD4_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_Rejected_m417ECBB15754AF2D6E2FF832928879F0A7365BFD_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_inline (List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* __this, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, uint32_t ___0_kind, int32_t ___1_source, int32_t ___2_slot, uint32_t ___3_seq, float ___4_v0, float ___5_v1, float ___6_v2, float ___7_v3, float ___8_v4, float ___9_v5, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_PublishDistance_m099C9EF088F49FCCBE40334AFC00158802FFD71A (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+inline bool Dictionary_2_ContainsKey_m33E4D332840C8B440D851964EC1DA3691EAFC118 (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0*, String_t*, const RuntimeMethod*))Dictionary_2_ContainsKey_m2719AC789D5D25B4A08674C479D2F2FA27319C77_gshared)(__this, ___0_key, method);
+}
+inline bool Dictionary_2_TryGetValue_mEA0A95436D96F894A932F060CE67A6F6A635B901 (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* __this, String_t* ___0_key, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0*, String_t*, SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_ToLowerInvariant_mBE32C93DE27C5353FEA3FA654FC1DDBE3D0EB0F2 (String_t* __this, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, String_t* ___0_key, String_t* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, String_t*, String_t*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline bool Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* __this, String_t* ___0_key, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4*, String_t*, SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA (float ___0_val1, float ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Math_Min_mE913811A2F7566294BF4649A434282634E7254B3 (float ___0_val1, float ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_levels_m591272F074144E92DACC76EDEBB38FD7F8522521 (intptr_t ___0_runtime, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_peaks, uint32_t ___2_capacity, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* __this, String_t* ___0_key, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745*, String_t*, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+inline int32_t Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_array, String_t* ___1_value, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*, String_t*, const RuntimeMethod*))Array_IndexOf_TisIl2CppSharedGenericObject_m76E18FF47A02779D14D7794DD3DCD9F59036D217_gshared)(___0_array, ___1_value, method);
+}
+inline bool Dictionary_2_TryGetValue_mBE06E3EDF7DCA89B978C192C8E03455D4358BFE2 (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* __this, String_t* ___0_key, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491*, String_t*, SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline bool Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, String_t* ___0_key, String_t** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, String_t*, String_t**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605 (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, int32_t ___0_key, uint32_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* __this, int32_t ___0_key, uint32_t ___1_value, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_m33104C7845A73266AC6BCF16A3CC3E7866E8B969 (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* __this, int32_t ___0_key, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16*, int32_t, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C**, const RuntimeMethod*))Dictionary_2_TryGetValue_mE84CAE1C2C3C804992294A454700ECB3273CA55C_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_render_m239E3977EF86D1BEFEE79D91EF164C757CA2EA3C (intptr_t ___0_runtime, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_stereo, uint32_t ___2_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Interlocked_Add_mA249C56CFA55BD18AB381A69C4138FF538A15EA1 (int64_t* ___0_location1, int64_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41 (RuntimeArray* ___0_sourceArray, int32_t ___1_sourceIndex, RuntimeArray* ___2_destinationArray, int32_t ___3_destinationIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_enable_objects_m768C21D78AA46CB35EA60F19AFE65B259C2F8284 (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_voice_capacity_mCAE011BEE1E8C7322FC8EF3480E31DCF73624584 (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_VoiceSlots_mC240378D9B49C3EE61818E5BDC30D9F6B6BA45B2_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_render_objects_mE54CBB2A2A94410029E8D3B7E1235B4C8997D3A2 (intptr_t ___0_runtime, uint32_t ___1_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_voice_block_mC5E84DE6A827ECB39592BDFE07CEBD25A5090D96 (intptr_t ___0_runtime, uint32_t ___1_slot, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Marshal_Copy_m4744F803E7E605726758725D11D157455BD43775 (intptr_t ___0_source, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_destination, int32_t ___2_startIndex, int32_t ___3_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_ambient_block_mB3A7BBDED6E0E6B6D2F21CE8CF402AF742A7C72B (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_voices_m19169BCE767192B052E03DF5D8B87F32FC131B5A (intptr_t ___0_runtime, SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___1_voices, uint32_t ___2_capacity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_stats_mD083CE9B0CD95AD3E768DEC4B137873B2A4357AF (intptr_t ___0_runtime, SatieStats_tE95182638479195B02E190262D08B3B926680E6C* ___1_stats, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieNative_satie_destroy_m1DB6463F97D3CE3D132A90596E683B007B038CDA (intptr_t ___0_runtime, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCoreBehaviour_Fire_m74BD78FDEF61963130292EF01AE544B64C038423 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_eventName, String_t* ___1_host, String_t* ___2_surface, bool ___3_hasPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___4_position, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_SetHostSurface_mAF2B867DEAA093204FBB70504E81FBFD53952A9D (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, String_t* ___1_surface, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_Signal_mC18E1BE5AE9C0E1629AA1E36BE85FEBD0EFF4F53 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_State_m2A3270C828C1B25113E52BCD54D26318A2D0E844 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Bind_m3007A3F4BFAFDCCD4BBD910CF8C265E8290139D8 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_host, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_target, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Unbind_mF5BBCD42867FC952DFB0516FD94A158941AE5232 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_host, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_TakeVoice_mDCF18FE98EA8332CE8EBD98C4624A27670B1D01F (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_slot, int64_t* ___1_taken, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___2_mono, int32_t ___3_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___0_array, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+inline TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2 (String_t* ___0_path, const RuntimeMethod* method)
+{
+	return ((  TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* (*) (String_t*, const RuntimeMethod*))Resources_Load_TisIl2CppSharedGenericObject_m15A7702F800FD0DA993507C33D68862214337C37_gshared)(___0_path, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+inline SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_target, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Instance_mCC758276ED198E28D0F4BABEB109EE60A08DA0D0_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* TextAsset_get_bytes_m244B31755642C9623B570FC96B9A04523B1E5178 (TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TextAsset_get_text_m36846042E3CF3D9DD337BF3F8B2B1902D10C8FD9 (TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* __this, const RuntimeMethod* method) ;
+inline SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373 (String_t* ___0_json, const RuntimeMethod* method)
+{
+	return ((  SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* (*) (String_t*, const RuntimeMethod*))JsonUtility_FromJson_TisIl2CppSharedGenericObject_m4FD99228283D632E69F8A0B2E1EBED7287197604_gshared)(___0_json, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bundle, SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___1_manifest, int32_t ___2_outputRate, int32_t ___3_maxVoices, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SizeMixer_mBCD14F94C327109448865020E13A0CE457AD8849 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___0_before, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_BindByName_mE4C1F7370684029BA61EE2D7EA867216FF9CC439 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_EnableObjects_m1EC47C7FE8DDF49EADE4A75E4DBAB307742DE042 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_BuildVoiceSources_mFAE8A5A39732504762E4501AE4EC77941EC1752E (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioClip_Create_mE8111F06981E42666B6A9A59D0A3EBE002D2CDFB (String_t* ___0_name, int32_t ___1_lengthSamples, int32_t ___2_channels, int32_t ___3_frequency, bool ___4_stream, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieCoreBehaviour_get_Loads_mE85CA6DD635ADE378E4D6548D94004184D7D2391_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Loads_m10233743DEEB1E04D7DD1999594F1EE7DF530710_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA (RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149 (RuntimeObject* ___0_obj, bool* ___1_lockTaken, const RuntimeMethod* method) ;
+inline void HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90 (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, const RuntimeMethod* method)
+{
+	((  void (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, const RuntimeMethod*))HashSet_1_Clear_mCD863950F0D273BF34801FDD92CBEC230ECD5A6D_fshared)(__this, method);
+}
+inline Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 Dictionary_2_GetEnumerator_m49B7A1E8C13D4336DC8A738FA57CB3D1B3123035 (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, const RuntimeMethod*))Dictionary_2_GetEnumerator_m69D19D011ED818784C6A66412FDB188A4764ADE4_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_mA3C51A24CCA1AA47FF3E292AB2B151D756B4D86A (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302*, const RuntimeMethod*))Enumerator_Dispose_m3D89F01AE65EC60062FFB578C0E771C098EF2CB7_fshared)(__this, method);
+}
+inline KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 Enumerator_get_Current_m137269A891E547F39774573503157D6D4C49E754_inline (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302* __this, const RuntimeMethod* method)
+{
+	return ((  KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 (*) (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302*, const RuntimeMethod*))Enumerator_get_Current_m648171F35B36F2278484AA83A0EDE762D0A07076_gshared_inline)(__this, method);
+}
+inline String_t* KeyValuePair_2_get_Key_mC2FF3D101DE860E615E7858EDD2FC8BBA371FA88_inline (KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042*, const RuntimeMethod*))KeyValuePair_2_get_Key_m8A02D25505EBAF47665F8AC98A91DA6328D3A3F2_gshared_inline)(__this, method);
+}
+inline float KeyValuePair_2_get_Value_m30E64ED1AAB4CEE02DE4DF270E768EFA08F9DD98_inline (KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042* __this, const RuntimeMethod* method)
+{
+	return ((  float (*) (KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042*, const RuntimeMethod*))KeyValuePair_2_get_Value_mD83875D09A8D60EFE37692EBA25C8D11A977647B_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Signal_mA379391A52FEBE66202EDB98EE757A9108ACB5FF (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_m83190B47FEC18F1D290A27C60EFE6608228D3914 (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t9DE5961A481A89538702A73B5740544CC7515302*, const RuntimeMethod*))Enumerator_MoveNext_mCCEA1B7EBD629315CC08D067409E9A5BC0D8CA20_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_State_m18E8CD983A99D2E08FF2EBE36581DCAE498DD721 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, float ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, float, const RuntimeMethod*))Dictionary_2_set_Item_m708C423802D3924F562DFFFBD566AEE2FB5580E7_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline bool Dictionary_2_TryGetValue_m00D6D868F0770BBF0C19BAC1227F731D4B7DACBA (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, String_t* ___0_key, float* ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, String_t*, float*, const RuntimeMethod*))Dictionary_2_TryGetValue_m98DC42D06B629F990CF63FF99210FD84D0512ABC_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline bool Dictionary_2_TryGetValue_mD19A272B7E29A5C74EE2B009A730A415B987C20E (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, String_t* ___0_key, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, String_t*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1**, const RuntimeMethod*))Dictionary_2_TryGetValue_mEB1F53213D9DBB5055E1D48D152CB9B8A5A10437_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Math_Pow_mEAE651F0858203FBE12B72B6A53951BBD0FB5265 (double ___0_x, double ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Monitor_mAD9EBADA7A8BE5B22E3E13D153EF6F99444A6D0B (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_source, float ___1_gain, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Levels_m87278C7B42D18B3DF0F970B032E0B1183D5FE825 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_peaks, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieStats_tE95182638479195B02E190262D08B3B926680E6C SatieSession_Stats_m83E5272542CEE1116F6E2FD70199E4BAEBCF39AE (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioSettings_GetSpatializerPluginName_m60C2C3FA09CB0422D1EDAE5185F20BF01689BF00 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioClip_SetData_m7B473C614C11953D746770F4F89B44600B5A6AF3 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_data, int32_t ___1_offsetSamples, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, bool ___1_worldPositionStays, const RuntimeMethod* method) ;
+inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_dopplerLevel_mB9AC5164E5AF16ACECA3B8E29F5C8573C37E40D6 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatialize_mDFA357EDCB0C59EF11F53C845F7ACBF6BF7F7B3C (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatializePostEffects_m7CC219B7790E27667D49F4A36C8F62FFF399DA54 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_rolloffMode_m441D9552D8648D6040E66EE2C2650A79DC5E6FB4 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* AnimationCurve_Linear_mAB497B8B64A4B1C8AC9547B2F5184DB118F544EB (float ___0_timeStart, float ___1_valueStart, float ___2_timeEnd, float ___3_valueEnd, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_SetCustomCurve_m6597C180AE2DD79DA663ABD76FC26AC816CB7CFB (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, int32_t ___0_type, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___1_curve, const RuntimeMethod* method) ;
+inline SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* GameObject_AddComponent_TisSatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8_m2C04E57DCCA730A5AEA6EBB0F6F6C481063488B1 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_RenderObjects_mEF4F27C7CD76859105E058A2C31713B8C9FF5EC7 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_CopyAmbient_m1A7C9D0D1ADA5252F629CC31CBED6230874F19C6 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_stereo, int32_t ___1_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_CopyVoice_m9E2A9E66336A34BFACF6EC8377B2A563B95F2D75 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_slot, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_mono, int32_t ___2_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Voices_mD771B29BACFDA082BA5F9D3419A87514419DEE88 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___0_table, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Publish_m92E3DA50D34089DC74A927363E5841900F6806FC (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___0_session, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_TakeBlock_m781E11F10E2E5B465FC5FFF42FBCF1368D03B4C9 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int64_t* ___0_taken, int32_t ___1_frames, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900 (RuntimeArray* ___0_sourceArray, RuntimeArray* ___1_destinationArray, int32_t ___2_length, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261 (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, String_t* ___0_key, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, String_t*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))Dictionary_2_set_Item_m970F39957AA13F57797915183F66166CF35746AD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline bool Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92 (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, String_t*, const RuntimeMethod*))Dictionary_2_Remove_m884D981DD9288E9F10D52CCF4F97D62691C58B00_gshared)(__this, ___0_key, method);
+}
+inline bool Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80 (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, String_t*, const RuntimeMethod*))Dictionary_2_ContainsKey_m2719AC789D5D25B4A08674C479D2F2FA27319C77_gshared)(__this, ___0_key, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GameObject_Find_m7A669B4EEC2617AB82F6E3FF007CDCD9F21DB300 (String_t* ___0_name, const RuntimeMethod* method) ;
+inline AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* Object_FindObjectOfType_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mFDA0D604F7239642B39B6010674A936ADD544912 (const RuntimeMethod* method)
+{
+	return ((  AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* (*) (const RuntimeMethod*))Object_FindObjectOfType_TisIl2CppSharedGenericObject_m524CF1756663DDC45F94A5F30CDCE4DE581FC7F8_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_Event_mAF6D4E8AEEDD2519D24F7C0F46C6DA3A348E5C23 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, String_t* ___1_host, String_t* ___2_surface, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___3_position, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SendMonitor_m4524B8A71522958D07067C51359D2E21764A2874 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B (const RuntimeMethod* method) ;
+inline bool HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, String_t*, const RuntimeMethod*))HashSet_1_Add_m7BC8346BAB1CD540AAB8BF8A6471F9803B8E26B1_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SatieCoreBehaviour_Ears_m074D4AEFEEA8870BA8807FEFD32F23E8323A2614 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_Listener_mBB30FD66CE745A6BE4C5C6C06877ACB9104338AA (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_rightX, float ___4_rightY, float ___5_rightZ, const RuntimeMethod* method) ;
+inline Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78 Dictionary_2_GetEnumerator_mBD50111CF4C1375F6AA5F4AD0D40294D9DF01610 (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78 (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, const RuntimeMethod*))Dictionary_2_GetEnumerator_m6936E0CC980D654F028D72ECA7D9E3021E7B2DD9_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_mAF057D4647C087F84C2C6CA96E4EDF0FC0FF6BB8 (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78*, const RuntimeMethod*))Enumerator_Dispose_m3D89F01AE65EC60062FFB578C0E771C098EF2CB7_fshared)(__this, method);
+}
+inline KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 Enumerator_get_Current_mCAC1FB482C13628D5E0704DAA7D1F24AB1F51CF9_inline (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78* __this, const RuntimeMethod* method)
+{
+	return ((  KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 (*) (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78*, const RuntimeMethod*))Enumerator_get_Current_m07BBC92FACF2833ADF73017D627B6F818067DA01_gshared_inline)(__this, method);
+}
+inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* KeyValuePair_2_get_Value_mB8BFD06CC52C7D33547B39BE80CFBD4A054FEFE4_inline (KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2* __this, const RuntimeMethod* method)
+{
+	return ((  Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* (*) (KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2*, const RuntimeMethod*))KeyValuePair_2_get_Value_mC4437F96887FBE0C954234394562430C0CE7747C_gshared_inline)(__this, method);
+}
+inline String_t* KeyValuePair_2_get_Key_m75CED3FE4E00EADA1D8CC697958C24901C9BE392_inline (KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2*, const RuntimeMethod*))KeyValuePair_2_get_Key_m652AB26F17E6ECED100EADCA06D2352D6612B42B_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_HasHost_m232DB9F6F6FD71D22E5CC7FBD9D0CAFA065FD135 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_MoveHost_m827C66CB8BDF3CF451CB7B6011CF31D1382AF6B7 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, float ___1_x, float ___2_y, float ___3_z, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_m69F3172ADB9E9F035BA1FAB2D18AA1D4D8A4284B (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78*, const RuntimeMethod*))Enumerator_MoveNext_mA47B0C6000D01A481E9EA66B22479AF60343B563_gshared)(__this, method);
+}
+inline bool HashSet_1_Remove_m97303C08928AB7A9364E7908F34670D92348D9DA (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, String_t*, const RuntimeMethod*))HashSet_1_Remove_mDC3A8AE64AF65E6FBCBCE40C0B99182BAC550386_gshared)(__this, ___0_item, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Render_mD5DCF3C22F5DDF6839E1511BE93C4A3BC62BF3E6 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_stereo, int32_t ___1_frames, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_mAF22C7EEE7291D6105DF5BE9A731BCF8ABCE416F (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*, const RuntimeMethod*))Dictionary_2__ctor_mE9A1CF09D5006AC41488691817533288065B42FF_gshared)(__this, method);
+}
+inline void HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03 (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, const RuntimeMethod* method)
+{
+	((  void (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, const RuntimeMethod*))HashSet_1__ctor_m0823862A6DDE661D7383395095FB6E793F8C2162_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*, const RuntimeMethod*))Dictionary_2__ctor_mC8980E38EBD6ADDFD9A3F0228B269041D680FF19_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GameObject_CreatePrimitive_m13C0A691E679A83DD595913200A1DD9A906EB47B (int32_t ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+inline Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* GameObject_AddComponent_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0933BC50E883CDEF6FA83FE190DA37CCB2802142 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+inline AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreDemo_set_Instance_mB7A756B86B96208FE7E22628E51712865233EE76_inline (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo_Build_mEA00E87882DCC29EC4762A8C7464CD88BE09D423 (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SatieCoreBehaviour_SignalValue_m19DE7054A07D34CB6E500F82516F9E1C02E12FA4 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SatieCoreBehaviour_get_CurrentState_m30AE74EC517884DE6568B83E35D09BDDFC6128A8 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m32BDE8CD800098644DEF681FCA826722C2E06B50 (List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* __this, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B ___0_item, const RuntimeMethod* method) ;
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C uint32_t STDCALL satie_abi_version();
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C intptr_t STDCALL satie_create(uint8_t*, uintptr_t, uint32_t, uint32_t, int32_t*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C void STDCALL satie_destroy(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C uint32_t STDCALL satie_source_count(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C uint32_t STDCALL satie_latency_frames(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_enqueue(intptr_t, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_render(intptr_t, float*, uint32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_get_stats(intptr_t, SatieStats_tE95182638479195B02E190262D08B3B926680E6C*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_enable_objects(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C uint32_t STDCALL satie_voice_capacity(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_render_objects(intptr_t, uint32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C intptr_t STDCALL satie_voice_block(intptr_t, uint32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C intptr_t STDCALL satie_ambient_block(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_get_voices(intptr_t, SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E*, uint32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+IL2CPP_EXTERN_C int32_t STDCALL satie_get_levels(intptr_t, float*, uint32_t);
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78944
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_abi_version_m087B9264EE74A8D0700611146B1D12A61F1FA6E1 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint32_t (STDCALL *PInvokeFunc) ();
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = 0;
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_abi_version", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	uint32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_abi_version)();
+	#else
+	uint32_t returnValue = il2cppPInvokeFunc();
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78945
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_create_m37B285ADD7C1601278CE5681590D3014DE36E93F (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bundle, uintptr_t ___1_size, uint32_t ___2_outputSampleRate, uint32_t ___3_maxVoices, int32_t* ___4_result, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef intptr_t (STDCALL *PInvokeFunc) (uint8_t*, uintptr_t, uint32_t, uint32_t, int32_t*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(uintptr_t) + sizeof(uint32_t) + sizeof(uint32_t) + sizeof(int32_t*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_create", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	uint8_t* ____0_bundle_marshaled = NULL;
+	if (___0_bundle != NULL)
+	{
+		____0_bundle_marshaled = reinterpret_cast<uint8_t*>((___0_bundle)->GetAddressAtUnchecked(0));
+	}
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(satie_create)(____0_bundle_marshaled, ___1_size, ___2_outputSampleRate, ___3_maxVoices, ___4_result);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____0_bundle_marshaled, ___1_size, ___2_outputSampleRate, ___3_maxVoices, ___4_result);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78946
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieNative_satie_destroy_m1DB6463F97D3CE3D132A90596E683B007B038CDA (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_destroy", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	reinterpret_cast<PInvokeFunc>(satie_destroy)(___0_runtime);
+	#else
+	il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+}
+// Method Definition Index: 78947
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_source_count_mB025DF59E774AA91E57359F3B7F8D6254FA65DD7 (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint32_t (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_source_count", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	uint32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_source_count)(___0_runtime);
+	#else
+	uint32_t returnValue = il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78948
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_latency_frames_m56124CD2C7AC607FB5446EE3ED00ED8A23F5005D (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint32_t (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_latency_frames", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	uint32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_latency_frames)(___0_runtime);
+	#else
+	uint32_t returnValue = il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78949
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_enqueue_mB6E161F072CD5628BE5608FE14A1893763F625DD (intptr_t ___0_runtime, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B* ___1_command, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_enqueue", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_enqueue)(___0_runtime, ___1_command);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ___1_command);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78950
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_render_m239E3977EF86D1BEFEE79D91EF164C757CA2EA3C (intptr_t ___0_runtime, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_stereo, uint32_t ___2_frames, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, float*, uint32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(void*) + sizeof(uint32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_render", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	float* ____1_stereo_marshaled = NULL;
+	if (___1_stereo != NULL)
+	{
+		____1_stereo_marshaled = reinterpret_cast<float*>((___1_stereo)->GetAddressAtUnchecked(0));
+	}
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_render)(___0_runtime, ____1_stereo_marshaled, ___2_frames);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ____1_stereo_marshaled, ___2_frames);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78951
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_stats_mD083CE9B0CD95AD3E768DEC4B137873B2A4357AF (intptr_t ___0_runtime, SatieStats_tE95182638479195B02E190262D08B3B926680E6C* ___1_stats, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, SatieStats_tE95182638479195B02E190262D08B3B926680E6C*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(SatieStats_tE95182638479195B02E190262D08B3B926680E6C*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_get_stats", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_get_stats)(___0_runtime, ___1_stats);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ___1_stats);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78952
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_enable_objects_m768C21D78AA46CB35EA60F19AFE65B259C2F8284 (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_enable_objects", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_enable_objects)(___0_runtime);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78953
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t SatieNative_satie_voice_capacity_mCAE011BEE1E8C7322FC8EF3480E31DCF73624584 (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint32_t (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_voice_capacity", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	uint32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_voice_capacity)(___0_runtime);
+	#else
+	uint32_t returnValue = il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78954
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_render_objects_mE54CBB2A2A94410029E8D3B7E1235B4C8997D3A2 (intptr_t ___0_runtime, uint32_t ___1_frames, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, uint32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(uint32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_render_objects", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_render_objects)(___0_runtime, ___1_frames);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ___1_frames);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78955
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_voice_block_mC5E84DE6A827ECB39592BDFE07CEBD25A5090D96 (intptr_t ___0_runtime, uint32_t ___1_slot, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef intptr_t (STDCALL *PInvokeFunc) (intptr_t, uint32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(uint32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_voice_block", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(satie_voice_block)(___0_runtime, ___1_slot);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(___0_runtime, ___1_slot);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78956
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SatieNative_satie_ambient_block_mB3A7BBDED6E0E6B6D2F21CE8CF402AF742A7C72B (intptr_t ___0_runtime, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef intptr_t (STDCALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_ambient_block", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(satie_ambient_block)(___0_runtime);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(___0_runtime);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78957
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_voices_m19169BCE767192B052E03DF5D8B87F32FC131B5A (intptr_t ___0_runtime, SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___1_voices, uint32_t ___2_capacity, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E*, uint32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(void*) + sizeof(uint32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_get_voices", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E* ____1_voices_marshaled = NULL;
+	if (___1_voices != NULL)
+	{
+		____1_voices_marshaled = reinterpret_cast<SatieVoice_t297D8A66D54BCA3FC8668BF2145828610CE7864E*>((___1_voices)->GetAddressAtUnchecked(0));
+	}
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_get_voices)(___0_runtime, ____1_voices_marshaled, ___2_capacity);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ____1_voices_marshaled, ___2_capacity);
+	#endif
+
+	return returnValue;
+}
+// Method Definition Index: 78958
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieNative_satie_get_levels_m591272F074144E92DACC76EDEBB38FD7F8522521 (intptr_t ___0_runtime, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_peaks, uint32_t ___2_capacity, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (STDCALL *PInvokeFunc) (intptr_t, float*, uint32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_satie_core_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t) + sizeof(void*) + sizeof(uint32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("satie_core"), "satie_get_levels", IL2CPP_CALL_STDCALL, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	float* ____1_peaks_marshaled = NULL;
+	if (___1_peaks != NULL)
+	{
+		____1_peaks_marshaled = reinterpret_cast<float*>((___1_peaks)->GetAddressAtUnchecked(0));
+	}
+
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_satie_core_INTERNAL
+	int32_t returnValue = reinterpret_cast<PInvokeFunc>(satie_get_levels)(___0_runtime, ____1_peaks_marshaled, ___2_capacity);
+	#else
+	int32_t returnValue = il2cppPInvokeFunc(___0_runtime, ____1_peaks_marshaled, ___2_capacity);
+	#endif
+
+	return returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78959
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieAnswer__ctor_m2AB45EC60C83DF75F4887AFBF73F13029CA8F3E2 (SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:68>
+		__this->___host = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___host), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:68>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___surfaces = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___surfaces), (void*)L_0);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78960
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieEventEntry__ctor_mC773C24AB38D4AC3A969BCA155846EE5AF84F9C4 (SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:69>
+		__this->___name = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___name), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:69>
+		SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* L_0 = (SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2*)(SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2*)SZArrayNew(SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___answers = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___answers), (void*)L_0);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78961
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieBinding__ctor_mEC7BAFCE5B46079690C403EE7F75DC0CC16623AF (SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78962
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSignalEntry__ctor_mEB3F7AA8910714BFA7ADFCCDE76196EB9A72BB6D (SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:71>
+		__this->___name = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___name), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:71>
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_0 = (SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C*)(SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C*)SZArrayNew(SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___bindings = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bindings), (void*)L_0);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78963
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieHostEntry__ctor_mF076024E06D8B30C55661464B8F329DDA3C8BF39 (SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:72>
+		__this->___id = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___id), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:72>
+		__this->___object = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___object), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:72>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		__this->___position = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___position), (void*)L_0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:72>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___sources = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sources), (void*)L_1);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78964
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSourceEntry__ctor_mFBA0C29F5FDB1CEACEA2F816E783619B75259C5C (SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:73>
+		__this->___id = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___id), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:73>
+		__this->___kind = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___kind), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:73>
+		__this->___host = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___host), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:73>
+		__this->___event = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___event), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78965
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieManifest__ctor_mA37745D95AC64724ECA06AE085A687A25617A045 (SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:77>
+		__this->___schema = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___schema), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:77>
+		__this->___profile = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___profile), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:77>
+		__this->___bundleSha256 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bundleSha256), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:77>
+		__this->___name = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___name), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:79>
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_0 = (SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE*)(SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE*)SZArrayNew(SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___sources = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sources), (void*)L_0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:80>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___states = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___states), (void*)L_1);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:81>
+		SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* L_2 = (SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2*)(SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2*)SZArrayNew(SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___eventList = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___eventList), (void*)L_2);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:82>
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_3 = (SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4*)(SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4*)SZArrayNew(SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___signalList = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___signalList), (void*)L_3);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:83>
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_4 = (SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE*)(SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE*)SZArrayNew(SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___hostList = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hostList), (void*)L_4);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:84>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___notRendered = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___notRendered), (void*)L_5);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 78966
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_get_Rejected_mE8C508891137B35515196F8C5A952993B723EBD4 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:106>
+		int32_t L_0 = __this->___U3CRejectedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 78967
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_set_Rejected_m417ECBB15754AF2D6E2FF832928879F0A7365BFD (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:106>
+		int32_t L_0 = ___0_value;
+		__this->___U3CRejectedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78968
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:111>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_0 = __this->___manifest;
+		return L_0;
+	}
+}
+// Method Definition Index: 78969
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_get_OutputRate_mCD6095C90B2411EBC632882B0ECA82F90B739EA8 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:112>
+		int32_t L_0 = __this->___U3COutputRateU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 78970
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_set_OutputRate_mFE141A0771FD5A254F653D6DA998EB32F4654EE5 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:112>
+		int32_t L_0 = ___0_value;
+		__this->___U3COutputRateU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78971
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t SatieSession_get_Frame_m78817BB22DC92F62092079C983042E79661BEDEF (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:114>
+		int64_t* L_0 = (int64_t*)(&__this->___rendered);
+		int64_t L_1;
+		L_1 = Interlocked_Read_m5AE4A3AB140FB3DFDEA62768428A26C4062DEACF(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 78972
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_get_LatencyFrames_mB98618FE4EBF9C84B09F5527FAFF05401D799D05 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:115>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (L_1)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		intptr_t L_2 = __this->___runtime;
+		uint32_t L_3;
+		L_3 = SatieNative_satie_latency_frames_m56124CD2C7AC607FB5446EE3ED00ED8A23F5005D(L_2, NULL);
+		return (int32_t)L_3;
+	}
+
+IL_001e:
+	{
+		return 0;
+	}
+}
+// Method Definition Index: 78973
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bundle, SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___1_manifest, int32_t ___2_outputRate, int32_t ___3_maxVoices, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m0DB1D62CA25E2F4D178C25B04BB75C7C2AACEB1E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m10271D99685FD68E35B93059D64EBE6B682CA0A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m5F4E3CCFF05D9FC17FC446EF2498E9CB661A07F3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m8E03920BB8FE512DBBD5BD851171DAA9488ACD71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mD3A85A2B819FF2FD658EF6F22DD61BCAAF503D4A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m39D852AABB589BB72647DC9458696BB4A06C3391_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m9A79C0507E5877F2A8A38E51C5C486DF7B88F8A5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mBD7F4AAF4E63CAAE52C89BD3A2C6FADEC6D74F71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral64D3D42D176F937B413AAF6BEA3515EF45B0C3E8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DAE4F58ECABD0DE9C0C05E88CD9EB93B587C8C9);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint32_t V_0 = 0;
+	int32_t V_1 = 0;
+	SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* V_2 = NULL;
+	int32_t V_3 = 0;
+	SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* V_4 = NULL;
+	SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* V_5 = NULL;
+	SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* V_6 = NULL;
+	SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* V_7 = NULL;
+	SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* V_8 = NULL;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_9 = NULL;
+	int32_t V_10 = 0;
+	int32_t V_11 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:94>
+		Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* L_0 = (Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491*)il2cpp_codegen_object_new(Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m5F4E3CCFF05D9FC17FC446EF2498E9CB661A07F3(L_0, Dictionary_2__ctor_m5F4E3CCFF05D9FC17FC446EF2498E9CB661A07F3_RuntimeMethod_var);
+		__this->___events = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___events), (void*)L_0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:95>
+		Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* L_1 = (Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4*)il2cpp_codegen_object_new(Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_mD3A85A2B819FF2FD658EF6F22DD61BCAAF503D4A(L_1, Dictionary_2__ctor_mD3A85A2B819FF2FD658EF6F22DD61BCAAF503D4A_RuntimeMethod_var);
+		__this->___signals = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___signals), (void*)L_1);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:96>
+		Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* L_2 = (Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0*)il2cpp_codegen_object_new(Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m8E03920BB8FE512DBBD5BD851171DAA9488ACD71(L_2, Dictionary_2__ctor_m8E03920BB8FE512DBBD5BD851171DAA9488ACD71_RuntimeMethod_var);
+		__this->___hosts = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hosts), (void*)L_2);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:97>
+		Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* L_3 = (Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745*)il2cpp_codegen_object_new(Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m10271D99685FD68E35B93059D64EBE6B682CA0A9(L_3, Dictionary_2__ctor_m10271D99685FD68E35B93059D64EBE6B682CA0A9_RuntimeMethod_var);
+		__this->___hostAt = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hostAt), (void*)L_3);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:98>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_4 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_4, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
+		__this->___hostSurface = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hostSurface), (void*)L_4);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:99>
+		Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* L_5 = (Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16*)il2cpp_codegen_object_new(Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m0DB1D62CA25E2F4D178C25B04BB75C7C2AACEB1E(L_5, Dictionary_2__ctor_m0DB1D62CA25E2F4D178C25B04BB75C7C2AACEB1E_RuntimeMethod_var);
+		__this->___sourceAt = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sourceAt), (void*)L_5);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:100>
+		Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* L_6 = (Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941*)il2cpp_codegen_object_new(Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B(L_6, Dictionary_2__ctor_m4B3F8178FB972174D13CD5AB86A7DA5B5251CA3B_RuntimeMethod_var);
+		__this->___sequence = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sequence), (void*)L_6);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:101>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		__this->___ears = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ears), (void*)L_7);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:117>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:119>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_bundle;
+		if (!L_8)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_9 = ___1_manifest;
+		if (L_9)
+		{
+			goto IL_006b;
+		}
+	}
+
+IL_0065:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:119>
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_10 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
+		ArgumentNullException__ctor_m4A0936689D360EBC545690326B4DF187196BF2B9(L_10, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_006b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:120>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_11 = ___1_manifest;
+		NullCheck(L_11);
+		String_t* L_12 = L_11->___schema;
+		bool L_13;
+		L_13 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_12, _stringLiteral7DAE4F58ECABD0DE9C0C05E88CD9EB93B587C8C9, NULL);
+		if (L_13)
+		{
+			goto IL_0098;
+		}
+	}
+	{
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_14 = ___1_manifest;
+		NullCheck(L_14);
+		String_t* L_15 = L_14->___profile;
+		bool L_16;
+		L_16 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_15, _stringLiteral64D3D42D176F937B413AAF6BEA3515EF45B0C3E8, NULL);
+		if (L_16)
+		{
+			goto IL_0098;
+		}
+	}
+	{
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_17 = ___1_manifest;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___abi;
+		if ((((int32_t)L_18) == ((int32_t)2)))
+		{
+			goto IL_00d3;
+		}
+	}
+
+IL_0098:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:121>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = L_19;
+		NullCheck(L_20);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFB858052FA1700FFBA90C297256E02B328E7BFFD)));
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_21 = L_20;
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_22 = ___1_manifest;
+		NullCheck(L_22);
+		String_t* L_23 = L_22->___schema;
+		NullCheck(L_21);
+		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_23);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_24 = L_21;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D)));
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_25 = L_24;
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_26 = ___1_manifest;
+		NullCheck(L_26);
+		String_t* L_27 = L_26->___profile;
+		NullCheck(L_25);
+		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_27);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_28 = L_25;
+		NullCheck(L_28);
+		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D)));
+		String_t* L_29;
+		L_29 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_28, NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_30 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_30, L_29, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_30, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_00d3:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:122>
+		uint32_t L_31;
+		L_31 = SatieNative_satie_abi_version_m087B9264EE74A8D0700611146B1D12A61F1FA6E1(NULL);
+		V_0 = L_31;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:123>
+		uint32_t L_32 = V_0;
+		if ((!(((uint32_t)L_32) < ((uint32_t)3))))
+		{
+			goto IL_00e8;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:123>
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_33 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_33, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral20BB16108414FDECF9511CDC62D63B1AD3F65A31)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_33, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_00e8:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:124>
+		uint32_t L_34 = V_0;
+		SatieSession_set_CanMonitor_m35C53E0C40A67FC1F5E37FCE5BB4DF3791B6D3BD_inline(__this, (bool)((((int32_t)((!(((uint32_t)L_34) >= ((uint32_t)4)))? 1 : 0)) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:126>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = ___0_bundle;
+		String_t* L_36;
+		L_36 = SatieSession_Sha256_mB2E629C26EB21A665F075A5F44FCDF653FE2FDD1(L_35, NULL);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_37 = ___1_manifest;
+		NullCheck(L_37);
+		String_t* L_38 = L_37->___bundleSha256;
+		bool L_39;
+		L_39 = String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B(L_36, L_38, 5, NULL);
+		if (L_39)
+		{
+			goto IL_0114;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:127>
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_40 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_40, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCD8D10A43F599BB540F58A9504C29042454BF483)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_40, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_0114:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:129>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = ___0_bundle;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = ___0_bundle;
+		NullCheck(L_42);
+		int32_t L_43 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_42)->max_length),NULL));
+		int64_t L_44 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_43,NULL));
+		uintptr_t L_45;
+		L_45 = UIntPtr_op_Explicit_mF1E7911DD5AC13B5E59EE8C7903469D12A3861E8(L_44, NULL);
+		int32_t L_46 = ___2_outputRate;
+		int32_t L_47 = ___3_maxVoices;
+		intptr_t L_48;
+		L_48 = SatieNative_satie_create_m37B285ADD7C1601278CE5681590D3014DE36E93F(L_41, L_45, L_46, L_47, (&V_1), NULL);
+		__this->___runtime = L_48;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:130>
+		intptr_t L_49 = __this->___runtime;
+		bool L_50;
+		L_50 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_49, 0, NULL);
+		if (!L_50)
+		{
+			goto IL_015c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:130>
+		String_t* L_51;
+		L_51 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
+		String_t* L_52;
+		L_52 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral37C2E56EE258021601C2E66BEEC3EB41F2D3FDF1)), L_51, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D)), NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_53 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_53, L_52, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_53, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_015c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:131>
+		intptr_t L_54 = __this->___runtime;
+		uint32_t L_55;
+		L_55 = SatieNative_satie_source_count_mB025DF59E774AA91E57359F3B7F8D6254FA65DD7(L_54, NULL);
+		uint64_t L_56 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_55,NULL));
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_57 = ___1_manifest;
+		NullCheck(L_57);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_58 = L_57->___sources;
+		NullCheck(L_58);
+		int32_t L_59 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_58)->max_length),NULL));
+		int64_t L_60 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_59,NULL));
+		if ((((int64_t)L_56) == ((int64_t)L_60)))
+		{
+			goto IL_0184;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:133>
+		SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:134>
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_61 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_61, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral08922C2570408DB85168E1253D0675E36DC6D080)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_61, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC_RuntimeMethod_var)));
+	}
+
+IL_0184:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:136>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_62 = ___1_manifest;
+		__this->___manifest = L_62;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___manifest), (void*)L_62);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:137>
+		int32_t L_63 = ___2_outputRate;
+		SatieSession_set_OutputRate_mFE141A0771FD5A254F653D6DA998EB32F4654EE5_inline(__this, L_63, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:138>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_64 = ___1_manifest;
+		NullCheck(L_64);
+		SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* L_65 = L_64->___eventList;
+		V_2 = L_65;
+		V_3 = 0;
+		goto IL_01ba;
+	}
+
+IL_019d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:138>
+		SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* L_66 = V_2;
+		int32_t L_67 = V_3;
+		NullCheck(L_66);
+		int32_t L_68 = L_67;
+		SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* L_69 = (L_66)->GetAt(static_cast<il2cpp_array_size_t>(L_68));
+		V_4 = L_69;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:138>
+		Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* L_70 = __this->___events;
+		SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* L_71 = V_4;
+		NullCheck(L_71);
+		String_t* L_72 = L_71->___name;
+		SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* L_73 = V_4;
+		NullCheck(L_70);
+		Dictionary_2_set_Item_m39D852AABB589BB72647DC9458696BB4A06C3391(L_70, L_72, L_73, Dictionary_2_set_Item_m39D852AABB589BB72647DC9458696BB4A06C3391_RuntimeMethod_var);
+		int32_t L_74 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_74, 1));
+	}
+
+IL_01ba:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:138>
+		int32_t L_75 = V_3;
+		SatieEventEntryU5BU5D_t49D6C4083D8F4586B5C9E6980A579BAA48E810C2* L_76 = V_2;
+		NullCheck(L_76);
+		int32_t L_77 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_76)->max_length),NULL));
+		if ((((int32_t)L_75) < ((int32_t)L_77)))
+		{
+			goto IL_019d;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:139>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_78 = ___1_manifest;
+		NullCheck(L_78);
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_79 = L_78->___signalList;
+		V_5 = L_79;
+		V_3 = 0;
+		goto IL_01ea;
+	}
+
+IL_01cc:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:139>
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_80 = V_5;
+		int32_t L_81 = V_3;
+		NullCheck(L_80);
+		int32_t L_82 = L_81;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_83 = (L_80)->GetAt(static_cast<il2cpp_array_size_t>(L_82));
+		V_6 = L_83;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:139>
+		Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* L_84 = __this->___signals;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_85 = V_6;
+		NullCheck(L_85);
+		String_t* L_86 = L_85->___name;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_87 = V_6;
+		NullCheck(L_84);
+		Dictionary_2_set_Item_mBD7F4AAF4E63CAAE52C89BD3A2C6FADEC6D74F71(L_84, L_86, L_87, Dictionary_2_set_Item_mBD7F4AAF4E63CAAE52C89BD3A2C6FADEC6D74F71_RuntimeMethod_var);
+		int32_t L_88 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_88, 1));
+	}
+
+IL_01ea:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:139>
+		int32_t L_89 = V_3;
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_90 = V_5;
+		NullCheck(L_90);
+		int32_t L_91 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_90)->max_length),NULL));
+		if ((((int32_t)L_89) < ((int32_t)L_91)))
+		{
+			goto IL_01cc;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:140>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_92 = ___1_manifest;
+		NullCheck(L_92);
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_93 = L_92->___hostList;
+		V_7 = L_93;
+		V_3 = 0;
+		goto IL_0274;
+	}
+
+IL_01fd:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:140>
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_94 = V_7;
+		int32_t L_95 = V_3;
+		NullCheck(L_94);
+		int32_t L_96 = L_95;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_97 = (L_94)->GetAt(static_cast<il2cpp_array_size_t>(L_96));
+		V_8 = L_97;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:142>
+		Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* L_98 = __this->___hosts;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_99 = V_8;
+		NullCheck(L_99);
+		String_t* L_100 = L_99->___id;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_101 = V_8;
+		NullCheck(L_98);
+		Dictionary_2_set_Item_m9A79C0507E5877F2A8A38E51C5C486DF7B88F8A5(L_98, L_100, L_101, Dictionary_2_set_Item_m9A79C0507E5877F2A8A38E51C5C486DF7B88F8A5_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:143>
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_102 = V_8;
+		NullCheck(L_102);
+		bool L_103 = L_102->___hasPosition;
+		if (!L_103)
+		{
+			goto IL_0270;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:144>
+		Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* L_104 = __this->___hostAt;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_105 = V_8;
+		NullCheck(L_105);
+		String_t* L_106 = L_105->___id;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_107 = V_8;
+		NullCheck(L_107);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_108 = L_107->___position;
+		NullCheck(L_104);
+		Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199(L_104, L_106, L_108, Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:145>
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_109 = V_8;
+		NullCheck(L_109);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_110 = L_109->___sources;
+		V_9 = L_110;
+		V_10 = 0;
+		goto IL_0268;
+	}
+
+IL_0247:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:145>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_111 = V_9;
+		int32_t L_112 = V_10;
+		NullCheck(L_111);
+		int32_t L_113 = L_112;
+		int32_t L_114 = (L_111)->GetAt(static_cast<il2cpp_array_size_t>(L_113));
+		V_11 = L_114;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:145>
+		Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* L_115 = __this->___sourceAt;
+		int32_t L_116 = V_11;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_117 = V_8;
+		NullCheck(L_117);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_118 = L_117->___position;
+		NullCheck(L_115);
+		Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127(L_115, L_116, L_118, Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127_RuntimeMethod_var);
+		int32_t L_119 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_119, 1));
+	}
+
+IL_0268:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:145>
+		int32_t L_120 = V_10;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_121 = V_9;
+		NullCheck(L_121);
+		int32_t L_122 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_121)->max_length),NULL));
+		if ((((int32_t)L_120) < ((int32_t)L_122)))
+		{
+			goto IL_0247;
+		}
+	}
+
+IL_0270:
+	{
+		int32_t L_123 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_123, 1));
+	}
+
+IL_0274:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:140>
+		int32_t L_124 = V_3;
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_125 = V_7;
+		NullCheck(L_125);
+		int32_t L_126 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_125)->max_length),NULL));
+		if ((((int32_t)L_124) < ((int32_t)L_126)))
+		{
+			goto IL_01fd;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:147>
+		return;
+	}
+}
+// Method Definition Index: 78974
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SatieSession_Sha256_mB2E629C26EB21A665F075A5F44FCDF653FE2FDD1 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260);
+		s_Il2CppMethodInitialized = true;
+	}
+	SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* V_0 = NULL;
+	StringBuilder_t* V_1 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	int32_t V_3 = 0;
+	uint8_t V_4 = 0x0;
+	String_t* V_5 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:151>
+		SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_0;
+		L_0 = SHA256_Create_m41FBBA07C26677E1028E44E3530AC1BA17D26BBC(NULL);
+		V_0 = L_0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0046:
+			{
+				{
+					SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_1 = V_0;
+					if (!L_1)
+					{
+						goto IL_004f;
+					}
+				}
+				{
+					SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_2 = V_0;
+					NullCheck(L_2);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
+				}
+
+IL_004f:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:153>
+				StringBuilder_t* L_3 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+				StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_3, ((int32_t)64), NULL);
+				V_1 = L_3;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:154>
+				SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_4 = V_0;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_bytes;
+				NullCheck(L_4);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+				L_6 = HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB(L_4, L_5, NULL);
+				V_2 = L_6;
+				V_3 = 0;
+				goto IL_0036_1;
+			}
+
+IL_001a_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:154>
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_2;
+				int32_t L_8 = V_3;
+				NullCheck(L_7);
+				int32_t L_9 = L_8;
+				uint8_t L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+				V_4 = L_10;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:154>
+				StringBuilder_t* L_11 = V_1;
+				String_t* L_12;
+				L_12 = Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310((&V_4), _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260, NULL);
+				NullCheck(L_11);
+				StringBuilder_t* L_13;
+				L_13 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_11, L_12, NULL);
+				int32_t L_14 = V_3;
+				V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+			}
+
+IL_0036_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:154>
+				int32_t L_15 = V_3;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_2;
+				NullCheck(L_16);
+				int32_t L_17 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_16)->max_length),NULL));
+				if ((((int32_t)L_15) < ((int32_t)L_17)))
+				{
+					goto IL_001a_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:155>
+				StringBuilder_t* L_18 = V_1;
+				NullCheck(L_18);
+				String_t* L_19;
+				L_19 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_18);
+				V_5 = L_19;
+				goto IL_0050;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0050:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:157>
+		String_t* L_20 = V_5;
+		return L_20;
+	}
+}
+// Method Definition Index: 78975
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t SatieSession_Stamp_m1BCD4AE61FCD03FBE8223B9CADCFBFA20CA78B6F (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:161>
+		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* L_0 = (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17*)(&__this->___FrameOverride);
+		bool L_1;
+		L_1 = Nullable_1_get_HasValue_mB4991C0F4C2664AB3CB2584DEECF5BCE6AB7757D_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:161>
+		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* L_2 = (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17*)(&__this->___FrameOverride);
+		int64_t L_3;
+		L_3 = Nullable_1_get_Value_mB475257F3012818AAA61B72B67DA701FACE716DC(L_2, NULL);
+		return L_3;
+	}
+
+IL_0019:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:163>
+		int64_t L_4 = __this->___lastFrame;
+		int64_t L_5;
+		L_5 = SatieSession_get_Frame_m78817BB22DC92F62092079C983042E79661BEDEF(__this, NULL);
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int64_t L_6;
+		L_6 = Math_Max_mD37411571F0547F04F280D5A8D1F044819AFA597(L_4, L_5, NULL);
+		__this->___lastFrame = L_6;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:164>
+		int64_t L_7 = __this->___lastFrame;
+		return L_7;
+	}
+}
+// Method Definition Index: 78976
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, uint32_t ___0_kind, int32_t ___1_source, int32_t ___2_slot, uint32_t ___3_seq, float ___4_v0, float ___5_v1, float ___6_v2, float ___7_v3, float ___8_v4, float ___9_v5, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:169>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (!L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:169>
+		return (bool)0;
+	}
+
+IL_0014:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:170>
+		il2cpp_codegen_initobj((&V_1), sizeof(SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B));
+		int64_t L_2;
+		L_2 = SatieSession_Stamp_m1BCD4AE61FCD03FBE8223B9CADCFBFA20CA78B6F(__this, NULL);
+		(&V_1)->___frame = L_2;
+		uint32_t L_3 = ___0_kind;
+		(&V_1)->___kind = L_3;
+		int32_t L_4 = ___1_source;
+		(&V_1)->___source = L_4;
+		int32_t L_5 = ___2_slot;
+		(&V_1)->___slot = L_5;
+		uint32_t L_6 = ___3_seq;
+		(&V_1)->___sequence = L_6;
+		float L_7 = ___4_v0;
+		(&V_1)->___v0 = L_7;
+		float L_8 = ___5_v1;
+		(&V_1)->___v1 = L_8;
+		float L_9 = ___6_v2;
+		(&V_1)->___v2 = L_9;
+		float L_10 = ___7_v3;
+		(&V_1)->___v3 = L_10;
+		float L_11 = ___8_v4;
+		(&V_1)->___v4 = L_11;
+		float L_12 = ___9_v5;
+		(&V_1)->___v5 = L_12;
+		SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B L_13 = V_1;
+		V_0 = L_13;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:171>
+		intptr_t L_14 = __this->___runtime;
+		int32_t L_15;
+		L_15 = SatieNative_satie_enqueue_mB6E161F072CD5628BE5608FE14A1893763F625DD(L_14, (&V_0), NULL);
+		if (!L_15)
+		{
+			goto IL_00a3;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:171>
+		int32_t L_16;
+		L_16 = SatieSession_get_Rejected_mE8C508891137B35515196F8C5A952993B723EBD4_inline(__this, NULL);
+		V_2 = L_16;
+		int32_t L_17 = V_2;
+		SatieSession_set_Rejected_m417ECBB15754AF2D6E2FF832928879F0A7365BFD_inline(__this, ((int32_t)il2cpp_codegen_add(L_17, 1)), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:171>
+		return (bool)0;
+	}
+
+IL_00a3:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:172>
+		List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* L_18 = __this->___Trace;
+		if (!L_18)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:172>
+		List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* L_19 = __this->___Trace;
+		SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B L_20 = V_0;
+		NullCheck(L_19);
+		List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_inline(L_19, L_20, List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_RuntimeMethod_var);
+	}
+
+IL_00b7:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:173>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78977
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_Listener_mBB30FD66CE745A6BE4C5C6C06877ACB9104338AA (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_rightX, float ___4_rightY, float ___5_rightZ, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:179>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = L_0;
+		float L_2 = ___0_x;
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_2);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = L_1;
+		float L_4 = ___1_y;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_4);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = L_3;
+		float L_6 = ___2_z;
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_6);
+		__this->___ears = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ears), (void*)L_5);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:180>
+		float L_7 = ___0_x;
+		float L_8 = ___1_y;
+		float L_9 = ___2_z;
+		float L_10 = ___3_rightX;
+		float L_11 = ___4_rightY;
+		float L_12 = ___5_rightZ;
+		bool L_13;
+		L_13 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 3, 0, 0, 0, L_7, L_8, L_9, L_10, L_11, L_12, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:181>
+		SatieSession_PublishDistance_m099C9EF088F49FCCBE40334AFC00158802FFD71A(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:182>
+		return;
+	}
+}
+// Method Definition Index: 78978
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_HasHost_m232DB9F6F6FD71D22E5CC7FBD9D0CAFA065FD135 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m33E4D332840C8B440D851964EC1DA3691EAFC118_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:184>
+		String_t* L_0 = ___0_host;
+		if (!L_0)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* L_1 = __this->___hosts;
+		String_t* L_2 = ___0_host;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_ContainsKey_m33E4D332840C8B440D851964EC1DA3691EAFC118(L_1, L_2, Dictionary_2_ContainsKey_m33E4D332840C8B440D851964EC1DA3691EAFC118_RuntimeMethod_var);
+		return L_3;
+	}
+
+IL_0010:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 78979
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_MoveHost_m827C66CB8BDF3CF451CB7B6011CF31D1382AF6B7 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, float ___1_x, float ___2_y, float ___3_z, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mEA0A95436D96F894A932F060CE67A6F6A635B901_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* V_0 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:189>
+		String_t* L_0 = ___0_host;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		Dictionary_2_t8C5AB7F2E79DDD680FC51890DE50A261FC961FF0* L_1 = __this->___hosts;
+		String_t* L_2 = ___0_host;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_TryGetValue_mEA0A95436D96F894A932F060CE67A6F6A635B901(L_1, L_2, (&V_0), Dictionary_2_TryGetValue_mEA0A95436D96F894A932F060CE67A6F6A635B901_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0024;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:189>
+		String_t* L_4 = ___0_host;
+		String_t* L_5;
+		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC09B8805BDC7B8AA0BCCEAAA3B953527A54FA76C)), L_4, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_6, L_5, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SatieSession_MoveHost_m827C66CB8BDF3CF451CB7B6011CF31D1382AF6B7_RuntimeMethod_var)));
+	}
+
+IL_0024:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:190>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = L_7;
+		float L_9 = ___1_x;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_9);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = L_8;
+		float L_11 = ___2_y;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_11);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = L_10;
+		float L_13 = ___3_z;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_13);
+		V_1 = L_12;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:191>
+		Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* L_14 = __this->___hostAt;
+		String_t* L_15 = ___0_host;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_16 = V_1;
+		NullCheck(L_14);
+		Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199(L_14, L_15, L_16, Dictionary_2_set_Item_mB1F21D9AF558DDB4CCA9D00A881CB1EB93CD4199_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:192>
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_17 = V_0;
+		NullCheck(L_17);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_18 = L_17->___sources;
+		V_2 = L_18;
+		V_3 = 0;
+		goto IL_0086;
+	}
+
+IL_0050:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:192>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_19 = V_2;
+		int32_t L_20 = V_3;
+		NullCheck(L_19);
+		int32_t L_21 = L_20;
+		int32_t L_22 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+		V_4 = L_22;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:192>
+		Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* L_23 = __this->___sourceAt;
+		int32_t L_24 = V_4;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_25 = V_1;
+		NullCheck(L_23);
+		Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127(L_23, L_24, L_25, Dictionary_2_set_Item_mD0F14A54B9DB9E127810F897E0D31D5B47C29127_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:192>
+		int32_t L_26 = V_4;
+		float L_27 = ___1_x;
+		float L_28 = ___2_y;
+		float L_29 = ___3_z;
+		bool L_30;
+		L_30 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 2, L_26, 0, 0, L_27, L_28, L_29, (0.0f), (0.0f), (0.0f), NULL);
+		int32_t L_31 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_31, 1));
+	}
+
+IL_0086:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:192>
+		int32_t L_32 = V_3;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_33 = V_2;
+		NullCheck(L_33);
+		int32_t L_34 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_33)->max_length),NULL));
+		if ((((int32_t)L_32) < ((int32_t)L_34)))
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:193>
+		SatieSession_PublishDistance_m099C9EF088F49FCCBE40334AFC00158802FFD71A(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:194>
+		return;
+	}
+}
+// Method Definition Index: 78980
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_SetHostSurface_mAF2B867DEAA093204FBB70504E81FBFD53952A9D (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, String_t* ___1_surface, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	String_t* G_B2_1 = NULL;
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* G_B2_2 = NULL;
+	String_t* G_B1_0 = NULL;
+	String_t* G_B1_1 = NULL;
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* G_B1_2 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:197>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = __this->___hostSurface;
+		String_t* L_1 = ___0_host;
+		String_t* L_2 = ___1_surface;
+		String_t* L_3 = L_2;
+		if (L_3)
+		{
+			G_B2_0 = L_3;
+			G_B2_1 = L_1;
+			G_B2_2 = L_0;
+			goto IL_0011;
+		}
+		G_B1_0 = L_3;
+		G_B1_1 = L_1;
+		G_B1_2 = L_0;
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+		G_B2_2 = G_B1_2;
+	}
+
+IL_0011:
+	{
+		NullCheck(G_B2_0);
+		String_t* L_4;
+		L_4 = String_ToLowerInvariant_mBE32C93DE27C5353FEA3FA654FC1DDBE3D0EB0F2(G_B2_0, NULL);
+		NullCheck(G_B2_2);
+		Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2(G_B2_2, G_B2_1, L_4, Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:197>
+		return;
+	}
+}
+// Method Definition Index: 78981
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Signal_mA379391A52FEBE66202EDB98EE757A9108ACB5FF (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* V_0 = NULL;
+	SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* V_1 = NULL;
+	int32_t V_2 = 0;
+	SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* V_3 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:203>
+		String_t* L_0 = ___0_name;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* L_1 = __this->___signals;
+		String_t* L_2 = ___0_name;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C(L_1, L_2, (&V_0), Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0015;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:203>
+		return (bool)0;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:204>
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_4 = V_0;
+		NullCheck(L_4);
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_5 = L_4->___bindings;
+		V_1 = L_5;
+		V_2 = 0;
+		goto IL_0057;
+	}
+
+IL_0020:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:204>
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_6 = V_1;
+		int32_t L_7 = V_2;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		V_3 = L_9;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:204>
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_10 = V_3;
+		NullCheck(L_10);
+		int32_t L_11 = L_10->___source;
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_12 = V_3;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___slot;
+		float L_14 = ___1_value;
+		bool L_15;
+		L_15 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 4, L_11, L_13, 0, L_14, (0.0f), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+		int32_t L_16 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_0057:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:204>
+		int32_t L_17 = V_2;
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_18 = V_1;
+		NullCheck(L_18);
+		int32_t L_19 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_18)->max_length),NULL));
+		if ((((int32_t)L_17) < ((int32_t)L_19)))
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:205>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78982
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:209>
+		bool L_0 = __this->___U3CCanMonitorU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 78983
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_set_CanMonitor_m35C53E0C40A67FC1F5E37FCE5BB4DF3791B6D3BD (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:209>
+		bool L_0 = ___0_value;
+		__this->___U3CCanMonitorU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78984
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Monitor_mAD9EBADA7A8BE5B22E3E13D153EF6F99444A6D0B (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_source, float ___1_gain, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:214>
+		bool L_0;
+		L_0 = SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		int32_t L_2 = ___0_source;
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_3 = __this->___manifest;
+		NullCheck(L_3);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_4 = L_3->___sources;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((((int32_t)L_2) < ((int32_t)L_5)))
+		{
+			goto IL_001e;
+		}
+	}
+
+IL_001c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:214>
+		return (bool)0;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:215>
+		int32_t L_6 = ___0_source;
+		float L_7 = ___1_gain;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_8;
+		L_8 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), L_7, NULL);
+		float L_9;
+		L_9 = Math_Min_mE913811A2F7566294BF4649A434282634E7254B3((4.0f), L_8, NULL);
+		bool L_10;
+		L_10 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 8, L_6, 0, 0, L_9, (0.0f), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+		return L_10;
+	}
+}
+// Method Definition Index: 78985
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Levels_m87278C7B42D18B3DF0F970B032E0B1183D5FE825 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_peaks, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:221>
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:222>
+		bool L_0;
+		L_0 = SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		intptr_t L_1 = __this->___runtime;
+		bool L_2;
+		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
+		if (!L_2)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = ___0_peaks;
+		if (!L_3)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = ___0_peaks;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_6 = __this->___manifest;
+		NullCheck(L_6);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_7 = L_6->___sources;
+		NullCheck(L_7);
+		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_7)->max_length),NULL));
+		if ((((int32_t)L_5) < ((int32_t)L_8)))
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		intptr_t L_9 = __this->___runtime;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = ___0_peaks;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = ___0_peaks;
+		NullCheck(L_11);
+		int32_t L_12 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_11)->max_length),NULL));
+		int32_t L_13;
+		L_13 = SatieNative_satie_get_levels_m591272F074144E92DACC76EDEBB38FD7F8522521(L_9, L_10, L_12, NULL);
+		return (bool)((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0042:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 78986
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_HostPosition_m070C86537B9A1A4EDF5E1EFF665034C717A22692 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_host, float* ___1_x, float* ___2_y, float* ___3_z, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
+	float V_1 = 0.0f;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:229>
+		float* L_0 = ___1_x;
+		float* L_1 = ___2_y;
+		float* L_2 = ___3_z;
+		V_1 = (0.0f);
+		*(L_2) = (0.0f);
+		float L_3 = V_1;
+		float L_4 = L_3;
+		V_1 = L_4;
+		*(L_1) = L_4;
+		float L_5 = V_1;
+		*(L_0) = L_5;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:230>
+		String_t* L_6 = ___0_host;
+		if (!L_6)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* L_7 = __this->___hostAt;
+		String_t* L_8 = ___0_host;
+		NullCheck(L_7);
+		bool L_9;
+		L_9 = Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F(L_7, L_8, (&V_0), Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F_RuntimeMethod_var);
+		if (L_9)
+		{
+			goto IL_0027;
+		}
+	}
+
+IL_0025:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:230>
+		return (bool)0;
+	}
+
+IL_0027:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:231>
+		float* L_10 = ___1_x;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = V_0;
+		NullCheck(L_11);
+		int32_t L_12 = 0;
+		float L_13 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		*(L_10) = L_13;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:231>
+		float* L_14 = ___2_y;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_0;
+		NullCheck(L_15);
+		int32_t L_16 = 1;
+		float L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		*(L_14) = L_17;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:231>
+		float* L_18 = ___3_z;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_19 = V_0;
+		NullCheck(L_19);
+		int32_t L_20 = 2;
+		float L_21 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		*(L_18) = L_21;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:232>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78987
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_State_m18E8CD983A99D2E08FF2EBE36581DCAE498DD721 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t G_B3_0 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:238>
+		String_t* L_0 = ___0_name;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_2 = __this->___manifest;
+		NullCheck(L_2);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = L_2->___states;
+		String_t* L_4 = ___0_name;
+		int32_t L_5;
+		L_5 = Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA(L_3, L_4, Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA_RuntimeMethod_var);
+		G_B3_0 = L_5;
+		goto IL_001c;
+	}
+
+IL_001b:
+	{
+		G_B3_0 = (-1);
+	}
+
+IL_001c:
+	{
+		V_0 = G_B3_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:239>
+		String_t* L_6 = ___0_name;
+		bool L_7;
+		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
+		if (L_7)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		int32_t L_8 = V_0;
+		if ((((int32_t)L_8) >= ((int32_t)0)))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:239>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:240>
+		int32_t L_9 = V_0;
+		bool L_10;
+		L_10 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 7, 0, ((int32_t)il2cpp_codegen_add(L_9, 1)), 0, (0.0f), (0.0f), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+		return L_10;
+	}
+}
+// Method Definition Index: 78988
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_Event_mAF6D4E8AEEDD2519D24F7C0F46C6DA3A348E5C23 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, String_t* ___0_name, String_t* ___1_host, String_t* ___2_surface, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___3_position, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mBE06E3EDF7DCA89B978C192C8E03455D4358BFE2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* V_0 = NULL;
+	String_t* V_1 = NULL;
+	String_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* V_4 = NULL;
+	int32_t V_5 = 0;
+	SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* V_6 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_7 = NULL;
+	int32_t V_8 = 0;
+	uint32_t V_9 = 0;
+	String_t* V_10 = NULL;
+	String_t* G_B9_0 = NULL;
+	String_t* G_B17_0 = NULL;
+	int32_t G_B23_0 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:248>
+		String_t* L_0 = ___0_name;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		Dictionary_2_t9D74B96FF2D8890292C8B6BB44461C2796E76491* L_1 = __this->___events;
+		String_t* L_2 = ___0_name;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_TryGetValue_mBE06E3EDF7DCA89B978C192C8E03455D4358BFE2(L_1, L_2, (&V_0), Dictionary_2_TryGetValue_mBE06E3EDF7DCA89B978C192C8E03455D4358BFE2_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0015;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:248>
+		return 0;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:250>
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:251>
+		String_t* L_4 = ___2_surface;
+		bool L_5;
+		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		String_t* L_6 = ___1_host;
+		bool L_7;
+		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
+		if (L_7)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_8 = __this->___hostSurface;
+		String_t* L_9 = ___1_host;
+		NullCheck(L_8);
+		bool L_10;
+		L_10 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_8, L_9, (&V_1), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		if (L_10)
+		{
+			goto IL_0038;
+		}
+	}
+
+IL_0035:
+	{
+		G_B9_0 = ((String_t*)(NULL));
+		goto IL_0041;
+	}
+
+IL_0038:
+	{
+		String_t* L_11 = V_1;
+		G_B9_0 = L_11;
+		goto IL_0041;
+	}
+
+IL_003b:
+	{
+		String_t* L_12 = ___2_surface;
+		NullCheck(L_12);
+		String_t* L_13;
+		L_13 = String_ToLowerInvariant_mBE32C93DE27C5353FEA3FA654FC1DDBE3D0EB0F2(L_12, NULL);
+		G_B9_0 = L_13;
+	}
+
+IL_0041:
+	{
+		V_2 = G_B9_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:252>
+		V_3 = 0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:253>
+		SatieEventEntry_t6C4AB869E00A1819499315D2B8E15DEB4C582842* L_14 = V_0;
+		NullCheck(L_14);
+		SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* L_15 = L_14->___answers;
+		V_4 = L_15;
+		V_5 = 0;
+		goto IL_014a;
+	}
+
+IL_0054:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:253>
+		SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* L_16 = V_4;
+		int32_t L_17 = V_5;
+		NullCheck(L_16);
+		int32_t L_18 = L_17;
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		V_6 = L_19;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:255>
+		String_t* L_20 = ___1_host;
+		bool L_21;
+		L_21 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_20, NULL);
+		if (L_21)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_22 = V_6;
+		NullCheck(L_22);
+		String_t* L_23 = L_22->___host;
+		bool L_24;
+		L_24 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_23, NULL);
+		if (L_24)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_25 = V_6;
+		NullCheck(L_25);
+		String_t* L_26 = L_25->___host;
+		String_t* L_27 = ___1_host;
+		bool L_28;
+		L_28 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_26, L_27, NULL);
+		if (L_28)
+		{
+			goto IL_0144;
+		}
+	}
+
+IL_0083:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:256>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_29 = ___3_position;
+		V_7 = L_29;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:257>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_30 = V_7;
+		if (L_30)
+		{
+			goto IL_00c7;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:259>
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_31 = V_6;
+		NullCheck(L_31);
+		String_t* L_32 = L_31->___host;
+		bool L_33;
+		L_33 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_32, NULL);
+		if (!L_33)
+		{
+			goto IL_009c;
+		}
+	}
+	{
+		String_t* L_34 = ___1_host;
+		G_B17_0 = L_34;
+		goto IL_00a3;
+	}
+
+IL_009c:
+	{
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_35 = V_6;
+		NullCheck(L_35);
+		String_t* L_36 = L_35->___host;
+		G_B17_0 = L_36;
+	}
+
+IL_00a3:
+	{
+		V_10 = G_B17_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:260>
+		String_t* L_37 = V_10;
+		bool L_38;
+		L_38 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_37, NULL);
+		if (L_38)
+		{
+			goto IL_00bf;
+		}
+	}
+	{
+		Dictionary_2_t6D54CA26849041207A2397F80F015B2E007C1745* L_39 = __this->___hostAt;
+		String_t* L_40 = V_10;
+		NullCheck(L_39);
+		bool L_41;
+		L_41 = Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F(L_39, L_40, (&V_7), Dictionary_2_TryGetValue_mC8244554FC905A9E02F23738C302D8C82ABF000F_RuntimeMethod_var);
+		if (L_41)
+		{
+			goto IL_00c7;
+		}
+	}
+
+IL_00bf:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:260>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_42 = __this->___ears;
+		V_7 = L_42;
+	}
+
+IL_00c7:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:262>
+		String_t* L_43 = V_2;
+		bool L_44;
+		L_44 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_43, NULL);
+		if (L_44)
+		{
+			goto IL_00e0;
+		}
+	}
+	{
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_45 = V_6;
+		NullCheck(L_45);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_46 = L_45->___surfaces;
+		String_t* L_47 = V_2;
+		int32_t L_48;
+		L_48 = Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA(L_46, L_47, Array_IndexOf_TisString_t_mC740B072B4FB746CC445F9FD113E6DD0796062FA_RuntimeMethod_var);
+		G_B23_0 = ((int32_t)il2cpp_codegen_add(L_48, 1));
+		goto IL_00e1;
+	}
+
+IL_00e0:
+	{
+		G_B23_0 = 0;
+	}
+
+IL_00e1:
+	{
+		V_8 = G_B23_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:264>
+		Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* L_49 = __this->___sequence;
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_50 = V_6;
+		NullCheck(L_50);
+		int32_t L_51 = L_50->___source;
+		NullCheck(L_49);
+		bool L_52;
+		L_52 = Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605(L_49, L_51, (&V_9), Dictionary_2_TryGetValue_mFD3AC7FF3135A2F96FD773BBE87E3638ED2DC605_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:265>
+		Dictionary_2_t6A075724755C7A5DCAD6974ABDEC33484D2EA941* L_53 = __this->___sequence;
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_54 = V_6;
+		NullCheck(L_54);
+		int32_t L_55 = L_54->___source;
+		uint32_t L_56 = V_9;
+		int32_t L_57 = ((int32_t)il2cpp_codegen_add((int32_t)L_56, 1));
+		V_9 = L_57;
+		NullCheck(L_53);
+		Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA(L_53, L_55, L_57, Dictionary_2_set_Item_m8A5D89A88626E5D1C4EC173C7E833ACAC3DDE2FA_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:266>
+		SatieAnswer_t100286F3C5D59B5B764F30F8156158D7DD63449D* L_58 = V_6;
+		NullCheck(L_58);
+		int32_t L_59 = L_58->___source;
+		int32_t L_60 = V_8;
+		uint32_t L_61 = V_9;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_62 = V_7;
+		NullCheck(L_62);
+		int32_t L_63 = 0;
+		float L_64 = (L_62)->GetAt(static_cast<il2cpp_array_size_t>(L_63));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_65 = V_7;
+		NullCheck(L_65);
+		int32_t L_66 = 1;
+		float L_67 = (L_65)->GetAt(static_cast<il2cpp_array_size_t>(L_66));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_68 = V_7;
+		NullCheck(L_68);
+		int32_t L_69 = 2;
+		float L_70 = (L_68)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
+		bool L_71;
+		L_71 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 1, L_59, L_60, L_61, L_64, L_67, L_70, (0.0f), (0.0f), (0.0f), NULL);
+		if (!L_71)
+		{
+			goto IL_0144;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:266>
+		int32_t L_72 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_72, 1));
+	}
+
+IL_0144:
+	{
+		int32_t L_73 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_73, 1));
+	}
+
+IL_014a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:253>
+		int32_t L_74 = V_5;
+		SatieAnswerU5BU5D_tD67F754595E34BBC2B6650D71F82CA35EC6C97D2* L_75 = V_4;
+		NullCheck(L_75);
+		int32_t L_76 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_75)->max_length),NULL));
+		if ((((int32_t)L_74) < ((int32_t)L_76)))
+		{
+			goto IL_0054;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:268>
+		int32_t L_77 = V_3;
+		return L_77;
+	}
+}
+// Method Definition Index: 78989
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_PublishDistance_m099C9EF088F49FCCBE40334AFC00158802FFD71A (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m33104C7845A73266AC6BCF16A3CC3E7866E8B969_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB6AEA0E1C14F83A795D9998880B030CBF2D8172D);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* V_0 = NULL;
+	SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* V_1 = NULL;
+	int32_t V_2 = 0;
+	SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* V_3 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_4 = NULL;
+	float V_5 = 0.0f;
+	float V_6 = 0.0f;
+	float V_7 = 0.0f;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:274>
+		Dictionary_2_tD966BC95A14A3A8915BBFB158BF747ABB18D51A4* L_0 = __this->___signals;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C(L_0, _stringLiteralB6AEA0E1C14F83A795D9998880B030CBF2D8172D, (&V_0), Dictionary_2_TryGetValue_mF9478B4D631BFD2412ADBA90E8C74EFDAD73E37C_RuntimeMethod_var);
+		if (L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:274>
+		return;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:275>
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_2 = V_0;
+		NullCheck(L_2);
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_3 = L_2->___bindings;
+		V_1 = L_3;
+		V_2 = 0;
+		goto IL_00b3;
+	}
+
+IL_0023:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:275>
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_4 = V_1;
+		int32_t L_5 = V_2;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		V_3 = L_7;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:278>
+		Dictionary_2_t7318F453520192D4630D9C042513BF43E881DB16* L_8 = __this->___sourceAt;
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_9 = V_3;
+		NullCheck(L_9);
+		int32_t L_10 = L_9->___source;
+		NullCheck(L_8);
+		bool L_11;
+		L_11 = Dictionary_2_TryGetValue_m33104C7845A73266AC6BCF16A3CC3E7866E8B969(L_8, L_10, (&V_4), Dictionary_2_TryGetValue_m33104C7845A73266AC6BCF16A3CC3E7866E8B969_RuntimeMethod_var);
+		if (!L_11)
+		{
+			goto IL_00af;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:279>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = V_4;
+		NullCheck(L_12);
+		int32_t L_13 = 0;
+		float L_14 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = __this->___ears;
+		NullCheck(L_15);
+		int32_t L_16 = 0;
+		float L_17 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		V_5 = ((float)il2cpp_codegen_subtract(L_14, L_17));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:279>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = V_4;
+		NullCheck(L_18);
+		int32_t L_19 = 1;
+		float L_20 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_21 = __this->___ears;
+		NullCheck(L_21);
+		int32_t L_22 = 1;
+		float L_23 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
+		V_6 = ((float)il2cpp_codegen_subtract(L_20, L_23));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:279>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = V_4;
+		NullCheck(L_24);
+		int32_t L_25 = 2;
+		float L_26 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_25));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = __this->___ears;
+		NullCheck(L_27);
+		int32_t L_28 = 2;
+		float L_29 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		V_7 = ((float)il2cpp_codegen_subtract(L_26, L_29));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:280>
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_30 = V_3;
+		NullCheck(L_30);
+		int32_t L_31 = L_30->___source;
+		SatieBinding_t8FB27B5BF22BFCEB3D3C06FBF19843DCDF591B25* L_32 = V_3;
+		NullCheck(L_32);
+		int32_t L_33 = L_32->___slot;
+		float L_34 = V_5;
+		float L_35 = V_5;
+		float L_36 = V_6;
+		float L_37 = V_6;
+		float L_38 = V_7;
+		float L_39 = V_7;
+		double L_40 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_34, L_35)), ((float)il2cpp_codegen_multiply(L_36, L_37)))), ((float)il2cpp_codegen_multiply(L_38, L_39)))),NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_41;
+		L_41 = sqrt(L_40);
+		float L_42 = (il2cpp_codegen_conv<float,double,double,false,false>(L_41,NULL));
+		bool L_43;
+		L_43 = SatieSession_Send_mAC12C7F9F888D376E5A1E0857E0A6BE908CC51AD(__this, 4, L_31, L_33, 0, L_42, (0.0f), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
+	}
+
+IL_00af:
+	{
+		int32_t L_44 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_44, 1));
+	}
+
+IL_00b3:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:275>
+		int32_t L_45 = V_2;
+		SatieBindingU5BU5D_t5FA99AD06FE09C56A376A96D0FF112B5831DAB3C* L_46 = V_1;
+		NullCheck(L_46);
+		int32_t L_47 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_46)->max_length),NULL));
+		if ((((int32_t)L_45) < ((int32_t)L_47)))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:282>
+		return;
+	}
+}
+// Method Definition Index: 78990
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Render_mD5DCF3C22F5DDF6839E1511BE93C4A3BC62BF3E6 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_stereo, int32_t ___1_frames, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:287>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (L_1)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = ___0_stereo;
+		if (!L_2)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		int32_t L_3 = ___1_frames;
+		if ((((int32_t)L_3) <= ((int32_t)0)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = ___0_stereo;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		int32_t L_6 = ___1_frames;
+		if ((((int32_t)L_5) >= ((int32_t)((int32_t)il2cpp_codegen_multiply(L_6, 2)))))
+		{
+			goto IL_0023;
+		}
+	}
+
+IL_0021:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:287>
+		return (bool)0;
+	}
+
+IL_0023:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:288>
+		int32_t L_7 = ___1_frames;
+		if ((((int32_t)L_7) > ((int32_t)((int32_t)4096))))
+		{
+			goto IL_0054;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_8 = ___0_stereo;
+		NullCheck(L_8);
+		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
+		int32_t L_10 = ___1_frames;
+		if ((!(((uint32_t)L_9) == ((uint32_t)((int32_t)il2cpp_codegen_multiply(L_10, 2))))))
+		{
+			goto IL_0054;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:290>
+		intptr_t L_11 = __this->___runtime;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = ___0_stereo;
+		int32_t L_13 = ___1_frames;
+		int32_t L_14;
+		L_14 = SatieNative_satie_render_m239E3977EF86D1BEFEE79D91EF164C757CA2EA3C(L_11, L_12, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:290>
+		return (bool)0;
+	}
+
+IL_0044:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:291>
+		int64_t* L_15 = (int64_t*)(&__this->___rendered);
+		int32_t L_16 = ___1_frames;
+		int64_t L_17 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int64_t L_18;
+		L_18 = Interlocked_Add_mA249C56CFA55BD18AB381A69C4138FF538A15EA1(L_15, L_17, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:292>
+		return (bool)1;
+	}
+
+IL_0054:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:295>
+		V_0 = 0;
+		goto IL_00c4;
+	}
+
+IL_0058:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:297>
+		int32_t L_19 = ___1_frames;
+		int32_t L_20 = V_0;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_21;
+		L_21 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(((int32_t)4096), ((int32_t)il2cpp_codegen_subtract(L_19, L_20)), NULL);
+		V_1 = L_21;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:298>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_22 = __this->___scratch;
+		if (!L_22)
+		{
+			goto IL_007b;
+		}
+	}
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_23 = __this->___scratch;
+		NullCheck(L_23);
+		int32_t L_24 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_23)->max_length),NULL));
+		int32_t L_25 = V_1;
+		if ((((int32_t)L_24) == ((int32_t)((int32_t)il2cpp_codegen_multiply(L_25, 2)))))
+		{
+			goto IL_0089;
+		}
+	}
+
+IL_007b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:298>
+		int32_t L_26 = V_1;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_26, 2)));
+		__this->___scratch = L_27;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___scratch), (void*)L_27);
+	}
+
+IL_0089:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:299>
+		intptr_t L_28 = __this->___runtime;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_29 = __this->___scratch;
+		int32_t L_30 = V_1;
+		int32_t L_31;
+		L_31 = SatieNative_satie_render_m239E3977EF86D1BEFEE79D91EF164C757CA2EA3C(L_28, L_29, L_30, NULL);
+		if (!L_31)
+		{
+			goto IL_009f;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:299>
+		return (bool)0;
+	}
+
+IL_009f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:300>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_32 = __this->___scratch;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_33 = ___0_stereo;
+		int32_t L_34 = V_0;
+		int32_t L_35 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_32, 0, (RuntimeArray*)L_33, ((int32_t)il2cpp_codegen_multiply(L_34, 2)), ((int32_t)il2cpp_codegen_multiply(L_35, 2)), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:301>
+		int64_t* L_36 = (int64_t*)(&__this->___rendered);
+		int32_t L_37 = V_1;
+		int64_t L_38 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_37,NULL));
+		int64_t L_39;
+		L_39 = Interlocked_Add_mA249C56CFA55BD18AB381A69C4138FF538A15EA1(L_36, L_38, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:302>
+		int32_t L_40 = V_0;
+		int32_t L_41 = V_1;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_40, L_41));
+	}
+
+IL_00c4:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:295>
+		int32_t L_42 = V_0;
+		int32_t L_43 = ___1_frames;
+		if ((((int32_t)L_42) < ((int32_t)L_43)))
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:304>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78991
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_EnableObjects_m1EC47C7FE8DDF49EADE4A75E4DBAB307742DE042 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:313>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (L_1)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		intptr_t L_2 = __this->___runtime;
+		int32_t L_3;
+		L_3 = SatieNative_satie_enable_objects_m768C21D78AA46CB35EA60F19AFE65B259C2F8284(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+
+IL_001f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:313>
+		return (bool)0;
+	}
+
+IL_0021:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:314>
+		intptr_t L_4 = __this->___runtime;
+		uint32_t L_5;
+		L_5 = SatieNative_satie_voice_capacity_mCAE011BEE1E8C7322FC8EF3480E31DCF73624584(L_4, NULL);
+		SatieSession_set_VoiceSlots_mC240378D9B49C3EE61818E5BDC30D9F6B6BA45B2_inline(__this, (int32_t)L_5, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:315>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78992
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:318>
+		int32_t L_0 = __this->___U3CVoiceSlotsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 78993
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_set_VoiceSlots_mC240378D9B49C3EE61818E5BDC30D9F6B6BA45B2 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:318>
+		int32_t L_0 = ___0_value;
+		__this->___U3CVoiceSlotsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78994
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_RenderObjects_mEF4F27C7CD76859105E058A2C31713B8C9FF5EC7 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_frames, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:323>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		int32_t L_2;
+		L_2 = SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6_inline(__this, NULL);
+		if (!L_2)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		int32_t L_3 = ___0_frames;
+		if ((((int32_t)L_3) <= ((int32_t)0)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		int32_t L_4 = ___0_frames;
+		if ((((int32_t)L_4) <= ((int32_t)((int32_t)4096))))
+		{
+			goto IL_0028;
+		}
+	}
+
+IL_0026:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:323>
+		return (bool)0;
+	}
+
+IL_0028:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:324>
+		intptr_t L_5 = __this->___runtime;
+		int32_t L_6 = ___0_frames;
+		int32_t L_7;
+		L_7 = SatieNative_satie_render_objects_mE54CBB2A2A94410029E8D3B7E1235B4C8997D3A2(L_5, L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:324>
+		return (bool)0;
+	}
+
+IL_0038:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:325>
+		int64_t* L_8 = (int64_t*)(&__this->___rendered);
+		int32_t L_9 = ___0_frames;
+		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int64_t L_11;
+		L_11 = Interlocked_Add_mA249C56CFA55BD18AB381A69C4138FF538A15EA1(L_8, L_10, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:326>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 78995
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_CopyVoice_m9E2A9E66336A34BFACF6EC8377B2A563B95F2D75 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_slot, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_mono, int32_t ___2_frames, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:329>
+		intptr_t L_0 = __this->___runtime;
+		int32_t L_1 = ___0_slot;
+		intptr_t L_2;
+		L_2 = SatieNative_satie_voice_block_mC5E84DE6A827ECB39592BDFE07CEBD25A5090D96(L_0, L_1, NULL);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = ___1_mono;
+		int32_t L_4 = ___2_frames;
+		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Marshal_Copy_m4744F803E7E605726758725D11D157455BD43775(L_2, L_3, 0, L_4, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:329>
+		return;
+	}
+}
+// Method Definition Index: 78996
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_CopyAmbient_m1A7C9D0D1ADA5252F629CC31CBED6230874F19C6 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_stereo, int32_t ___1_frames, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:331>
+		intptr_t L_0 = __this->___runtime;
+		intptr_t L_1;
+		L_1 = SatieNative_satie_ambient_block_mB3A7BBDED6E0E6B6D2F21CE8CF402AF742A7C72B(L_0, NULL);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = ___0_stereo;
+		int32_t L_3 = ___1_frames;
+		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Marshal_Copy_m4744F803E7E605726758725D11D157455BD43775(L_1, L_2, 0, ((int32_t)il2cpp_codegen_multiply(L_3, 2)), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:331>
+		return;
+	}
+}
+// Method Definition Index: 78997
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieSession_Voices_mD771B29BACFDA082BA5F9D3419A87514419DEE88 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* ___0_table, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:333>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
+		if (!L_1)
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_2 = ___0_table;
+		if (!L_2)
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		intptr_t L_3 = __this->___runtime;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_4 = ___0_table;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_5 = ___0_table;
+		NullCheck(L_5);
+		int32_t L_6 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_5)->max_length),NULL));
+		int32_t L_7;
+		L_7 = SatieNative_satie_get_voices_m19169BCE767192B052E03DF5D8B87F32FC131B5A(L_3, L_4, L_6, NULL);
+		return (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0028:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 78998
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieStats_tE95182638479195B02E190262D08B3B926680E6C SatieSession_Stats_m83E5272542CEE1116F6E2FD70199E4BAEBCF39AE (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	SatieStats_tE95182638479195B02E190262D08B3B926680E6C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	SatieStats_tE95182638479195B02E190262D08B3B926680E6C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:339>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (!L_1)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:339>
+		il2cpp_codegen_initobj((&V_1), sizeof(SatieStats_tE95182638479195B02E190262D08B3B926680E6C));
+		SatieStats_tE95182638479195B02E190262D08B3B926680E6C L_2 = V_1;
+		return L_2;
+	}
+
+IL_001c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:340>
+		intptr_t L_3 = __this->___runtime;
+		int32_t L_4;
+		L_4 = SatieNative_satie_get_stats_mD083CE9B0CD95AD3E768DEC4B137873B2A4357AF(L_3, (&V_0), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:341>
+		SatieStats_tE95182638479195B02E190262D08B3B926680E6C L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 78999
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8 (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:347>
+		intptr_t L_0 = __this->___runtime;
+		bool L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (!L_1)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:347>
+		return;
+	}
+
+IL_0013:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:348>
+		intptr_t L_2 = __this->___runtime;
+		SatieNative_satie_destroy_m1DB6463F97D3CE3D132A90596E683B007B038CDA(L_2, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:349>
+		__this->___runtime = 0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:350>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 79000
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:14>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline(NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 79001
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCore_Fire_mDF16DE4D8D3A4AFE6B50CCA87C6D0498748138AF (String_t* ___0_eventName, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:15>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_000f:
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_eventName;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_2);
+		int32_t L_5;
+		L_5 = SatieCoreBehaviour_Fire_m74BD78FDEF61963130292EF01AE544B64C038423(L_2, L_3, (String_t*)NULL, (String_t*)NULL, (bool)0, L_4, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 79002
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCore_Fire_mC8CC043AEA8629B79CA2404C018329FE27D47C01 (String_t* ___0_eventName, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, String_t* ___2_surface, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:16>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_000f:
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_eventName;
+		String_t* L_4 = ___2_surface;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ___1_position;
+		NullCheck(L_2);
+		int32_t L_6;
+		L_6 = SatieCoreBehaviour_Fire_m74BD78FDEF61963130292EF01AE544B64C038423(L_2, L_3, (String_t*)NULL, L_4, (bool)1, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 79003
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCore_HostEvent_mE77CB6A8A5BFAE888D4E8C193C23E39CC02C8158 (String_t* ___0_host, String_t* ___1_eventName, String_t* ___2_surface, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:17>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_000f:
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___1_eventName;
+		String_t* L_4 = ___0_host;
+		String_t* L_5 = ___2_surface;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_2);
+		int32_t L_7;
+		L_7 = SatieCoreBehaviour_Fire_m74BD78FDEF61963130292EF01AE544B64C038423(L_2, L_3, L_4, L_5, (bool)0, L_6, NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 79004
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCore_SetHostSurface_m777DD135A47FD2FB7E3460C8E7017FD2CBF541CF (String_t* ___0_host, String_t* ___1_surface, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:18>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		NullCheck(L_2);
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_3;
+		L_3 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:18>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_4;
+		L_4 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		NullCheck(L_4);
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_5;
+		L_5 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(L_4, NULL);
+		String_t* L_6 = ___0_host;
+		String_t* L_7 = ___1_surface;
+		NullCheck(L_5);
+		SatieSession_SetHostSurface_mAF2B867DEAA093204FBB70504E81FBFD53952A9D(L_5, L_6, L_7, NULL);
+	}
+
+IL_002a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:18>
+		return;
+	}
+}
+// Method Definition Index: 79005
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCore_Signal_mD768C169BD9BA665C0E5A22903DBA4C35D2DEE91 (String_t* ___0_name, float ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:19>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_name;
+		float L_4 = ___1_value;
+		NullCheck(L_2);
+		bool L_5;
+		L_5 = SatieCoreBehaviour_Signal_mC18E1BE5AE9C0E1629AA1E36BE85FEBD0EFF4F53(L_2, L_3, L_4, NULL);
+		return L_5;
+	}
+
+IL_001a:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 79006
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCore_State_m041A1E826BDDFA7CC559469706BB2468210CE074 (String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:20>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_name;
+		NullCheck(L_2);
+		bool L_4;
+		L_4 = SatieCoreBehaviour_State_m2A3270C828C1B25113E52BCD54D26318A2D0E844(L_2, L_3, NULL);
+		return L_4;
+	}
+
+IL_0019:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 79007
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCore_Bind_mE750269D92E956A487799440B2020C6C0FE406FE (String_t* ___0_host, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_target, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:21>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:21>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_host;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___1_target;
+		NullCheck(L_2);
+		SatieCoreBehaviour_Bind_m3007A3F4BFAFDCCD4BBD910CF8C265E8290139D8(L_2, L_3, L_4, NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 79008
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCore_Unbind_mE62DF845642462A81B54FCD95296FFDB88682FA9 (String_t* ___0_host, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:22>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:22>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCore_get_B_m59482CF3164FC0CBB526CB9A660F43E9E86E7280(NULL);
+		String_t* L_3 = ___0_host;
+		NullCheck(L_2);
+		SatieCoreBehaviour_Unbind_mF5BBCD42867FC952DFB0516FD94A158941AE5232(L_2, L_3, NULL);
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:22>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 79009
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieVoiceOutput_OnAudioFilterRead_mE3DC18C533083DC1BFF4E926737016018ED4093D (SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_data, int32_t ___1_channels, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t G_B3_0 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:46>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0 = __this->___owner;
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:47>
+		int32_t L_1 = ___1_channels;
+		if ((((int32_t)L_1) > ((int32_t)0)))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		G_B3_0 = 0;
+		goto IL_0013;
+	}
+
+IL_000e:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		int32_t L_4 = ___1_channels;
+		G_B3_0 = ((int32_t)(L_3/L_4));
+	}
+
+IL_0013:
+	{
+		V_1 = G_B3_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:48>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = __this->___mono;
+		NullCheck(L_5);
+		int32_t L_6 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_5)->max_length),NULL));
+		int32_t L_7 = V_1;
+		if ((((int32_t)L_6) >= ((int32_t)L_7)))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:48>
+		int32_t L_8 = V_1;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_8);
+		__this->___mono = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mono), (void*)L_9);
+	}
+
+IL_002b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:49>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_10 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_11;
+		L_11 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_11)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_12 = V_0;
+		int32_t L_13 = __this->___slot;
+		int64_t* L_14 = (int64_t*)(&__this->___taken);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = __this->___mono;
+		int32_t L_16 = V_1;
+		NullCheck(L_12);
+		bool L_17;
+		L_17 = SatieCoreBehaviour_TakeVoice_mDCF18FE98EA8332CE8EBD98C4624A27670B1D01F(L_12, L_13, L_14, L_15, L_16, NULL);
+		if (L_17)
+		{
+			goto IL_005a;
+		}
+	}
+
+IL_004f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:49>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = ___0_data;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_19 = ___0_data;
+		NullCheck(L_19);
+		int32_t L_20 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_19)->max_length),NULL));
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_18, 0, L_20, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:49>
+		return;
+	}
+
+IL_005a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:50>
+		V_2 = 0;
+		goto IL_0085;
+	}
+
+IL_005e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:51>
+		V_3 = 0;
+		goto IL_007d;
+	}
+
+IL_0062:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:52>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_21 = ___0_data;
+		int32_t L_22 = V_2;
+		int32_t L_23 = ___1_channels;
+		int32_t L_24 = V_3;
+		NullCheck(L_21);
+		float* L_25 = ((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_22, L_23)), L_24)))));
+		float L_26 = *(L_25);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = __this->___mono;
+		int32_t L_28 = V_2;
+		NullCheck(L_27);
+		int32_t L_29 = L_28;
+		float L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
+		*(L_25) = ((float)il2cpp_codegen_multiply(L_26, L_30));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:51>
+		int32_t L_31 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_31, 1));
+	}
+
+IL_007d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:51>
+		int32_t L_32 = V_3;
+		int32_t L_33 = ___1_channels;
+		if ((((int32_t)L_32) < ((int32_t)L_33)))
+		{
+			goto IL_0062;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:50>
+		int32_t L_34 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_34, 1));
+	}
+
+IL_0085:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:50>
+		int32_t L_35 = V_2;
+		int32_t L_36 = V_1;
+		if ((((int32_t)L_35) < ((int32_t)L_36)))
+		{
+			goto IL_005e;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:53>
+		return;
+	}
+}
+// Method Definition Index: 79010
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieVoiceOutput__ctor_mF4978C6858B2942C56EB85CB8B21DD84EA04A6C0 (SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:42>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___mono = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mono), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 79011
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:59>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0 = ((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79012
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Instance_mCC758276ED198E28D0F4BABEB109EE60A08DA0D0 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:59>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0 = ___0_value;
+		((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 79013
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:72>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0 = __this->___U3CSessionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79014
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:72>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0 = ___0_value;
+		__this->___U3CSessionU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSessionU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 79015
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_add_Loaded_m12E34A5A2A03AEA8023A32ECF4ACF3BCC68BC70F (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___Loaded;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___Loaded);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = il2cpp_intrinsic_interlocked_compare_exchange(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 79016
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_remove_Loaded_mFE423FEDD02F9925C05F39BF7988B44CEC7461AD (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___Loaded;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___Loaded);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = il2cpp_intrinsic_interlocked_compare_exchange(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 79017
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCoreBehaviour_get_Loads_mE85CA6DD635ADE378E4D6548D94004184D7D2391 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:102>
+		int32_t L_0 = __this->___U3CLoadsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79018
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Loads_m10233743DEEB1E04D7DD1999594F1EE7DF530710 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:102>
+		int32_t L_0 = ___0_value;
+		__this->___U3CLoadsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 79019
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieStats_tE95182638479195B02E190262D08B3B926680E6C SatieCoreBehaviour_get_Stats_m0BD762E92120F3305A19213CF4694E763A0AF774 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:104>
+		SatieStats_tE95182638479195B02E190262D08B3B926680E6C L_0 = __this->___statsPublished;
+		return L_0;
+	}
+}
+// Method Definition Index: 79020
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Boot_mCF6119E9227BE6B27290417F6FFC45331847906C (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral283044DA705B1425B9F6D27ABA386EBC2B935EA5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:111>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:111>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:112>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_2;
+		L_2 = Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2(_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08, Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:112>
+		return;
+	}
+
+IL_0021:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:113>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_4, _stringLiteral283044DA705B1425B9F6D27ABA386EBC2B935EA5, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:114>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = L_4;
+		NullCheck(L_5);
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_6;
+		L_6 = GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F(L_5, GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:115>
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:116>
+		return;
+	}
+}
+// Method Definition Index: 79021
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Awake_mF5DDEE45F4C684CE2D4F2EF0FB3E6DF8E15C89C4 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral86FA0C1D4136790EF841B73FC293A7B6BFE9C2CE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA4D64851DECDA9A83548184BB91A722A1AFAA756);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA62DB32F09E7B8D89CAEA60E112028AC199A45BE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCB16C63A82974A0231DC688B70781F85752A7AB0);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* V_0 = NULL;
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* V_1 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_2 = NULL;
+	int32_t V_3 = 0;
+	String_t* V_4 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* G_B6_0 = NULL;
+	TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* G_B9_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:120>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0;
+		L_0 = SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_2;
+		L_2 = SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, __this, NULL);
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:120>
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:120>
+		return;
+	}
+
+IL_0021:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:121>
+		SatieCoreBehaviour_set_Instance_mCC758276ED198E28D0F4BABEB109EE60A08DA0D0_inline(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:122>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_4 = __this->___bundle;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_5)
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_6;
+		L_6 = Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2(_stringLiteralCB16C63A82974A0231DC688B70781F85752A7AB0, Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		G_B6_0 = L_6;
+		goto IL_0047;
+	}
+
+IL_0041:
+	{
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_7 = __this->___bundle;
+		G_B6_0 = L_7;
+	}
+
+IL_0047:
+	{
+		V_0 = G_B6_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:123>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_8 = __this->___manifestJson;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_9;
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_9)
+		{
+			goto IL_0062;
+		}
+	}
+	{
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_10;
+		L_10 = Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2(_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08, Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		G_B9_0 = L_10;
+		goto IL_0068;
+	}
+
+IL_0062:
+	{
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_11 = __this->___manifestJson;
+		G_B9_0 = L_11;
+	}
+
+IL_0068:
+	{
+		V_1 = G_B9_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:124>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_12 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_13)
+		{
+			goto IL_007b;
+		}
+	}
+	{
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_14 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_15;
+		L_15 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_15)
+		{
+			goto IL_0086;
+		}
+	}
+
+IL_007b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:124>
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral86FA0C1D4136790EF841B73FC293A7B6BFE9C2CE, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:124>
+		return;
+	}
+
+IL_0086:
+	{
+	}
+	try
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:127>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_16 = V_0;
+		NullCheck(L_16);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17;
+		L_17 = TextAsset_get_bytes_m244B31755642C9623B570FC96B9A04523B1E5178(L_16, NULL);
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_18 = V_1;
+		NullCheck(L_18);
+		String_t* L_19;
+		L_19 = TextAsset_get_text_m36846042E3CF3D9DD337BF3F8B2B1902D10C8FD9(L_18, NULL);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_20;
+		L_20 = JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373(L_19, JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		int32_t L_21;
+		L_21 = AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D(NULL);
+		int32_t L_22 = __this->___maxVoices;
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_23 = (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7*)il2cpp_codegen_object_new(SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7_il2cpp_TypeInfo_var);
+		SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC(L_23, L_17, L_20, L_21, L_22, NULL);
+		SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407_inline(__this, L_23, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:128>
+		goto IL_00bf;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00b0;
+		}
+		throw e;
+	}
+
+CATCH_00b0:
+	{
+		Exception_t* L_24 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:129>
+		NullCheck(L_24);
+		String_t* L_25;
+		L_25 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_24);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_25, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:129>
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0181;
+	}
+
+IL_00bf:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:130>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_26;
+		L_26 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_26);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_27;
+		L_27 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_26, NULL);
+		NullCheck(L_27);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_28 = L_27->___notRendered;
+		V_2 = L_28;
+		V_3 = 0;
+		goto IL_00ee;
+	}
+
+IL_00d4:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:130>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_29 = V_2;
+		int32_t L_30 = V_3;
+		NullCheck(L_29);
+		int32_t L_31 = L_30;
+		String_t* L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
+		V_4 = L_32;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:130>
+		String_t* L_33 = V_4;
+		String_t* L_34;
+		L_34 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralA62DB32F09E7B8D89CAEA60E112028AC199A45BE, L_33, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_34, NULL);
+		int32_t L_35 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+	}
+
+IL_00ee:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:130>
+		int32_t L_36 = V_3;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_37 = V_2;
+		NullCheck(L_37);
+		int32_t L_38 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_37)->max_length),NULL));
+		if ((((int32_t)L_36) < ((int32_t)L_38)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:131>
+		SatieCoreBehaviour_SizeMixer_mBCD14F94C327109448865020E13A0CE457AD8849(__this, (SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581*)NULL, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:132>
+		SatieCoreBehaviour_BindByName_mE4C1F7370684029BA61EE2D7EA867216FF9CC439(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:133>
+		int32_t L_39 = __this->___output;
+		if (L_39)
+		{
+			goto IL_011c;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_40;
+		L_40 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_40);
+		bool L_41;
+		L_41 = SatieSession_EnableObjects_m1EC47C7FE8DDF49EADE4A75E4DBAB307742DE042(L_40, NULL);
+		if (!L_41)
+		{
+			goto IL_011c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:133>
+		SatieCoreBehaviour_BuildVoiceSources_mFAE8A5A39732504762E4501AE4EC77941EC1752E(__this, NULL);
+	}
+
+IL_011c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:135>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_42;
+		L_42 = Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B(__this, Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:136>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_43 = L_42;
+		int32_t L_44;
+		L_44 = AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D(NULL);
+		int32_t L_45;
+		L_45 = AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D(NULL);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_46;
+		L_46 = AudioClip_Create_mE8111F06981E42666B6A9A59D0A3EBE002D2CDFB(_stringLiteralA4D64851DECDA9A83548184BB91A722A1AFAA756, L_44, 2, L_45, (bool)0, NULL);
+		NullCheck(L_43);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_43, L_46, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:137>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_47 = L_43;
+		NullCheck(L_47);
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_47, (bool)1, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:138>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_48 = L_47;
+		NullCheck(L_48);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_48, (0.0f), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:139>
+		NullCheck(L_48);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_48, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:140>
+		il2cpp_codegen_memory_barrier();
+		__this->___live = (bool)1;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:141>
+		int32_t L_49;
+		L_49 = SatieCoreBehaviour_get_Loads_mE85CA6DD635ADE378E4D6548D94004184D7D2391_inline(__this, NULL);
+		V_3 = L_49;
+		int32_t L_50 = V_3;
+		SatieCoreBehaviour_set_Loads_m10233743DEEB1E04D7DD1999594F1EE7DF530710_inline(__this, ((int32_t)il2cpp_codegen_add(L_50, 1)), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:142>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_51 = __this->___Loaded;
+		if (!L_51)
+		{
+			goto IL_0181;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:142>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_52 = __this->___Loaded;
+		NullCheck(L_52);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_52, NULL);
+	}
+
+IL_0181:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:143>
+		return;
+	}
+}
+// Method Definition Index: 79022
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_Reload_m91D4E7E14985B5F36C1A757F49F97D7B93FC8BA7 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bytes, String_t* ___1_json, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE66072CB700DC8779677C938F8038F237BFF6E31);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* V_0 = NULL;
+	SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* V_1 = NULL;
+	Exception_t* V_2 = NULL;
+	bool V_3 = false;
+	RuntimeObject* V_4 = NULL;
+	bool V_5 = false;
+	Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	int32_t V_8 = 0;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:149>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_bytes;
+		if (!L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		String_t* L_2 = ___1_json;
+		if (L_2)
+		{
+			goto IL_0010;
+		}
+	}
+
+IL_000e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:149>
+		return (bool)0;
+	}
+
+IL_0010:
+	{
+	}
+	try
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:151>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_bytes;
+		String_t* L_4 = ___1_json;
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_5;
+		L_5 = JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373(L_4, JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		int32_t L_6;
+		L_6 = AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D(NULL);
+		int32_t L_7 = __this->___maxVoices;
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_8 = (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7*)il2cpp_codegen_object_new(SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7_il2cpp_TypeInfo_var);
+		SatieSession__ctor_m4E41E8B97F1AAD5E5AF6258414455E0D3790F8EC(L_8, L_3, L_5, L_6, L_7, NULL);
+		V_0 = L_8;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:151>
+		goto IL_0048;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (Exception_t_il2cpp_TypeInfo_var, il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_002b;
+		}
+		throw e;
+	}
+
+CATCH_002b:
+	{
+		Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:152>
+		V_2 = L_9;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:152>
+		Exception_t* L_10 = V_2;
+		NullCheck(L_10);
+		String_t* L_11;
+		L_11 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_10);
+		String_t* L_12;
+		L_12 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAD16C42234012A22269943C3668EE041B0DF0590)), L_11, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_12, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:152>
+		V_3 = (bool)0;
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0169;
+	}
+
+IL_0048:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:153>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_13 = __this->___voiceNodes;
+		NullCheck(L_13);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:154>
+		if (!((!(((uint64_t)(((RuntimeArray*)L_13)->max_length)) <= ((uint32_t)0)))? 1 : 0))
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_14 = V_0;
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = SatieSession_EnableObjects_m1EC47C7FE8DDF49EADE4A75E4DBAB307742DE042(L_14, NULL);
+		if (!L_15)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_16 = V_0;
+		NullCheck(L_16);
+		int32_t L_17;
+		L_17 = SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6_inline(L_16, NULL);
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_18 = __this->___voiceNodes;
+		NullCheck(L_18);
+		int32_t L_19 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_18)->max_length),NULL));
+		if ((((int32_t)L_17) == ((int32_t)L_19)))
+		{
+			goto IL_007e;
+		}
+	}
+
+IL_006c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:156>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_20 = V_0;
+		NullCheck(L_20);
+		SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8(L_20, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:157>
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralE66072CB700DC8779677C938F8038F237BFF6E31, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:158>
+		return (bool)0;
+	}
+
+IL_007e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:160>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_21;
+		L_21 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_21);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_22;
+		L_22 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_21, NULL);
+		V_1 = L_22;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:162>
+		RuntimeObject* L_23 = __this->___blockLock;
+		V_4 = L_23;
+		V_5 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00b2:
+			{
+				{
+					bool L_24 = V_5;
+					if (!L_24)
+					{
+						goto IL_00bd;
+					}
+				}
+				{
+					RuntimeObject* L_25 = V_4;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_25, NULL);
+				}
+
+IL_00bd:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			RuntimeObject* L_26 = V_4;
+			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_26, (&V_5), NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:164>
+			SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_27;
+			L_27 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:165>
+			SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_28 = V_0;
+			SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407_inline(__this, L_28, NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:166>
+			NullCheck(L_27);
+			SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8(L_27, NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:167>
+			goto IL_00be;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00be:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:168>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_29 = V_1;
+		SatieCoreBehaviour_SizeMixer_mBCD14F94C327109448865020E13A0CE457AD8849(__this, L_29, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:169>
+		__this->___bindTries = 0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:170>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_30 = __this->___warned;
+		NullCheck(L_30);
+		HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90(L_30, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:171>
+		SatieCoreBehaviour_BindByName_mE4C1F7370684029BA61EE2D7EA867216FF9CC439(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:172>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_31 = __this->___lastSignals;
+		NullCheck(L_31);
+		Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 L_32;
+		L_32 = Dictionary_2_GetEnumerator_m49B7A1E8C13D4336DC8A738FA57CB3D1B3123035(L_31, NULL);
+		V_6 = L_32;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_011a:
+			{
+				Enumerator_Dispose_mA3C51A24CCA1AA47FF3E292AB2B151D756B4D86A((&V_6), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_010f_1;
+			}
+
+IL_00ec_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:172>
+				KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 L_33;
+				L_33 = Enumerator_get_Current_m137269A891E547F39774573503157D6D4C49E754_inline((&V_6), NULL);
+				V_7 = L_33;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:172>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_34;
+				L_34 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+				String_t* L_35;
+				L_35 = KeyValuePair_2_get_Key_mC2FF3D101DE860E615E7858EDD2FC8BBA371FA88_inline((&V_7), NULL);
+				float L_36;
+				L_36 = KeyValuePair_2_get_Value_m30E64ED1AAB4CEE02DE4DF270E768EFA08F9DD98_inline((&V_7), NULL);
+				NullCheck(L_34);
+				bool L_37;
+				L_37 = SatieSession_Signal_mA379391A52FEBE66202EDB98EE757A9108ACB5FF(L_34, L_35, L_36, NULL);
+			}
+
+IL_010f_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:172>
+				bool L_38;
+				L_38 = Enumerator_MoveNext_m83190B47FEC18F1D290A27C60EFE6608228D3914((&V_6), NULL);
+				if (L_38)
+				{
+					goto IL_00ec_1;
+				}
+			}
+			{
+				goto IL_0128;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0128:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:173>
+		bool L_39 = __this->___stateSet;
+		if (!L_39)
+		{
+			goto IL_0142;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:173>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_40;
+		L_40 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		String_t* L_41 = __this->___lastState;
+		NullCheck(L_40);
+		bool L_42;
+		L_42 = SatieSession_State_m18E8CD983A99D2E08FF2EBE36581DCAE498DD721(L_40, L_41, NULL);
+	}
+
+IL_0142:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:174>
+		int32_t L_43;
+		L_43 = SatieCoreBehaviour_get_Loads_mE85CA6DD635ADE378E4D6548D94004184D7D2391_inline(__this, NULL);
+		V_8 = L_43;
+		int32_t L_44 = V_8;
+		SatieCoreBehaviour_set_Loads_m10233743DEEB1E04D7DD1999594F1EE7DF530710_inline(__this, ((int32_t)il2cpp_codegen_add(L_44, 1)), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:175>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_45 = __this->___Loaded;
+		if (!L_45)
+		{
+			goto IL_0167;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:175>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_46 = __this->___Loaded;
+		NullCheck(L_46);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_46, NULL);
+	}
+
+IL_0167:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:176>
+		return (bool)1;
+	}
+
+IL_0169:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:177>
+		bool L_47 = V_3;
+		return L_47;
+	}
+}
+// Method Definition Index: 79023
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SizeMixer_mBCD14F94C327109448865020E13A0CE457AD8849 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* ___0_before, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* V_0 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* V_2 = NULL;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* V_3 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_4 = NULL;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	RuntimeObject* V_7 = NULL;
+	bool V_8 = false;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:182>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_0);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_1;
+		L_1 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_0, NULL);
+		NullCheck(L_1);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_2 = L_1->___sources;
+		V_0 = L_2;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:183>
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_3 = V_0;
+		NullCheck(L_3);
+		int32_t L_4 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_3)->max_length),NULL));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_1 = L_5;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:184>
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_6 = V_0;
+		NullCheck(L_6);
+		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_8 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		V_2 = L_8;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:184>
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_9 = V_0;
+		NullCheck(L_9);
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_11 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var, (uint32_t)L_10);
+		V_3 = L_11;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:185>
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_12 = V_0;
+		NullCheck(L_12);
+		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_13);
+		V_4 = L_14;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:186>
+		V_5 = 0;
+		goto IL_00b8;
+	}
+
+IL_003b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:188>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_4;
+		int32_t L_16 = V_5;
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (float)(1.0f));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:189>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_17 = ___0_before;
+		if (!L_17)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:190>
+		V_6 = 0;
+		goto IL_009a;
+	}
+
+IL_004d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:191>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_18 = ___0_before;
+		NullCheck(L_18);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_19 = L_18->___sources;
+		int32_t L_20 = V_6;
+		NullCheck(L_19);
+		int32_t L_21 = L_20;
+		SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* L_22 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+		NullCheck(L_22);
+		String_t* L_23 = L_22->___id;
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_24 = V_0;
+		int32_t L_25 = V_5;
+		NullCheck(L_24);
+		int32_t L_26 = L_25;
+		SatieSourceEntry_tBAEBB80EE34119E7EE2ED50CA927BEBB7889EC6D* L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+		NullCheck(L_27);
+		String_t* L_28 = L_27->___id;
+		bool L_29;
+		L_29 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_23, L_28, NULL);
+		if (!L_29)
+		{
+			goto IL_0094;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:191>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_30 = V_1;
+		int32_t L_31 = V_5;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_32 = __this->___trimDb;
+		int32_t L_33 = V_6;
+		NullCheck(L_32);
+		int32_t L_34 = L_33;
+		float L_35 = (L_32)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
+		NullCheck(L_30);
+		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (float)L_35);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:191>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_36 = V_2;
+		int32_t L_37 = V_5;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_38 = __this->___muted;
+		int32_t L_39 = V_6;
+		NullCheck(L_38);
+		int32_t L_40 = L_39;
+		uint8_t L_41 = (uint8_t)(L_38)->GetAt(static_cast<il2cpp_array_size_t>(L_40));
+		NullCheck(L_36);
+		(L_36)->SetAt(static_cast<il2cpp_array_size_t>(L_37), (bool)L_41);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:191>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_42 = V_3;
+		int32_t L_43 = V_5;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_44 = __this->___soloed;
+		int32_t L_45 = V_6;
+		NullCheck(L_44);
+		int32_t L_46 = L_45;
+		uint8_t L_47 = (uint8_t)(L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
+		NullCheck(L_42);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(L_43), (bool)L_47);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:191>
+		goto IL_00b2;
+	}
+
+IL_0094:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:190>
+		int32_t L_48 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_48, 1));
+	}
+
+IL_009a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:190>
+		int32_t L_49 = V_6;
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_50 = ___0_before;
+		NullCheck(L_50);
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_51 = L_50->___sources;
+		NullCheck(L_51);
+		int32_t L_52 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_51)->max_length),NULL));
+		if ((((int32_t)L_49) >= ((int32_t)L_52)))
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		int32_t L_53 = V_6;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_54 = __this->___trimDb;
+		NullCheck(L_54);
+		int32_t L_55 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_54)->max_length),NULL));
+		if ((((int32_t)L_53) < ((int32_t)L_55)))
+		{
+			goto IL_004d;
+		}
+	}
+
+IL_00b2:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:186>
+		int32_t L_56 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_56, 1));
+	}
+
+IL_00b8:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:186>
+		int32_t L_57 = V_5;
+		SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_58 = V_0;
+		NullCheck(L_58);
+		int32_t L_59 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_58)->max_length),NULL));
+		if ((((int32_t)L_57) < ((int32_t)L_59)))
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:193>
+		RuntimeObject* L_60 = __this->___blockLock;
+		V_7 = L_60;
+		V_8 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0111:
+			{
+				{
+					bool L_61 = V_8;
+					if (!L_61)
+					{
+						goto IL_011c;
+					}
+				}
+				{
+					RuntimeObject* L_62 = V_7;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_62, NULL);
+				}
+
+IL_011c:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			RuntimeObject* L_63 = V_7;
+			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_63, (&V_8), NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:195>
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_64 = V_1;
+			__this->___trimDb = L_64;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___trimDb), (void*)L_64);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:195>
+			BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_65 = V_2;
+			__this->___muted = L_65;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___muted), (void*)L_65);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:195>
+			BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_66 = V_3;
+			__this->___soloed = L_66;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___soloed), (void*)L_66);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:195>
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_67 = V_4;
+			__this->___sentGain = L_67;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___sentGain), (void*)L_67);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:196>
+			SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_68 = V_0;
+			NullCheck(L_68);
+			int32_t L_69 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_68)->max_length),NULL));
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_70 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_69);
+			__this->___levelWork = L_70;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___levelWork), (void*)L_70);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:197>
+			SatieSourceEntryU5BU5D_tEC2BEADD3D55AA2AC8E455CC4D1805AF165353CE* L_71 = V_0;
+			NullCheck(L_71);
+			int32_t L_72 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_71)->max_length),NULL));
+			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_73 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_72);
+			__this->___levelHeld = L_73;
+			Il2CppCodeGenWriteBarrier((void**)(&__this->___levelHeld), (void*)L_73);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:198>
+			goto IL_011d;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_011d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:199>
+		return;
+	}
+}
+// Method Definition Index: 79024
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_Signal_mC18E1BE5AE9C0E1629AA1E36BE85FEBD0EFF4F53 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:203>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_1;
+		L_1 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		String_t* L_2 = ___0_name;
+		float L_3 = ___1_value;
+		NullCheck(L_1);
+		bool L_4;
+		L_4 = SatieSession_Signal_mA379391A52FEBE66202EDB98EE757A9108ACB5FF(L_1, L_2, L_3, NULL);
+		if (L_4)
+		{
+			goto IL_0019;
+		}
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:203>
+		return (bool)0;
+	}
+
+IL_0019:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:204>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_5 = __this->___lastSignals;
+		String_t* L_6 = ___0_name;
+		float L_7 = ___1_value;
+		NullCheck(L_5);
+		Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A(L_5, L_6, L_7, Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:205>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 79025
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_State_m2A3270C828C1B25113E52BCD54D26318A2D0E844 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:210>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_1;
+		L_1 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		String_t* L_2 = ___0_name;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = SatieSession_State_m18E8CD983A99D2E08FF2EBE36581DCAE498DD721(L_1, L_2, NULL);
+		if (L_3)
+		{
+			goto IL_0018;
+		}
+	}
+
+IL_0016:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:210>
+		return (bool)0;
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:211>
+		String_t* L_4 = ___0_name;
+		__this->___lastState = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastState), (void*)L_4);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:212>
+		__this->___stateSet = (bool)1;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:213>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 79026
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SatieCoreBehaviour_SignalValue_m19DE7054A07D34CB6E500F82516F9E1C02E12FA4 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m00D6D868F0770BBF0C19BAC1227F731D4B7DACBA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* V_1 = NULL;
+	int32_t V_2 = 0;
+	SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* V_3 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:219>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_0 = __this->___lastSignals;
+		String_t* L_1 = ___0_name;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = Dictionary_2_TryGetValue_m00D6D868F0770BBF0C19BAC1227F731D4B7DACBA(L_0, L_1, (&V_0), Dictionary_2_TryGetValue_m00D6D868F0770BBF0C19BAC1227F731D4B7DACBA_RuntimeMethod_var);
+		if (!L_2)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:219>
+		float L_3 = V_0;
+		return L_3;
+	}
+
+IL_0012:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_4;
+		L_4 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_4)
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_5;
+		L_5 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_5);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_6;
+		L_6 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_5, NULL);
+		NullCheck(L_6);
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_7 = L_6->___signalList;
+		V_1 = L_7;
+		V_2 = 0;
+		goto IL_004c;
+	}
+
+IL_002f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_8 = V_1;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_3 = L_11;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_12 = V_3;
+		NullCheck(L_12);
+		String_t* L_13 = L_12->___name;
+		String_t* L_14 = ___0_name;
+		bool L_15;
+		L_15 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_13, L_14, NULL);
+		if (!L_15)
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_16 = V_3;
+		NullCheck(L_16);
+		float L_17 = L_16->___rest;
+		return L_17;
+	}
+
+IL_0048:
+	{
+		int32_t L_18 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+	}
+
+IL_004c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:220>
+		int32_t L_19 = V_2;
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_20 = V_1;
+		NullCheck(L_20);
+		int32_t L_21 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_20)->max_length),NULL));
+		if ((((int32_t)L_19) < ((int32_t)L_21)))
+		{
+			goto IL_002f;
+		}
+	}
+
+IL_0052:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:221>
+		return (0.0f);
+	}
+}
+// Method Definition Index: 79027
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SatieCoreBehaviour_get_CurrentState_m30AE74EC517884DE6568B83E35D09BDDFC6128A8 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:223>
+		bool L_0 = __this->___stateSet;
+		if (L_0)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		return (String_t*)NULL;
+	}
+
+IL_000a:
+	{
+		String_t* L_1 = __this->___lastState;
+		return L_1;
+	}
+}
+// Method Definition Index: 79028
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SatieCoreBehaviour_TrimDb_m3A3F353323CAB556794E179409E8F9B38EF13B42 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:226>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___trimDb;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) < ((int32_t)L_3)))
+		{
+			goto IL_0015;
+		}
+	}
+
+IL_000f:
+	{
+		return (0.0f);
+	}
+
+IL_0015:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = __this->___trimDb;
+		int32_t L_5 = ___0_source;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		float L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		return L_7;
+	}
+}
+// Method Definition Index: 79029
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_Muted_mD1EB61E3AD7BA5046EAB94E4699A32BACA1CDCB7 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:227>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2 = __this->___muted;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = __this->___muted;
+		int32_t L_5 = ___0_source;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (uint8_t)(L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		return (bool)L_7;
+	}
+
+IL_0018:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 79030
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_Soloed_mD11FBB0B7EC8F7B6C641B25C4FDE56B3A06B4251 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:228>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2 = __this->___soloed;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = __this->___soloed;
+		int32_t L_5 = ___0_source;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (uint8_t)(L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		return (bool)L_7;
+	}
+
+IL_0018:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 79031
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SetTrimDb_m3D8DCE9431040ED656C284A9D9936E05B9DDD25F (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, float ___1_db, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:229>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = __this->___trimDb;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:229>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = __this->___trimDb;
+		int32_t L_5 = ___0_source;
+		float L_6 = ___1_db;
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_7;
+		L_7 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((-40.0f), L_6, NULL);
+		float L_8;
+		L_8 = Math_Min_mE913811A2F7566294BF4649A434282634E7254B3((12.0f), L_7, NULL);
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (float)L_8);
+	}
+
+IL_002c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:229>
+		return;
+	}
+}
+// Method Definition Index: 79032
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SetMuted_m66C1804D353269D13ADCF3607EA2D5400A83BD82 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, bool ___1_on, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:230>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2 = __this->___muted;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:230>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = __this->___muted;
+		int32_t L_5 = ___0_source;
+		bool L_6 = ___1_on;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (bool)L_6);
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:230>
+		return;
+	}
+}
+// Method Definition Index: 79033
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SetSoloed_m1AA3BCEFDC465B945873140E4B767B8745B594AB (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, bool ___1_on, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:231>
+		int32_t L_0 = ___0_source;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		int32_t L_1 = ___0_source;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2 = __this->___soloed;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		if ((((int32_t)L_1) >= ((int32_t)L_3)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:231>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = __this->___soloed;
+		int32_t L_5 = ___0_source;
+		bool L_6 = ___1_on;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (bool)L_6);
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:231>
+		return;
+	}
+}
+// Method Definition Index: 79034
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SatieCoreBehaviour_TakeLevel_m38FB63798D8FBE8AC5F049DF4C963BE6B4DF19B8 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_source, const RuntimeMethod* method) 
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:235>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___levelHeld;
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:236>
+		int32_t L_1 = ___0_source;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_2 = ___0_source;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = V_0;
+		NullCheck(L_3);
+		int32_t L_4 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_3)->max_length),NULL));
+		if ((((int32_t)L_2) < ((int32_t)L_4)))
+		{
+			goto IL_0017;
+		}
+	}
+
+IL_0011:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:236>
+		return (0.0f);
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:237>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = V_0;
+		int32_t L_6 = ___0_source;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:238>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = V_0;
+		int32_t L_10 = ___0_source;
+		NullCheck(L_9);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (float)(0.0f));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:239>
+		return L_8;
+	}
+}
+// Method Definition Index: 79035
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SatieCoreBehaviour_BoundTo_mDBF73C105CB1E0E7EE220848C71C0FCBF858B056 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_host, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mD19A272B7E29A5C74EE2B009A730A415B987C20E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:241>
+		String_t* L_0 = ___0_host;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_1 = __this->___bound;
+		String_t* L_2 = ___0_host;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = Dictionary_2_TryGetValue_mD19A272B7E29A5C74EE2B009A730A415B987C20E(L_1, L_2, (&V_0), Dictionary_2_TryGetValue_mD19A272B7E29A5C74EE2B009A730A415B987C20E_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0015;
+		}
+	}
+
+IL_0013:
+	{
+		return (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+	}
+
+IL_0015:
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 79036
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_SendMonitor_m4524B8A71522958D07067C51359D2E21764A2874 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	float V_3 = 0.0f;
+	int32_t G_B10_0 = 0;
+	float G_B13_0 = 0.0f;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:245>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_1;
+		L_1 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_1);
+		bool L_2;
+		L_2 = SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE_inline(L_1, NULL);
+		if (L_2)
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0015:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:245>
+		return;
+	}
+
+IL_0016:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:246>
+		V_0 = (bool)0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:247>
+		V_1 = 0;
+		goto IL_002b;
+	}
+
+IL_001c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:247>
+		bool L_3 = V_0;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4 = __this->___soloed;
+		int32_t L_5 = V_1;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (uint8_t)(L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		V_0 = (bool)((int32_t)((int32_t)L_3|(int32_t)L_7));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:247>
+		int32_t L_8 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+	}
+
+IL_002b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:247>
+		int32_t L_9 = V_1;
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_10 = __this->___soloed;
+		NullCheck(L_10);
+		int32_t L_11 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_10)->max_length),NULL));
+		if ((((int32_t)L_9) < ((int32_t)L_11)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:248>
+		V_2 = 0;
+		goto IL_00b0;
+	}
+
+IL_003a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:250>
+		bool L_12 = V_0;
+		if (L_12)
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_13 = __this->___muted;
+		int32_t L_14 = V_2;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		uint8_t L_16 = (uint8_t)(L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		G_B10_0 = ((((int32_t)L_16) == ((int32_t)0))? 1 : 0);
+		goto IL_0052;
+	}
+
+IL_004a:
+	{
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_17 = __this->___soloed;
+		int32_t L_18 = V_2;
+		NullCheck(L_17);
+		int32_t L_19 = L_18;
+		uint8_t L_20 = (uint8_t)(L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
+		G_B10_0 = ((int32_t)(L_20));
+	}
+
+IL_0052:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:251>
+		if (G_B10_0)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		G_B13_0 = (0.0f);
+		goto IL_007d;
+	}
+
+IL_005b:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_21 = __this->___trimDb;
+		int32_t L_22 = V_2;
+		NullCheck(L_21);
+		int32_t L_23 = L_22;
+		float L_24 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
+		double L_25 = (il2cpp_codegen_conv<double,float,float,false,false>(L_24,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_26;
+		L_26 = Math_Pow_mEAE651F0858203FBE12B72B6A53951BBD0FB5265((10.0), ((double)(L_25/(20.0))), NULL);
+		float L_27 = (il2cpp_codegen_conv<float,double,double,false,false>(L_26,NULL));
+		G_B13_0 = L_27;
+	}
+
+IL_007d:
+	{
+		V_3 = G_B13_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:252>
+		float L_28 = V_3;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_29 = __this->___sentGain;
+		int32_t L_30 = V_2;
+		NullCheck(L_29);
+		int32_t L_31 = L_30;
+		float L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		float L_33;
+		L_33 = fabsf(((float)il2cpp_codegen_subtract(L_28, L_32)));
+		if ((((float)L_33) < ((float)(9.99999997E-07f))))
+		{
+			goto IL_00ac;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:253>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_34;
+		L_34 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		int32_t L_35 = V_2;
+		float L_36 = V_3;
+		NullCheck(L_34);
+		bool L_37;
+		L_37 = SatieSession_Monitor_mAD9EBADA7A8BE5B22E3E13D153EF6F99444A6D0B(L_34, L_35, L_36, NULL);
+		if (!L_37)
+		{
+			goto IL_00ac;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:253>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_38 = __this->___sentGain;
+		int32_t L_39 = V_2;
+		float L_40 = V_3;
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(L_39), (float)L_40);
+	}
+
+IL_00ac:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:248>
+		int32_t L_41 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_41, 1));
+	}
+
+IL_00b0:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:248>
+		int32_t L_42 = V_2;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_43 = __this->___sentGain;
+		NullCheck(L_43);
+		int32_t L_44 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_43)->max_length),NULL));
+		if ((((int32_t)L_42) < ((int32_t)L_44)))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:255>
+		return;
+	}
+}
+// Method Definition Index: 79037
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Publish_m92E3DA50D34089DC74A927363E5841900F6806FC (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___0_session, const RuntimeMethod* method) 
+{
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:260>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = __this->___levelWork;
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:260>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = __this->___levelHeld;
+		V_1 = L_1;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:261>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_2 = ___0_session;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = V_0;
+		NullCheck(L_2);
+		bool L_4;
+		L_4 = SatieSession_Levels_m87278C7B42D18B3DF0F970B032E0B1183D5FE825(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:262>
+		V_2 = 0;
+		goto IL_002d;
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:263>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = V_0;
+		int32_t L_6 = V_2;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		float L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = V_1;
+		int32_t L_10 = V_2;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		float L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		if ((!(((float)L_8) > ((float)L_12))))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:263>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_13 = V_1;
+		int32_t L_14 = V_2;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_15 = V_0;
+		int32_t L_16 = V_2;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		float L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		NullCheck(L_13);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (float)L_18);
+	}
+
+IL_0029:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:262>
+		int32_t L_19 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_002d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:262>
+		int32_t L_20 = V_2;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_21 = V_0;
+		NullCheck(L_21);
+		int32_t L_22 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_21)->max_length),NULL));
+		if ((((int32_t)L_20) >= ((int32_t)L_22)))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		int32_t L_23 = V_2;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = V_1;
+		NullCheck(L_24);
+		int32_t L_25 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_24)->max_length),NULL));
+		if ((((int32_t)L_23) < ((int32_t)L_25)))
+		{
+			goto IL_001b;
+		}
+	}
+
+IL_0039:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:264>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_26 = ___0_session;
+		NullCheck(L_26);
+		SatieStats_tE95182638479195B02E190262D08B3B926680E6C L_27;
+		L_27 = SatieSession_Stats_m83E5272542CEE1116F6E2FD70199E4BAEBCF39AE(L_26, NULL);
+		__this->___statsPublished = L_27;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:265>
+		return;
+	}
+}
+// Method Definition Index: 79038
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_OnDestroy_mBC4BA697D3B9FE320BABC9598E8E674EC5B6FFB5 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:269>
+		il2cpp_codegen_memory_barrier();
+		__this->___live = (bool)0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:270>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0;
+		L_0 = Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B(__this, Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:271>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:271>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3 = V_0;
+		NullCheck(L_3);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_3, NULL);
+	}
+
+IL_001f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:272>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_4;
+		L_4 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (!L_4)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:272>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_5;
+		L_5 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_5);
+		SatieSession_Dispose_m5272C761F66B327723454E3DE2811C7A538158C8(L_5, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:272>
+		SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407_inline(__this, (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7*)NULL, NULL);
+	}
+
+IL_0039:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:273>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_6;
+		L_6 = SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, __this, NULL);
+		if (!L_7)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:273>
+		SatieCoreBehaviour_set_Instance_mCC758276ED198E28D0F4BABEB109EE60A08DA0D0_inline((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B*)NULL, NULL);
+	}
+
+IL_004c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:274>
+		return;
+	}
+}
+// Method Definition Index: 79039
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_BuildVoiceSources_mFAE8A5A39732504762E4501AE4EC77941EC1752E (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisSatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8_m2C04E57DCCA730A5AEA6EBB0F6F6C481063488B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3631C14CE115338C878973BBB71BC8A463554102);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3E612A7042290396EA9D9BA1333D1D6E8D2B8E1);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_3 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_4 = NULL;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_7 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:278>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6_inline(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:278>
+		int32_t L_2;
+		L_2 = AudioSettings_get_outputSampleRate_mEACF8FD7BFDFBD76EB8FC7E438B3AF19DB57BC6D(NULL);
+		V_1 = L_2;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:279>
+		String_t* L_3;
+		L_3 = AudioSettings_GetSpatializerPluginName_m60C2C3FA09CB0422D1EDAE5185F20BF01689BF00(NULL);
+		bool L_4;
+		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
+		V_2 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:281>
+		int32_t L_5 = V_1;
+		int32_t L_6 = V_1;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_7;
+		L_7 = AudioClip_Create_mE8111F06981E42666B6A9A59D0A3EBE002D2CDFB(_stringLiteralF3E612A7042290396EA9D9BA1333D1D6E8D2B8E1, L_5, 1, L_6, (bool)0, NULL);
+		V_3 = L_7;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:282>
+		int32_t L_8 = V_1;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_8);
+		V_4 = L_9;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:283>
+		V_5 = 0;
+		goto IL_004c;
+	}
+
+IL_003c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:283>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = V_4;
+		int32_t L_11 = V_5;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (float)(1.0f));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:283>
+		int32_t L_12 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_004c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:283>
+		int32_t L_13 = V_5;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_14 = V_4;
+		NullCheck(L_14);
+		int32_t L_15 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_14)->max_length),NULL));
+		if ((((int32_t)L_13) < ((int32_t)L_15)))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:284>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_16 = V_3;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = V_4;
+		NullCheck(L_16);
+		bool L_18;
+		L_18 = AudioClip_SetData_m7B473C614C11953D746770F4F89B44600B5A6AF3(L_16, L_17, 0, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:285>
+		int32_t L_19 = V_0;
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_20 = (TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)SZArrayNew(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var, (uint32_t)L_19);
+		__this->___voiceNodes = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___voiceNodes), (void*)L_20);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:286>
+		int32_t L_21 = V_0;
+		SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_22 = (SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4*)(SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4*)SZArrayNew(SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4_il2cpp_TypeInfo_var, (uint32_t)L_21);
+		__this->___voiceBlocks = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___voiceBlocks), (void*)L_22);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:287>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_23 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)8192));
+		__this->___ambientBlock = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ambientBlock), (void*)L_23);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:288>
+		int32_t L_24 = V_0;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_25 = (SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)SZArrayNew(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var, (uint32_t)L_24);
+		__this->___tableWork = L_25;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tableWork), (void*)L_25);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:289>
+		int32_t L_26 = V_0;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_27 = (SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)SZArrayNew(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var, (uint32_t)L_26);
+		__this->___tablePublished = L_27;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tablePublished), (void*)L_27);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:290>
+		V_6 = 0;
+		goto IL_017b;
+	}
+
+IL_00a6:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:292>
+		SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_28 = __this->___voiceBlocks;
+		int32_t L_29 = V_6;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_30 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)4096));
+		NullCheck(L_28);
+		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(L_29), (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)L_30);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:293>
+		String_t* L_31;
+		L_31 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_6), NULL);
+		String_t* L_32;
+		L_32 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral3631C14CE115338C878973BBB71BC8A463554102, L_31, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_33 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_33, L_32, NULL);
+		V_7 = L_33;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:294>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = V_7;
+		NullCheck(L_34);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35;
+		L_35 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_34, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_36;
+		L_36 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_35);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_35, L_36, (bool)0, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:295>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_37 = V_7;
+		NullCheck(L_37);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_38;
+		L_38 = GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14(L_37, GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:296>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_39 = L_38;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_40 = V_3;
+		NullCheck(L_39);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_39, L_40, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:297>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_41 = L_39;
+		NullCheck(L_41);
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_41, (bool)1, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:298>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_42 = L_41;
+		NullCheck(L_42);
+		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_42, (bool)0, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:299>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_43 = L_42;
+		NullCheck(L_43);
+		AudioSource_set_dopplerLevel_mB9AC5164E5AF16ACECA3B8E29F5C8573C37E40D6(L_43, (0.0f), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:300>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_44 = L_43;
+		NullCheck(L_44);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_44, (1.0f), NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:302>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_45 = L_44;
+		bool L_46 = V_2;
+		NullCheck(L_45);
+		AudioSource_set_spatialize_mDFA357EDCB0C59EF11F53C845F7ACBF6BF7F7B3C(L_45, L_46, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:303>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_47 = L_45;
+		bool L_48 = V_2;
+		NullCheck(L_47);
+		AudioSource_set_spatializePostEffects_m7CC219B7790E27667D49F4A36C8F62FFF399DA54(L_47, L_48, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:305>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_49 = L_47;
+		NullCheck(L_49);
+		AudioSource_set_rolloffMode_m441D9552D8648D6040E66EE2C2650A79DC5E6FB4(L_49, 2, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:306>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_50 = L_49;
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_51;
+		L_51 = AnimationCurve_Linear_mAB497B8B64A4B1C8AC9547B2F5184DB118F544EB((0.0f), (1.0f), (1.0f), (1.0f), NULL);
+		NullCheck(L_50);
+		AudioSource_SetCustomCurve_m6597C180AE2DD79DA663ABD76FC26AC816CB7CFB(L_50, 0, L_51, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:307>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_52 = V_7;
+		NullCheck(L_52);
+		SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* L_53;
+		L_53 = GameObject_AddComponent_TisSatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8_m2C04E57DCCA730A5AEA6EBB0F6F6C481063488B1(L_52, GameObject_AddComponent_TisSatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8_m2C04E57DCCA730A5AEA6EBB0F6F6C481063488B1_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:308>
+		SatieVoiceOutput_tEF88229304ADBEB5A287FCB6E886063BCA79B2A8* L_54 = L_53;
+		NullCheck(L_54);
+		L_54->___owner = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_54->___owner), (void*)__this);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:309>
+		int32_t L_55 = V_6;
+		NullCheck(L_54);
+		L_54->___slot = L_55;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:310>
+		NullCheck(L_50);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_50, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:311>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_56 = __this->___voiceNodes;
+		int32_t L_57 = V_6;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_58 = V_7;
+		NullCheck(L_58);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59;
+		L_59 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_58, NULL);
+		NullCheck(L_56);
+		ArrayElementTypeCheck (L_56, L_59);
+		(L_56)->SetAt(static_cast<il2cpp_array_size_t>(L_57), (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)L_59);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:290>
+		int32_t L_60 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_60, 1));
+	}
+
+IL_017b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:290>
+		int32_t L_61 = V_6;
+		int32_t L_62 = V_0;
+		if ((((int32_t)L_61) < ((int32_t)L_62)))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:313>
+		return;
+	}
+}
+// Method Definition Index: 79040
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_TakeBlock_m781E11F10E2E5B465FC5FFF42FBCF1368D03B4C9 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int64_t* ___0_taken, int32_t ___1_frames, const RuntimeMethod* method) 
+{
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* V_0 = NULL;
+	int32_t V_1 = 0;
+	SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* V_2 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:319>
+		int64_t* L_0 = ___0_taken;
+		int64_t L_1 = *(L_0);
+		int64_t L_2 = __this->___renderedBlocks;
+		if ((!(((uint64_t)L_1) == ((uint64_t)L_2))))
+		{
+			goto IL_00a9;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:321>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_3;
+		L_3 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:322>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		bool L_5 = __this->___live;
+		il2cpp_codegen_memory_barrier();
+		if (!L_5)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		int32_t L_6 = ___1_frames;
+		if ((((int32_t)L_6) > ((int32_t)((int32_t)4096))))
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_7 = V_0;
+		int32_t L_8 = ___1_frames;
+		NullCheck(L_7);
+		bool L_9;
+		L_9 = SatieSession_RenderObjects_mEF4F27C7CD76859105E058A2C31713B8C9FF5EC7(L_7, L_8, NULL);
+		if (L_9)
+		{
+			goto IL_0034;
+		}
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:322>
+		return (bool)0;
+	}
+
+IL_0034:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:323>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_10 = V_0;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = __this->___ambientBlock;
+		int32_t L_12 = ___1_frames;
+		NullCheck(L_10);
+		SatieSession_CopyAmbient_m1A7C9D0D1ADA5252F629CC31CBED6230874F19C6(L_10, L_11, L_12, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:324>
+		V_1 = 0;
+		goto IL_0059;
+	}
+
+IL_0045:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:324>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_13 = V_0;
+		int32_t L_14 = V_1;
+		SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_15 = __this->___voiceBlocks;
+		int32_t L_16 = V_1;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		int32_t L_19 = ___1_frames;
+		NullCheck(L_13);
+		SatieSession_CopyVoice_m9E2A9E66336A34BFACF6EC8377B2A563B95F2D75(L_13, L_14, L_18, L_19, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:324>
+		int32_t L_20 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+	}
+
+IL_0059:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:324>
+		int32_t L_21 = V_1;
+		SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_22 = __this->___voiceBlocks;
+		NullCheck(L_22);
+		int32_t L_23 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_22)->max_length),NULL));
+		if ((((int32_t)L_21) < ((int32_t)L_23)))
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:325>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_24 = V_0;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_25 = __this->___tableWork;
+		NullCheck(L_24);
+		bool L_26;
+		L_26 = SatieSession_Voices_mD771B29BACFDA082BA5F9D3419A87514419DEE88(L_24, L_25, NULL);
+		if (!L_26)
+		{
+			goto IL_008c;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:327>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_27 = __this->___tablePublished;
+		V_2 = L_27;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:328>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_28 = __this->___tableWork;
+		__this->___tablePublished = L_28;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tablePublished), (void*)L_28);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:329>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_29 = V_2;
+		__this->___tableWork = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tableWork), (void*)L_29);
+	}
+
+IL_008c:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:331>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_30 = V_0;
+		SatieCoreBehaviour_Publish_m92E3DA50D34089DC74A927363E5841900F6806FC(__this, L_30, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:332>
+		int32_t L_31 = ___1_frames;
+		__this->___blockFrames = L_31;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:333>
+		int64_t L_32 = __this->___renderedBlocks;
+		int64_t L_33 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
+		__this->___renderedBlocks = ((int64_t)il2cpp_codegen_add(L_32, L_33));
+	}
+
+IL_00a9:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:335>
+		int64_t* L_34 = ___0_taken;
+		int64_t L_35 = __this->___renderedBlocks;
+		*(L_34) = L_35;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:336>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 79041
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreBehaviour_TakeVoice_mDCF18FE98EA8332CE8EBD98C4624A27670B1D01F (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_slot, int64_t* ___1_taken, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___2_mono, int32_t ___3_frames, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	RuntimeObject* V_0 = NULL;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	bool V_3 = false;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:341>
+		RuntimeObject* L_0 = __this->___blockLock;
+		V_0 = L_0;
+		V_1 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0060:
+			{
+				{
+					bool L_1 = V_1;
+					if (!L_1)
+					{
+						goto IL_0069;
+					}
+				}
+				{
+					RuntimeObject* L_2 = V_0;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				}
+
+IL_0069:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				RuntimeObject* L_3 = V_0;
+				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:343>
+				int32_t L_4 = ___0_slot;
+				if ((((int32_t)L_4) < ((int32_t)0)))
+				{
+					goto IL_002b_1;
+				}
+			}
+			{
+				int32_t L_5 = ___0_slot;
+				SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_6 = __this->___voiceBlocks;
+				NullCheck(L_6);
+				int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
+				if ((((int32_t)L_5) >= ((int32_t)L_7)))
+				{
+					goto IL_002b_1;
+				}
+			}
+			{
+				int64_t* L_8 = ___1_taken;
+				int32_t L_9 = ___3_frames;
+				bool L_10;
+				L_10 = SatieCoreBehaviour_TakeBlock_m781E11F10E2E5B465FC5FFF42FBCF1368D03B4C9(__this, L_8, L_9, NULL);
+				if (L_10)
+				{
+					goto IL_002f_1;
+				}
+			}
+
+IL_002b_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:343>
+				V_3 = (bool)0;
+				goto IL_006a;
+			}
+
+IL_002f_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:344>
+				int32_t L_11 = ___3_frames;
+				int32_t L_12 = __this->___blockFrames;
+				CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				int32_t L_13;
+				L_13 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_11, L_12, NULL);
+				V_2 = L_13;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:345>
+				SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_14 = __this->___voiceBlocks;
+				int32_t L_15 = ___0_slot;
+				NullCheck(L_14);
+				int32_t L_16 = L_15;
+				SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+				SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_18 = ___2_mono;
+				int32_t L_19 = V_2;
+				Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_17, (RuntimeArray*)L_18, L_19, NULL);
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:346>
+				int32_t L_20 = V_2;
+				int32_t L_21 = ___3_frames;
+				if ((((int32_t)L_20) >= ((int32_t)L_21)))
+				{
+					goto IL_005c_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:346>
+				SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_22 = ___2_mono;
+				int32_t L_23 = V_2;
+				int32_t L_24 = ___3_frames;
+				int32_t L_25 = V_2;
+				Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_22, L_23, ((int32_t)il2cpp_codegen_subtract(L_24, L_25)), NULL);
+			}
+
+IL_005c_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:347>
+				V_3 = (bool)1;
+				goto IL_006a;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_006a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:349>
+		bool L_26 = V_3;
+		return L_26;
+	}
+}
+// Method Definition Index: 79042
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Bind_m3007A3F4BFAFDCCD4BBD910CF8C265E8290139D8 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_host, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_target, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:351>
+		String_t* L_0 = ___0_host;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___1_target;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:351>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_4 = __this->___bound;
+		String_t* L_5 = ___0_host;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = ___1_target;
+		NullCheck(L_4);
+		Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261(L_4, L_5, L_6, Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261_RuntimeMethod_var);
+	}
+
+IL_001e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:351>
+		return;
+	}
+}
+// Method Definition Index: 79043
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Unbind_mF5BBCD42867FC952DFB0516FD94A158941AE5232 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_host, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:352>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_0 = __this->___bound;
+		String_t* L_1 = ___0_host;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92(L_0, L_1, Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:352>
+		return;
+	}
+}
+// Method Definition Index: 79044
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_BindByName_mE4C1F7370684029BA61EE2D7EA867216FF9CC439 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* V_0 = NULL;
+	int32_t V_1 = 0;
+	SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* V_2 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_3 = NULL;
+	String_t* G_B7_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:356>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:356>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:357>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_1;
+		L_1 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_1);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_2;
+		L_2 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_1, NULL);
+		NullCheck(L_2);
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_3 = L_2->___hostList;
+		V_0 = L_3;
+		V_1 = 0;
+		goto IL_007a;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:357>
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_4 = V_0;
+		int32_t L_5 = V_1;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		V_2 = L_7;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:359>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_8 = __this->___bound;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_9 = V_2;
+		NullCheck(L_9);
+		String_t* L_10 = L_9->___id;
+		NullCheck(L_8);
+		bool L_11;
+		L_11 = Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80(L_8, L_10, Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80_RuntimeMethod_var);
+		if (L_11)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:360>
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_12 = V_2;
+		NullCheck(L_12);
+		String_t* L_13 = L_12->___object;
+		bool L_14;
+		L_14 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_13, NULL);
+		if (L_14)
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_15 = V_2;
+		NullCheck(L_15);
+		String_t* L_16 = L_15->___object;
+		G_B7_0 = L_16;
+		goto IL_0050;
+	}
+
+IL_004a:
+	{
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_17 = V_2;
+		NullCheck(L_17);
+		String_t* L_18 = L_17->___id;
+		G_B7_0 = L_18;
+	}
+
+IL_0050:
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19;
+		L_19 = GameObject_Find_m7A669B4EEC2617AB82F6E3FF007CDCD9F21DB300(G_B7_0, NULL);
+		V_3 = L_19;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:361>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20 = V_3;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_21;
+		L_21 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_20, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_21)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:361>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_22 = __this->___bound;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_23 = V_2;
+		NullCheck(L_23);
+		String_t* L_24 = L_23->___id;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25 = V_3;
+		NullCheck(L_25);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+		L_26 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_25, NULL);
+		NullCheck(L_22);
+		Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261(L_22, L_24, L_26, Dictionary_2_set_Item_m5B9250B911BF687C8756F9FC2E00CB1A4FD64261_RuntimeMethod_var);
+	}
+
+IL_0076:
+	{
+		int32_t L_27 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+	}
+
+IL_007a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:357>
+		int32_t L_28 = V_1;
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_29 = V_0;
+		NullCheck(L_29);
+		int32_t L_30 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_29)->max_length),NULL));
+		if ((((int32_t)L_28) < ((int32_t)L_30)))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:363>
+		return;
+	}
+}
+// Method Definition Index: 79045
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* SatieCoreBehaviour_Ears_m074D4AEFEEA8870BA8807FEFD32F23E8323A2614 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindObjectOfType_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mFDA0D604F7239642B39B6010674A936ADD544912_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* V_0 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:367>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___listener;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:367>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___listener;
+		return L_2;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:369>
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_3;
+		L_3 = Object_FindObjectOfType_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mFDA0D604F7239642B39B6010674A936ADD544912(Object_FindObjectOfType_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mFDA0D604F7239642B39B6010674A936ADD544912_RuntimeMethod_var);
+		V_0 = L_3;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:371>
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_4 = V_0;
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:371>
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_6 = V_0;
+		NullCheck(L_6);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_6, NULL);
+		__this->___listener = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___listener), (void*)L_7);
+		goto IL_004f;
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:372>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8;
+		L_8 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_9;
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:372>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_10;
+		L_10 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_10);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_10, NULL);
+		__this->___listener = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___listener), (void*)L_11);
+	}
+
+IL_004f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:373>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___listener;
+		return L_12;
+	}
+}
+// Method Definition Index: 79046
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SatieCoreBehaviour_Fire_m74BD78FDEF61963130292EF01AE544B64C038423 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, String_t* ___0_eventName, String_t* ___1_host, String_t* ___2_surface, bool ___3_hasPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___4_position, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B4_0 = NULL;
+	String_t* G_B4_1 = NULL;
+	String_t* G_B4_2 = NULL;
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* G_B4_3 = NULL;
+	String_t* G_B3_0 = NULL;
+	String_t* G_B3_1 = NULL;
+	String_t* G_B3_2 = NULL;
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* G_B3_3 = NULL;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* G_B5_0 = NULL;
+	String_t* G_B5_1 = NULL;
+	String_t* G_B5_2 = NULL;
+	String_t* G_B5_3 = NULL;
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* G_B5_4 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:378>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (L_0)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:378>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:379>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_1;
+		L_1 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		String_t* L_2 = ___0_eventName;
+		String_t* L_3 = ___1_host;
+		String_t* L_4 = ___2_surface;
+		bool L_5 = ___3_hasPosition;
+		if (L_5)
+		{
+			G_B4_0 = L_4;
+			G_B4_1 = L_3;
+			G_B4_2 = L_2;
+			G_B4_3 = L_1;
+			goto IL_001a;
+		}
+		G_B3_0 = L_4;
+		G_B3_1 = L_3;
+		G_B3_2 = L_2;
+		G_B3_3 = L_1;
+	}
+	{
+		G_B5_0 = ((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(NULL));
+		G_B5_1 = G_B3_0;
+		G_B5_2 = G_B3_1;
+		G_B5_3 = G_B3_2;
+		G_B5_4 = G_B3_3;
+		goto IL_003e;
+	}
+
+IL_001a:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)3);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_7 = L_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___4_position;
+		float L_9 = L_8.___x;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_9);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = L_7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___4_position;
+		float L_12 = L_11.___y;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_12);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_13 = L_10;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ___4_position;
+		float L_15 = L_14.___z;
+		NullCheck(L_13);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_15);
+		G_B5_0 = L_13;
+		G_B5_1 = G_B4_0;
+		G_B5_2 = G_B4_1;
+		G_B5_3 = G_B4_2;
+		G_B5_4 = G_B4_3;
+	}
+
+IL_003e:
+	{
+		NullCheck(G_B5_4);
+		int32_t L_16;
+		L_16 = SatieSession_Event_mAF6D4E8AEEDD2519D24F7C0F46C6DA3A348E5C23(G_B5_4, G_B5_3, G_B5_2, G_B5_1, G_B5_0, NULL);
+		return L_16;
+	}
+}
+// Method Definition Index: 79047
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_Update_m1D54A837929523B389CBA0201467C1265EB47556 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Remove_m97303C08928AB7A9364E7908F34670D92348D9DA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8BC6D3810B0F59724EA552917219AC092A6ACEE1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8F0388CFB4D91C31A196B5C2324ED4E4198AFC1D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	String_t* V_1 = NULL;
+	SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* V_2 = NULL;
+	SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* V_3 = NULL;
+	int32_t V_4 = 0;
+	SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* V_5 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 V_9;
+	memset((&V_9), 0, sizeof(V_9));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	int32_t V_11 = 0;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:384>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:384>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:385>
+		SatieCoreBehaviour_SendMonitor_m4524B8A71522958D07067C51359D2E21764A2874(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:386>
+		int32_t L_1 = __this->___bindTries;
+		if ((((int32_t)L_1) >= ((int32_t)((int32_t)20))))
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		float L_2;
+		L_2 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_3 = __this->___nextBindTry;
+		if ((!(((float)L_2) >= ((float)L_3))))
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:388>
+		float L_4;
+		L_4 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		__this->___nextBindTry = ((float)il2cpp_codegen_add(L_4, (1.0f)));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:389>
+		int32_t L_5 = __this->___bindTries;
+		__this->___bindTries = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:390>
+		SatieCoreBehaviour_BindByName_mE4C1F7370684029BA61EE2D7EA867216FF9CC439(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:391>
+		int32_t L_6 = __this->___bindTries;
+		if ((!(((uint32_t)L_6) == ((uint32_t)((int32_t)20)))))
+		{
+			goto IL_00eb;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:392>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_7;
+		L_7 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		NullCheck(L_7);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_8;
+		L_8 = SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline(L_7, NULL);
+		NullCheck(L_8);
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_9 = L_8->___hostList;
+		V_3 = L_9;
+		V_4 = 0;
+		goto IL_00e4;
+	}
+
+IL_0074:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:392>
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_10 = V_3;
+		int32_t L_11 = V_4;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		V_5 = L_13;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:393>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_14 = __this->___bound;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_15 = V_5;
+		NullCheck(L_15);
+		String_t* L_16 = L_15->___id;
+		NullCheck(L_14);
+		bool L_17;
+		L_17 = Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80(L_14, L_16, Dictionary_2_ContainsKey_m69FA0DA6D2075397A3C0334B107749B214289A80_RuntimeMethod_var);
+		if (L_17)
+		{
+			goto IL_00de;
+		}
+	}
+	{
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_18 = __this->___warned;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_19 = V_5;
+		NullCheck(L_19);
+		String_t* L_20 = L_19->___id;
+		NullCheck(L_18);
+		bool L_21;
+		L_21 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_18, L_20, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		if (!L_21)
+		{
+			goto IL_00de;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:394>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_23 = L_22;
+		NullCheck(L_23);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral8F0388CFB4D91C31A196B5C2324ED4E4198AFC1D);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_24 = L_23;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_25 = V_5;
+		NullCheck(L_25);
+		String_t* L_26 = L_25->___id;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_26);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_27 = L_24;
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_28 = L_27;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_29 = V_5;
+		NullCheck(L_29);
+		String_t* L_30 = L_29->___object;
+		NullCheck(L_28);
+		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_30);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_31 = L_28;
+		NullCheck(L_31);
+		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteral8BC6D3810B0F59724EA552917219AC092A6ACEE1);
+		String_t* L_32;
+		L_32 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_31, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_32, NULL);
+	}
+
+IL_00de:
+	{
+		int32_t L_33 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_33, 1));
+	}
+
+IL_00e4:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:392>
+		int32_t L_34 = V_4;
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_35 = V_3;
+		NullCheck(L_35);
+		int32_t L_36 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_35)->max_length),NULL));
+		if ((((int32_t)L_34) < ((int32_t)L_36)))
+		{
+			goto IL_0074;
+		}
+	}
+
+IL_00eb:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:396>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_37;
+		L_37 = SatieCoreBehaviour_Ears_m074D4AEFEEA8870BA8807FEFD32F23E8323A2614(__this, NULL);
+		V_0 = L_37;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:397>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_39;
+		L_39 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_38, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_39)
+		{
+			goto IL_0140;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:399>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_40 = V_0;
+		NullCheck(L_40);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
+		L_41 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_40, NULL);
+		V_6 = L_41;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:399>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42 = V_0;
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_42, NULL);
+		V_7 = L_43;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:400>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_44;
+		L_44 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45 = V_6;
+		float L_46 = L_45.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_6;
+		float L_48 = L_47.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49 = V_6;
+		float L_50 = L_49.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_7;
+		float L_52 = L_51.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = V_7;
+		float L_54 = L_53.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55 = V_7;
+		float L_56 = L_55.___z;
+		NullCheck(L_44);
+		SatieSession_Listener_mBB30FD66CE745A6BE4C5C6C06877ACB9104338AA(L_44, L_46, L_48, L_50, L_52, L_54, L_56, NULL);
+	}
+
+IL_0140:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:402>
+		V_1 = (String_t*)NULL;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:403>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_57 = __this->___bound;
+		NullCheck(L_57);
+		Enumerator_t466143C587C3A7D44B548B9CA832F0506FD68A78 L_58;
+		L_58 = Dictionary_2_GetEnumerator_mBD50111CF4C1375F6AA5F4AD0D40294D9DF01610(L_57, NULL);
+		V_8 = L_58;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_01c7:
+			{
+				Enumerator_Dispose_mAF057D4647C087F84C2C6CA96E4EDF0FC0FF6BB8((&V_8), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_01bc_1;
+			}
+
+IL_0151_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:403>
+				KeyValuePair_2_tFE1AD69787C098D4478D16D2FE1EE28F3C9CC2C2 L_59;
+				L_59 = Enumerator_get_Current_mCAC1FB482C13628D5E0704DAA7D1F24AB1F51CF9_inline((&V_8), NULL);
+				V_9 = L_59;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:405>
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_60;
+				L_60 = KeyValuePair_2_get_Value_mB8BFD06CC52C7D33547B39BE80CFBD4A054FEFE4_inline((&V_9), NULL);
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_61;
+				L_61 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_60, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+				if (!L_61)
+				{
+					goto IL_0173_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:405>
+				String_t* L_62;
+				L_62 = KeyValuePair_2_get_Key_m75CED3FE4E00EADA1D8CC697958C24901C9BE392_inline((&V_9), NULL);
+				V_1 = L_62;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:405>
+				goto IL_01bc_1;
+			}
+
+IL_0173_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:406>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_63;
+				L_63 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+				String_t* L_64;
+				L_64 = KeyValuePair_2_get_Key_m75CED3FE4E00EADA1D8CC697958C24901C9BE392_inline((&V_9), NULL);
+				NullCheck(L_63);
+				bool L_65;
+				L_65 = SatieSession_HasHost_m232DB9F6F6FD71D22E5CC7FBD9D0CAFA065FD135(L_63, L_64, NULL);
+				if (!L_65)
+				{
+					goto IL_01bc_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:407>
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_66;
+				L_66 = KeyValuePair_2_get_Value_mB8BFD06CC52C7D33547B39BE80CFBD4A054FEFE4_inline((&V_9), NULL);
+				NullCheck(L_66);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67;
+				L_67 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_66, NULL);
+				V_10 = L_67;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:408>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_68;
+				L_68 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+				String_t* L_69;
+				L_69 = KeyValuePair_2_get_Key_m75CED3FE4E00EADA1D8CC697958C24901C9BE392_inline((&V_9), NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_10;
+				float L_71 = L_70.___x;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72 = V_10;
+				float L_73 = L_72.___y;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_74 = V_10;
+				float L_75 = L_74.___z;
+				NullCheck(L_68);
+				SatieSession_MoveHost_m827C66CB8BDF3CF451CB7B6011CF31D1382AF6B7(L_68, L_69, L_71, L_73, L_75, NULL);
+			}
+
+IL_01bc_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:403>
+				bool L_76;
+				L_76 = Enumerator_MoveNext_m69F3172ADB9E9F035BA1FAB2D18AA1D4D8A4284B((&V_8), NULL);
+				if (L_76)
+				{
+					goto IL_0151_1;
+				}
+			}
+			{
+				goto IL_01d5;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_01d5:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:411>
+		String_t* L_77 = V_1;
+		if (!L_77)
+		{
+			goto IL_01f9;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:411>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_78 = __this->___bound;
+		String_t* L_79 = V_1;
+		NullCheck(L_78);
+		bool L_80;
+		L_80 = Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92(L_78, L_79, Dictionary_2_Remove_mE80C2D09607146C4BA8BC0446A858EB5ED486F92_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:411>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_81 = __this->___warned;
+		String_t* L_82 = V_1;
+		NullCheck(L_81);
+		bool L_83;
+		L_83 = HashSet_1_Remove_m97303C08928AB7A9364E7908F34670D92348D9DA(L_81, L_82, HashSet_1_Remove_m97303C08928AB7A9364E7908F34670D92348D9DA_RuntimeMethod_var);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:411>
+		__this->___bindTries = 0;
+	}
+
+IL_01f9:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:413>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_84 = __this->___tablePublished;
+		V_2 = L_84;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:414>
+		V_11 = 0;
+		goto IL_0263;
+	}
+
+IL_0205:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:415>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_85 = V_2;
+		int32_t L_86 = V_11;
+		NullCheck(L_85);
+		uint32_t L_87 = ((L_85)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_86)))->___active;
+		if (!L_87)
+		{
+			goto IL_025d;
+		}
+	}
+	{
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_88 = V_2;
+		int32_t L_89 = V_11;
+		NullCheck(L_88);
+		uint32_t L_90 = ((L_88)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_89)))->___flat;
+		if (L_90)
+		{
+			goto IL_025d;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:416>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_91 = __this->___voiceNodes;
+		int32_t L_92 = V_11;
+		NullCheck(L_91);
+		int32_t L_93 = L_92;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_94 = (L_91)->GetAt(static_cast<il2cpp_array_size_t>(L_93));
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_95 = V_2;
+		int32_t L_96 = V_11;
+		NullCheck(L_95);
+		float L_97 = ((L_95)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_96)))->___x;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_98 = V_2;
+		int32_t L_99 = V_11;
+		NullCheck(L_98);
+		float L_100 = ((L_98)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_99)))->___y;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_101 = V_2;
+		int32_t L_102 = V_11;
+		NullCheck(L_101);
+		float L_103 = ((L_101)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_102)))->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_104;
+		memset((&L_104), 0, sizeof(L_104));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_104), L_97, L_100, L_103, NULL);
+		NullCheck(L_94);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_94, L_104, NULL);
+	}
+
+IL_025d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:414>
+		int32_t L_105 = V_11;
+		V_11 = ((int32_t)il2cpp_codegen_add(L_105, 1));
+	}
+
+IL_0263:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:414>
+		int32_t L_106 = V_11;
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_107 = __this->___voiceNodes;
+		NullCheck(L_107);
+		int32_t L_108 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_107)->max_length),NULL));
+		if ((((int32_t)L_106) >= ((int32_t)L_108)))
+		{
+			goto IL_0276;
+		}
+	}
+	{
+		int32_t L_109 = V_11;
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_110 = V_2;
+		NullCheck(L_110);
+		int32_t L_111 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_110)->max_length),NULL));
+		if ((((int32_t)L_109) < ((int32_t)L_111)))
+		{
+			goto IL_0205;
+		}
+	}
+
+IL_0276:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:417>
+		return;
+	}
+}
+// Method Definition Index: 79048
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour_OnAudioFilterRead_m51D187C9AF56F5FFFDDF101790A2DD6312A78D01 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_data, int32_t ___1_channels, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* V_0 = NULL;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	bool V_3 = false;
+	RuntimeObject* V_4 = NULL;
+	bool V_5 = false;
+	int32_t V_6 = 0;
+	float V_7 = 0.0f;
+	float V_8 = 0.0f;
+	int32_t V_9 = 0;
+	bool V_10 = false;
+	int32_t V_11 = 0;
+	int32_t V_12 = 0;
+	float V_13 = 0.0f;
+	float V_14 = 0.0f;
+	int32_t V_15 = 0;
+	int32_t G_B14_0 = 0;
+	int32_t G_B16_0 = 0;
+	int32_t G_B15_0 = 0;
+	float G_B17_0 = 0.0f;
+	int32_t G_B17_1 = 0;
+	float G_B20_0 = 0.0f;
+	int32_t G_B33_0 = 0;
+	int32_t G_B52_0 = 0;
+	float G_B62_0 = 0.0f;
+	float G_B65_0 = 0.0f;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:422>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0;
+		L_0 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:423>
+		bool L_1 = __this->___live;
+		il2cpp_codegen_memory_barrier();
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		int32_t L_3 = ___1_channels;
+		if ((((int32_t)L_3) >= ((int32_t)1)))
+		{
+			goto IL_0019;
+		}
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:423>
+		return;
+	}
+
+IL_0019:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:424>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		int32_t L_6 = ___1_channels;
+		V_1 = ((int32_t)(L_5/L_6));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:425>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_7 = __this->___voiceNodes;
+		NullCheck(L_7);
+		if (!(((RuntimeArray*)L_7)->max_length))
+		{
+			goto IL_0104;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:429>
+		RuntimeObject* L_8 = __this->___blockLock;
+		V_4 = L_8;
+		V_5 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_004f:
+			{
+				{
+					bool L_9 = V_5;
+					if (!L_9)
+					{
+						goto IL_005a;
+					}
+				}
+				{
+					RuntimeObject* L_10 = V_4;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_10, NULL);
+				}
+
+IL_005a:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			RuntimeObject* L_11 = V_4;
+			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_11, (&V_5), NULL);
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:429>
+			int64_t* L_12 = (int64_t*)(&__this->___ambientTaken);
+			int32_t L_13 = V_1;
+			bool L_14;
+			L_14 = SatieCoreBehaviour_TakeBlock_m781E11F10E2E5B465FC5FFF42FBCF1368D03B4C9(__this, L_12, L_13, NULL);
+			V_3 = L_14;
+			//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:429>
+			goto IL_005b;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_005b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:430>
+		V_6 = 0;
+		goto IL_00fb;
+	}
+
+IL_0063:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:432>
+		bool L_15 = V_3;
+		if (!L_15)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		int32_t L_16 = V_6;
+		int32_t L_17 = __this->___blockFrames;
+		G_B14_0 = ((((int32_t)L_16) < ((int32_t)L_17))? 1 : 0);
+		goto IL_0073;
+	}
+
+IL_0072:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_0073:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:433>
+		int32_t L_18 = G_B14_0;
+		if (L_18)
+		{
+			G_B16_0 = L_18;
+			goto IL_007d;
+		}
+		G_B15_0 = L_18;
+	}
+	{
+		G_B17_0 = (0.0f);
+		G_B17_1 = G_B15_0;
+		goto IL_008f;
+	}
+
+IL_007d:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_19 = __this->___ambientBlock;
+		int32_t L_20 = V_6;
+		NullCheck(L_19);
+		int32_t L_21 = ((int32_t)il2cpp_codegen_multiply(2, L_20));
+		float L_22 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+		float L_23 = __this->___masterGain;
+		G_B17_0 = ((float)il2cpp_codegen_multiply(L_22, L_23));
+		G_B17_1 = G_B16_0;
+	}
+
+IL_008f:
+	{
+		V_7 = G_B17_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:433>
+		if (G_B17_1)
+		{
+			goto IL_009a;
+		}
+	}
+	{
+		G_B20_0 = (0.0f);
+		goto IL_00ae;
+	}
+
+IL_009a:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = __this->___ambientBlock;
+		int32_t L_25 = V_6;
+		NullCheck(L_24);
+		int32_t L_26 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(2, L_25)), 1));
+		float L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+		float L_28 = __this->___masterGain;
+		G_B20_0 = ((float)il2cpp_codegen_multiply(L_27, L_28));
+	}
+
+IL_00ae:
+	{
+		V_8 = G_B20_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:434>
+		int32_t L_29 = ___1_channels;
+		if ((!(((uint32_t)L_29) == ((uint32_t)1))))
+		{
+			goto IL_00c5;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:434>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_30 = ___0_data;
+		int32_t L_31 = V_6;
+		float L_32 = V_7;
+		float L_33 = V_8;
+		NullCheck(L_30);
+		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (float)((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_32, L_33)), (0.5f))));
+		goto IL_00f5;
+	}
+
+IL_00c5:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_34 = ___0_data;
+		int32_t L_35 = V_6;
+		int32_t L_36 = ___1_channels;
+		float L_37 = V_7;
+		NullCheck(L_34);
+		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_multiply(L_35, L_36))), (float)L_37);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_38 = ___0_data;
+		int32_t L_39 = V_6;
+		int32_t L_40 = ___1_channels;
+		float L_41 = V_8;
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_39, L_40)), 1))), (float)L_41);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		V_9 = 2;
+		goto IL_00f0;
+	}
+
+IL_00dc:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_42 = ___0_data;
+		int32_t L_43 = V_6;
+		int32_t L_44 = ___1_channels;
+		int32_t L_45 = V_9;
+		NullCheck(L_42);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_43, L_44)), L_45))), (float)(0.0f));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		int32_t L_46 = V_9;
+		V_9 = ((int32_t)il2cpp_codegen_add(L_46, 1));
+	}
+
+IL_00f0:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:435>
+		int32_t L_47 = V_9;
+		int32_t L_48 = ___1_channels;
+		if ((((int32_t)L_47) < ((int32_t)L_48)))
+		{
+			goto IL_00dc;
+		}
+	}
+
+IL_00f5:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:430>
+		int32_t L_49 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+	}
+
+IL_00fb:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:430>
+		int32_t L_50 = V_6;
+		int32_t L_51 = V_1;
+		if ((((int32_t)L_50) < ((int32_t)L_51)))
+		{
+			goto IL_0063;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:437>
+		return;
+	}
+
+IL_0104:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:439>
+		int32_t L_52 = ___1_channels;
+		if ((!(((uint32_t)L_52) == ((uint32_t)2))))
+		{
+			goto IL_0190;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+		RuntimeObject* L_53 = __this->___blockLock;
+		V_4 = L_53;
+		V_5 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0143:
+			{
+				{
+					bool L_54 = V_5;
+					if (!L_54)
+					{
+						goto IL_014e;
+					}
+				}
+				{
+					RuntimeObject* L_55 = V_4;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_55, NULL);
+				}
+
+IL_014e:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				RuntimeObject* L_56 = V_4;
+				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_56, (&V_5), NULL);
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_57;
+				L_57 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+				V_0 = L_57;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_58 = V_0;
+				if (!L_58)
+				{
+					goto IL_0133_1;
+				}
+			}
+			{
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_59 = V_0;
+				SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_60 = ___0_data;
+				int32_t L_61 = V_1;
+				NullCheck(L_59);
+				bool L_62;
+				L_62 = SatieSession_Render_mD5DCF3C22F5DDF6839E1511BE93C4A3BC62BF3E6(L_59, L_60, L_61, NULL);
+				G_B33_0 = ((int32_t)(L_62));
+				goto IL_0134_1;
+			}
+
+IL_0133_1:
+			{
+				G_B33_0 = 0;
+			}
+
+IL_0134_1:
+			{
+				V_10 = (bool)G_B33_0;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+				bool L_63 = V_10;
+				if (!L_63)
+				{
+					goto IL_0141_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_64 = V_0;
+				SatieCoreBehaviour_Publish_m92E3DA50D34089DC74A927363E5841900F6806FC(__this, L_64, NULL);
+			}
+
+IL_0141_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:442>
+				goto IL_014f;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_014f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:443>
+		bool L_65 = V_10;
+		if (L_65)
+		{
+			goto IL_015e;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:443>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_66 = ___0_data;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_67 = ___0_data;
+		NullCheck(L_67);
+		int32_t L_68 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_67)->max_length),NULL));
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_66, 0, L_68, NULL);
+		return;
+	}
+
+IL_015e:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:444>
+		float L_69 = __this->___masterGain;
+		if ((((float)L_69) == ((float)(1.0f))))
+		{
+			goto IL_018f;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:444>
+		V_11 = 0;
+		goto IL_0188;
+	}
+
+IL_0170:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:444>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_70 = ___0_data;
+		int32_t L_71 = V_11;
+		NullCheck(L_70);
+		float* L_72 = ((L_70)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_71)));
+		float L_73 = *(L_72);
+		float L_74 = __this->___masterGain;
+		*(L_72) = ((float)il2cpp_codegen_multiply(L_73, L_74));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:444>
+		int32_t L_75 = V_11;
+		V_11 = ((int32_t)il2cpp_codegen_add(L_75, 1));
+	}
+
+IL_0188:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:444>
+		int32_t L_76 = V_11;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_77 = ___0_data;
+		NullCheck(L_77);
+		int32_t L_78 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_77)->max_length),NULL));
+		if ((((int32_t)L_76) < ((int32_t)L_78)))
+		{
+			goto IL_0170;
+		}
+	}
+
+IL_018f:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:445>
+		return;
+	}
+
+IL_0190:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:447>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_79 = __this->___block;
+		NullCheck(L_79);
+		int32_t L_80 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_79)->max_length),NULL));
+		int32_t L_81 = V_1;
+		if ((((int32_t)L_80) == ((int32_t)((int32_t)il2cpp_codegen_multiply(L_81, 2)))))
+		{
+			goto IL_01ab;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:447>
+		int32_t L_82 = V_1;
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_83 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_82, 2)));
+		__this->___block = L_83;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___block), (void*)L_83);
+	}
+
+IL_01ab:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+		RuntimeObject* L_84 = __this->___blockLock;
+		V_4 = L_84;
+		V_5 = (bool)0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_01e6:
+			{
+				{
+					bool L_85 = V_5;
+					if (!L_85)
+					{
+						goto IL_01f1;
+					}
+				}
+				{
+					RuntimeObject* L_86 = V_4;
+					Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_86, NULL);
+				}
+
+IL_01f1:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				RuntimeObject* L_87 = V_4;
+				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_87, (&V_5), NULL);
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_88;
+				L_88 = SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline(__this, NULL);
+				V_0 = L_88;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_89 = V_0;
+				if (!L_89)
+				{
+					goto IL_01d8_1;
+				}
+			}
+			{
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_90 = V_0;
+				SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_91 = __this->___block;
+				int32_t L_92 = V_1;
+				NullCheck(L_90);
+				bool L_93;
+				L_93 = SatieSession_Render_mD5DCF3C22F5DDF6839E1511BE93C4A3BC62BF3E6(L_90, L_91, L_92, NULL);
+				G_B52_0 = ((int32_t)(L_93));
+				goto IL_01d9_1;
+			}
+
+IL_01d8_1:
+			{
+				G_B52_0 = 0;
+			}
+
+IL_01d9_1:
+			{
+				V_2 = (bool)G_B52_0;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+				bool L_94 = V_2;
+				if (!L_94)
+				{
+					goto IL_01e4_1;
+				}
+			}
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+				SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_95 = V_0;
+				SatieCoreBehaviour_Publish_m92E3DA50D34089DC74A927363E5841900F6806FC(__this, L_95, NULL);
+			}
+
+IL_01e4_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:449>
+				goto IL_01f2;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_01f2:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:450>
+		V_12 = 0;
+		goto IL_0283;
+	}
+
+IL_01fa:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:452>
+		bool L_96 = V_2;
+		if (L_96)
+		{
+			goto IL_0204;
+		}
+	}
+	{
+		G_B62_0 = (0.0f);
+		goto IL_0216;
+	}
+
+IL_0204:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_97 = __this->___block;
+		int32_t L_98 = V_12;
+		NullCheck(L_97);
+		int32_t L_99 = ((int32_t)il2cpp_codegen_multiply(2, L_98));
+		float L_100 = (L_97)->GetAt(static_cast<il2cpp_array_size_t>(L_99));
+		float L_101 = __this->___masterGain;
+		G_B62_0 = ((float)il2cpp_codegen_multiply(L_100, L_101));
+	}
+
+IL_0216:
+	{
+		V_13 = G_B62_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:452>
+		bool L_102 = V_2;
+		if (L_102)
+		{
+			goto IL_0222;
+		}
+	}
+	{
+		G_B65_0 = (0.0f);
+		goto IL_0236;
+	}
+
+IL_0222:
+	{
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_103 = __this->___block;
+		int32_t L_104 = V_12;
+		NullCheck(L_103);
+		int32_t L_105 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(2, L_104)), 1));
+		float L_106 = (L_103)->GetAt(static_cast<il2cpp_array_size_t>(L_105));
+		float L_107 = __this->___masterGain;
+		G_B65_0 = ((float)il2cpp_codegen_multiply(L_106, L_107));
+	}
+
+IL_0236:
+	{
+		V_14 = G_B65_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:453>
+		int32_t L_108 = ___1_channels;
+		if ((!(((uint32_t)L_108) == ((uint32_t)1))))
+		{
+			goto IL_024d;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:453>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_109 = ___0_data;
+		int32_t L_110 = V_12;
+		float L_111 = V_13;
+		float L_112 = V_14;
+		NullCheck(L_109);
+		(L_109)->SetAt(static_cast<il2cpp_array_size_t>(L_110), (float)((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_111, L_112)), (0.5f))));
+		goto IL_027d;
+	}
+
+IL_024d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_113 = ___0_data;
+		int32_t L_114 = V_12;
+		int32_t L_115 = ___1_channels;
+		float L_116 = V_13;
+		NullCheck(L_113);
+		(L_113)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_multiply(L_114, L_115))), (float)L_116);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_117 = ___0_data;
+		int32_t L_118 = V_12;
+		int32_t L_119 = ___1_channels;
+		float L_120 = V_14;
+		NullCheck(L_117);
+		(L_117)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_118, L_119)), 1))), (float)L_120);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		V_15 = 2;
+		goto IL_0278;
+	}
+
+IL_0264:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_121 = ___0_data;
+		int32_t L_122 = V_12;
+		int32_t L_123 = ___1_channels;
+		int32_t L_124 = V_15;
+		NullCheck(L_121);
+		(L_121)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_122, L_123)), L_124))), (float)(0.0f));
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		int32_t L_125 = V_15;
+		V_15 = ((int32_t)il2cpp_codegen_add(L_125, 1));
+	}
+
+IL_0278:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:454>
+		int32_t L_126 = V_15;
+		int32_t L_127 = ___1_channels;
+		if ((((int32_t)L_126) < ((int32_t)L_127)))
+		{
+			goto IL_0264;
+		}
+	}
+
+IL_027d:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:450>
+		int32_t L_128 = V_12;
+		V_12 = ((int32_t)il2cpp_codegen_add(L_128, 1));
+	}
+
+IL_0283:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:450>
+		int32_t L_129 = V_12;
+		int32_t L_130 = V_1;
+		if ((((int32_t)L_129) < ((int32_t)L_130)))
+		{
+			goto IL_01fa;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:456>
+		return;
+	}
+}
+// Method Definition Index: 79049
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreBehaviour__ctor_m9ED2331ED95E2C1B126D6ADB727A8F070E21D951 (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mAF22C7EEE7291D6105DF5BE9A731BCF8ABCE416F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:67>
+		__this->___masterGain = (1.0f);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:68>
+		__this->___maxVoices = ((int32_t)64);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:73>
+		Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4* L_0 = (Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4*)il2cpp_codegen_object_new(Dictionary_2_tF51794D0F14665A9868A7AA446CD5BD75C8663C4_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_mAF22C7EEE7291D6105DF5BE9A731BCF8ABCE416F(L_0, Dictionary_2__ctor_mAF22C7EEE7291D6105DF5BE9A731BCF8ABCE416F_RuntimeMethod_var);
+		__this->___bound = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bound), (void*)L_0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:74>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_1 = (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*)il2cpp_codegen_object_new(HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03(L_1, HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		__this->___warned = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___warned), (void*)L_1);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:75>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___block = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___block), (void*)L_2);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:79>
+		RuntimeObject* L_3 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_3, NULL);
+		__this->___blockLock = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___blockLock), (void*)L_3);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:80>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_4 = (TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)SZArrayNew(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___voiceNodes = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___voiceNodes), (void*)L_4);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:81>
+		SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4* L_5 = (SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4*)(SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4*)SZArrayNew(SingleU5BU5DU5BU5D_tB190BCEA7F01FD9CFF9FC1273681C9F0C75359E4_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___voiceBlocks = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___voiceBlocks), (void*)L_5);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:82>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___ambientBlock = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ambientBlock), (void*)L_6);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:83>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_7 = (SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)SZArrayNew(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___tableWork = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tableWork), (void*)L_7);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:83>
+		SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935* L_8 = (SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935*)SZArrayNew(SatieVoiceU5BU5D_tFC6FDC45718068109D64113FEB6CFE9BA173F935_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___tablePublished = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tablePublished), (void*)L_8);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:91>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___levelWork = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelWork), (void*)L_9);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:91>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___levelHeld = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelHeld), (void*)L_10);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:92>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___trimDb = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___trimDb), (void*)L_11);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:92>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___sentGain = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sentGain), (void*)L_12);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:93>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_13 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___muted = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___muted), (void*)L_13);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:93>
+		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_14 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var, (uint32_t)0);
+		__this->___soloed = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___soloed), (void*)L_14);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:95>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_15 = (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*)il2cpp_codegen_object_new(Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED(L_15, Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		__this->___lastSignals = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastSignals), (void*)L_15);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 79050
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* SatieCoreDemo_get_Instance_mF8E8AEFA02B22E2C2CCCE0A37D7B3DC3BEE55CF2 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:20>
+		SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* L_0 = ((SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79051
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo_set_Instance_mB7A756B86B96208FE7E22628E51712865233EE76 (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:20>
+		SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* L_0 = ___0_value;
+		((SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 79052
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo_Awake_m2F97A788A5DA86CF26E84C8907001BE5B6A127DE (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0933BC50E883CDEF6FA83FE190DA37CCB2802142_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral32A027AD1BBB4FC939D6054E6F9A1BD0AFA4BF9D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
+	SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* V_1 = NULL;
+	int32_t V_2 = 0;
+	SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* V_3 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_4 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B3_0 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B2_0 = NULL;
+	String_t* G_B4_0 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B4_1 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:24>
+		TextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69* L_0;
+		L_0 = Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2(_stringLiteralE4A07AD0C25F1472AAC1DB25F665D147A4938E08, Resources_Load_TisTextAsset_t2C64E93DA366D9DE5A8209E1802FA4884AC1BD69_m55E770DF81AB6D40763121667DA5E743EF1036B2_RuntimeMethod_var);
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = TextAsset_get_text_m36846042E3CF3D9DD337BF3F8B2B1902D10C8FD9(L_0, NULL);
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_2;
+		L_2 = JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373(L_1, JsonUtility_FromJson_TisSatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581_mE2B267FD6759737898B242FF07D0F3FC86BDD373_RuntimeMethod_var);
+		__this->___manifest = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___manifest), (void*)L_2);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:26>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_3 = __this->___manifest;
+		NullCheck(L_3);
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_4 = L_3->___hostList;
+		V_1 = L_4;
+		V_2 = 0;
+		goto IL_00a8;
+	}
+
+IL_002a:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:26>
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_5 = V_1;
+		int32_t L_6 = V_2;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		V_3 = L_8;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:28>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = GameObject_CreatePrimitive_m13C0A691E679A83DD595913200A1DD9A906EB47B(0, NULL);
+		V_4 = L_9;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:29>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = V_4;
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_11 = V_3;
+		NullCheck(L_11);
+		String_t* L_12 = L_11->___object;
+		bool L_13;
+		L_13 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_12, NULL);
+		if (L_13)
+		{
+			G_B3_0 = L_10;
+			goto IL_004d;
+		}
+		G_B2_0 = L_10;
+	}
+	{
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_14 = V_3;
+		NullCheck(L_14);
+		String_t* L_15 = L_14->___object;
+		G_B4_0 = L_15;
+		G_B4_1 = G_B2_0;
+		goto IL_0053;
+	}
+
+IL_004d:
+	{
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_16 = V_3;
+		NullCheck(L_16);
+		String_t* L_17 = L_16->___id;
+		G_B4_0 = L_17;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_0053:
+	{
+		NullCheck(G_B4_1);
+		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(G_B4_1, G_B4_0, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:30>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = V_4;
+		NullCheck(L_18);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
+		L_19 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_18, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_20, (0.300000012f), NULL);
+		NullCheck(L_19);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_19, L_21, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:31>
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_22 = V_3;
+		NullCheck(L_22);
+		bool L_23 = L_22->___hasPosition;
+		if (!L_23)
+		{
+			goto IL_00a4;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:31>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24 = V_4;
+		NullCheck(L_24);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25;
+		L_25 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_24, NULL);
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_26 = V_3;
+		NullCheck(L_26);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_27 = L_26->___position;
+		NullCheck(L_27);
+		int32_t L_28 = 0;
+		float L_29 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_28));
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_30 = V_3;
+		NullCheck(L_30);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_31 = L_30->___position;
+		NullCheck(L_31);
+		int32_t L_32 = 1;
+		float L_33 = (L_31)->GetAt(static_cast<il2cpp_array_size_t>(L_32));
+		SatieHostEntry_t14BB9ADE8D4E737C4D3AD23F38100C0A5F32208B* L_34 = V_3;
+		NullCheck(L_34);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_35 = L_34->___position;
+		NullCheck(L_35);
+		int32_t L_36 = 2;
+		float L_37 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38;
+		memset((&L_38), 0, sizeof(L_38));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_38), L_29, L_33, L_37, NULL);
+		NullCheck(L_25);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_25, L_38, NULL);
+	}
+
+IL_00a4:
+	{
+		int32_t L_39 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+	}
+
+IL_00a8:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:26>
+		int32_t L_40 = V_2;
+		SatieHostEntryU5BU5D_t77EBC15A1D18483DEA9F6A873CFECE725376FEAE* L_41 = V_1;
+		NullCheck(L_41);
+		int32_t L_42 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_41)->max_length),NULL));
+		if ((((int32_t)L_40) < ((int32_t)L_42)))
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:33>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_43;
+		L_43 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		V_0 = L_43;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:34>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_44 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_45;
+		L_45 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_44, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_45)
+		{
+			goto IL_00d7;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:36>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_46 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_46, _stringLiteral32A027AD1BBB4FC939D6054E6F9A1BD0AFA4BF9D, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:37>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_47 = L_46;
+		NullCheck(L_47);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_48;
+		L_48 = GameObject_AddComponent_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0933BC50E883CDEF6FA83FE190DA37CCB2802142(L_47, GameObject_AddComponent_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0933BC50E883CDEF6FA83FE190DA37CCB2802142_RuntimeMethod_var);
+		V_0 = L_48;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:38>
+		NullCheck(L_47);
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_49;
+		L_49 = GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E(L_47, GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E_RuntimeMethod_var);
+	}
+
+IL_00d7:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:40>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_50 = V_0;
+		NullCheck(L_50);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_51;
+		L_51 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_50, NULL);
+		__this->___ears = L_51;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ears), (void*)L_51);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:41>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52 = __this->___ears;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53;
+		memset((&L_53), 0, sizeof(L_53));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_53), (0.0f), (1.60000002f), (0.0f), NULL);
+		NullCheck(L_52);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_52, L_53, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:42>
+		SatieCoreDemo_set_Instance_mB7A756B86B96208FE7E22628E51712865233EE76_inline(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:43>
+		SatieCoreDemo_Build_mEA00E87882DCC29EC4762A8C7464CD88BE09D423(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 79053
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo_Build_mEA00E87882DCC29EC4762A8C7464CD88BE09D423 (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral283044DA705B1425B9F6D27ABA386EBC2B935EA5);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* V_0 = NULL;
+	String_t* V_1 = NULL;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_2 = NULL;
+	SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* V_3 = NULL;
+	int32_t V_4 = 0;
+	SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* V_5 = NULL;
+	Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* G_B9_0 = NULL;
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* G_B8_0 = NULL;
+	int32_t G_B10_0 = 0;
+	SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* G_B10_1 = NULL;
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:49>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_0 = (Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9*)il2cpp_codegen_object_new(Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED(L_0, Dictionary_2__ctor_m3B9D7D2783B71FBCFA8E7A4FCD0DC1D832AF15ED_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:50>
+		V_1 = (String_t*)NULL;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:51>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_1 = __this->___core;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:53>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_3 = __this->___manifest;
+		NullCheck(L_3);
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_4 = L_3->___signalList;
+		V_3 = L_4;
+		V_4 = 0;
+		goto IL_0052;
+	}
+
+IL_0027:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:53>
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_5 = V_3;
+		int32_t L_6 = V_4;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		V_5 = L_8;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:53>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_9 = V_0;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_10 = V_5;
+		NullCheck(L_10);
+		String_t* L_11 = L_10->___name;
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_12 = __this->___core;
+		SatieSignalEntry_tB0E3149E3999AD5502FDD3410B2D8C20183EE18C* L_13 = V_5;
+		NullCheck(L_13);
+		String_t* L_14 = L_13->___name;
+		NullCheck(L_12);
+		float L_15;
+		L_15 = SatieCoreBehaviour_SignalValue_m19DE7054A07D34CB6E500F82516F9E1C02E12FA4(L_12, L_14, NULL);
+		NullCheck(L_9);
+		Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A(L_9, L_11, L_15, Dictionary_2_set_Item_m14CD98262463C5CFD081DE1CF30325E54465CD3A_RuntimeMethod_var);
+		int32_t L_16 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_0052:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:53>
+		int32_t L_17 = V_4;
+		SatieSignalEntryU5BU5D_tEF2A0AE933ABA4A40BB832FC08373185EF0DD3B4* L_18 = V_3;
+		NullCheck(L_18);
+		int32_t L_19 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_18)->max_length),NULL));
+		if ((((int32_t)L_17) < ((int32_t)L_19)))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:54>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_20 = __this->___core;
+		NullCheck(L_20);
+		String_t* L_21;
+		L_21 = SatieCoreBehaviour_get_CurrentState_m30AE74EC517884DE6568B83E35D09BDDFC6128A8(L_20, NULL);
+		V_1 = L_21;
+	}
+
+IL_0065:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:57>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_22 = __this->___core;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_23;
+		L_23 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_22, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_23)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:57>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_24 = __this->___core;
+		NullCheck(L_24);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25;
+		L_25 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_24, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705(L_25, NULL);
+	}
+
+IL_0083:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:58>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_26, _stringLiteral283044DA705B1425B9F6D27ABA386EBC2B935EA5, NULL);
+		V_2 = L_26;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:59>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_27 = V_2;
+		NullCheck(L_27);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_27, (bool)0, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:60>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28 = V_2;
+		NullCheck(L_28);
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_29;
+		L_29 = GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F(L_28, GameObject_AddComponent_TisSatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_m6CFE1689A663FEB45A062365EFD9D297CA44407F_RuntimeMethod_var);
+		__this->___core = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___core), (void*)L_29);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:61>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_30 = __this->___core;
+		bool L_31 = __this->___engineSpatializer;
+		if (L_31)
+		{
+			G_B9_0 = L_30;
+			goto IL_00b2;
+		}
+		G_B8_0 = L_30;
+	}
+	{
+		G_B10_0 = 1;
+		G_B10_1 = G_B8_0;
+		goto IL_00b3;
+	}
+
+IL_00b2:
+	{
+		G_B10_0 = 0;
+		G_B10_1 = G_B9_0;
+	}
+
+IL_00b3:
+	{
+		NullCheck(G_B10_1);
+		G_B10_1->___output = G_B10_0;
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:62>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_32 = __this->___core;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_33 = __this->___ears;
+		NullCheck(L_32);
+		L_32->___listener = L_33;
+		Il2CppCodeGenWriteBarrier((void**)(&L_32->___listener), (void*)L_33);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:63>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34 = V_2;
+		NullCheck(L_34);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_34, (bool)1, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:64>
+		Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* L_35 = V_0;
+		NullCheck(L_35);
+		Enumerator_t9DE5961A481A89538702A73B5740544CC7515302 L_36;
+		L_36 = Dictionary_2_GetEnumerator_m49B7A1E8C13D4336DC8A738FA57CB3D1B3123035(L_35, NULL);
+		V_6 = L_36;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0108:
+			{
+				Enumerator_Dispose_mA3C51A24CCA1AA47FF3E292AB2B151D756B4D86A((&V_6), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_00fd_1;
+			}
+
+IL_00da_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:64>
+				KeyValuePair_2_t730166D708411B4A6E7A81C0F07347F5880B8042 L_37;
+				L_37 = Enumerator_get_Current_m137269A891E547F39774573503157D6D4C49E754_inline((&V_6), NULL);
+				V_7 = L_37;
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:64>
+				SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_38 = __this->___core;
+				String_t* L_39;
+				L_39 = KeyValuePair_2_get_Key_mC2FF3D101DE860E615E7858EDD2FC8BBA371FA88_inline((&V_7), NULL);
+				float L_40;
+				L_40 = KeyValuePair_2_get_Value_m30E64ED1AAB4CEE02DE4DF270E768EFA08F9DD98_inline((&V_7), NULL);
+				NullCheck(L_38);
+				bool L_41;
+				L_41 = SatieCoreBehaviour_Signal_mC18E1BE5AE9C0E1629AA1E36BE85FEBD0EFF4F53(L_38, L_39, L_40, NULL);
+			}
+
+IL_00fd_1:
+			{
+				//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:64>
+				bool L_42;
+				L_42 = Enumerator_MoveNext_m83190B47FEC18F1D290A27C60EFE6608228D3914((&V_6), NULL);
+				if (L_42)
+				{
+					goto IL_00da_1;
+				}
+			}
+			{
+				goto IL_0116;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0116:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:65>
+		String_t* L_43 = V_1;
+		bool L_44;
+		L_44 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_43, NULL);
+		if (L_44)
+		{
+			goto IL_012b;
+		}
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:65>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_45 = __this->___core;
+		String_t* L_46 = V_1;
+		NullCheck(L_45);
+		bool L_47;
+		L_47 = SatieCoreBehaviour_State_m2A3270C828C1B25113E52BCD54D26318A2D0E844(L_45, L_46, NULL);
+	}
+
+IL_012b:
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:66>
+		return;
+	}
+}
+// Method Definition Index: 79054
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SatieCoreDemo_get_DirectionByUnity_m31977272FD1088D6467827739BA8500BD86021EA (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:69>
+		bool L_0 = __this->___engineSpatializer;
+		return L_0;
+	}
+}
+// Method Definition Index: 79055
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo_SwitchDirection_m0762DA127AA5E14AA29DD00DA70AFD665A5D9CAE (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:74>
+		bool L_0 = __this->___engineSpatializer;
+		__this->___engineSpatializer = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:75>
+		SatieCoreDemo_Build_mEA00E87882DCC29EC4762A8C7464CD88BE09D423(__this, NULL);
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 79056
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SatieCoreDemo__ctor_m0B37888C348318C5CEF4885F4E38D26C858EF44B (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:18>
+		__this->___engineSpatializer = (bool)1;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 3420
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		intptr_t L_0 = ___0_value1;
+		intptr_t L_1 = ___1_value2;
+		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
+	}
+}
+// Method Definition Index: 78983
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_CanMonitor_m35C53E0C40A67FC1F5E37FCE5BB4DF3791B6D3BD_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:209>
+		bool L_0 = ___0_value;
+		__this->___U3CCanMonitorU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78970
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_OutputRate_mFE141A0771FD5A254F653D6DA998EB32F4654EE5_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:112>
+		int32_t L_0 = ___0_value;
+		__this->___U3COutputRateU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78966
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieSession_get_Rejected_mE8C508891137B35515196F8C5A952993B723EBD4_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:106>
+		int32_t L_0 = __this->___U3CRejectedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 78967
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_Rejected_m417ECBB15754AF2D6E2FF832928879F0A7365BFD_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:106>
+		int32_t L_0 = ___0_value;
+		__this->___U3CRejectedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78982
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SatieSession_get_CanMonitor_m7C12EC5FC5392C5D4BE498BF92CECF1FD5A2B7BE_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:209>
+		bool L_0 = __this->___U3CCanMonitorU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 3421
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		intptr_t L_0 = ___0_value1;
+		intptr_t L_1 = ___1_value2;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 78993
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieSession_set_VoiceSlots_mC240378D9B49C3EE61818E5BDC30D9F6B6BA45B2_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:318>
+		int32_t L_0 = ___0_value;
+		__this->___U3CVoiceSlotsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 78992
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieSession_get_VoiceSlots_mFA63677E887CCDD9ED22664A940CDDBAF6B4FFA6_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:318>
+		int32_t L_0 = __this->___U3CVoiceSlotsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79011
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* SatieCoreBehaviour_get_Instance_m9F48CE79466E72F3E44AF1DADC2F5E5F0860DEA5_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:59>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0 = ((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 43042
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 79013
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* SatieCoreBehaviour_get_Session_mBAC13706D8FAFB496EE67A875947F2853423F865_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:72>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0 = __this->___U3CSessionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79012
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Instance_mCC758276ED198E28D0F4BABEB109EE60A08DA0D0_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:59>
+		SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* L_0 = ___0_value;
+		((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 79014
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Session_m24B7CFF5D74CDF952E12961876C35BBFCD560407_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:72>
+		SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* L_0 = ___0_value;
+		__this->___U3CSessionU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSessionU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 78968
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* SatieSession_get_Manifest_m04683E4055B662016C0853637C76D9C134B95661_inline (SatieSession_t1B2D71588CE8C90D1F6E7073A5D0E73C855371C7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCore.cs:111>
+		SatieManifest_tEAD37C89B5C7FFFD5DE251D90D9E5D9F25F5C581* L_0 = __this->___manifest;
+		return L_0;
+	}
+}
+// Method Definition Index: 79017
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SatieCoreBehaviour_get_Loads_mE85CA6DD635ADE378E4D6548D94004184D7D2391_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:102>
+		int32_t L_0 = __this->___U3CLoadsU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 79018
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreBehaviour_set_Loads_m10233743DEEB1E04D7DD1999594F1EE7DF530710_inline (SatieCoreBehaviour_tC2B92C806C92B85C2AFD3F3ECE7A41AE89B09A1B* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreBehaviour.cs:102>
+		int32_t L_0 = ___0_value;
+		__this->___U3CLoadsU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 615
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 43012
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		return;
+	}
+}
+// Method Definition Index: 43043
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:728>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 43053
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:787>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 79051
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SatieCoreDemo_set_Instance_mB7A756B86B96208FE7E22628E51712865233EE76_inline (SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/world.satie.unity/Runtime/SatieCoreDemo.cs:20>
+		SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C* L_0 = ___0_value;
+		((SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_StaticFields*)il2cpp_codegen_static_fields_for(SatieCoreDemo_tAE90BC8ACBD9CA69D1013FDFE92E93F34E806F6C_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 1784
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mB4991C0F4C2664AB3CB2584DEECF5BCE6AB7757D_inline (Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		bool L_0 = __this->___hasValue;
+		return L_0;
+	}
+}
+// Method Definition Index: 9340
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m5FDEA80DC5BB23F74F9B727808AA8E6B2905DBA5_inline (List_1_t3EBA3282687337EBB9095F8BAA9CE168D3B8799E* __this, SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		SatieCommandU5BU5D_tAF7C11C594FB473172FC6B69C3D15891C04822BF* L_7 = V_0;
+		int32_t L_8 = V_1;
+		SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		SatieCommand_tD9E3967B189B59F53354816530E4C0550720997B L_10 = ___0_item;
+		List_1_AddWithResize_m32BDE8CD800098644DEF681FCA826722C2E06B50(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 9235
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995 Enumerator_get_Current_m648171F35B36F2278484AA83A0EDE762D0A07076_gshared_inline (Enumerator_t6D114177953925A30B3B50ABF9F23B31C84431F1* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995 L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 9322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m8A02D25505EBAF47665F8AC98A91DA6328D3A3F2_gshared_inline (KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->___key;
+		return L_0;
+	}
+}
+// Method Definition Index: 9323
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float KeyValuePair_2_get_Value_mD83875D09A8D60EFE37692EBA25C8D11A977647B_gshared_inline (KeyValuePair_2_t02FA6B94D9CA8C1D39FC7AD62136275026CB0995* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		float L_0 = __this->___value;
+		return L_0;
+	}
+}
+// Method Definition Index: 9235
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826 Enumerator_get_Current_m07BBC92FACF2833ADF73017D627B6F818067DA01_gshared_inline (Enumerator_tF5CB4685E5CE314516C255FB297CA56E9D7408BD* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826 L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 9323
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Value_mC4437F96887FBE0C954234394562430C0CE7747C_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->___value;
+		return L_0;
+	}
+}
+// Method Definition Index: 9322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m652AB26F17E6ECED100EADCA06D2352D6612B42B_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->___key;
+		return L_0;
+	}
+}

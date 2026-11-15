@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b4891c6c3034d268c7ccae738b817fb, type: 3}
+  m_Name: Jessica - First Date
+  m_EditorClassIdentifier: Assembly-CSharp::TechCeoDatingSim.DateScene.UI.ConversationScript
+  characterName: Jessica
+  identity: Innocent
+  coverIdentity: 'Jessica Brown, marketing executive at Brightside Media. (True: she is not a spy.)'
+  personality: funny, outgoing, caring, confident, honest
+  goal: Get to know Jessica by questioning her and investigating her belongings. Discover that she is not a spy.
+  angerPerPoint: 0.17
+  nodes:
+  - title: 'Objective 1: Getting to know her'
+    openerSpeaker: 0
+    opener: Hey! You must be my date. I'm Jessica! I was starting to think you'd stood me up. Only joking! It's lovely to meet you.
+    choices:
+    - text: What's your idea of a perfect first date?
+      reply: Good food, lots of laughter and hopefully someone who doesn't spend the entire evening looking at their phone! Simple, really.
+      outcome: 1
+      anger: -1
+      next: 1
+    - text: What's your most embarrassing moment?
+      reply: Oh no, you're starting with that?! I once walked into the wrong meeting room at work and sat there for ten minutes before realising. Everyone just stared at me!
+      outcome: 0
+      anger: 0
+      next: 1
+    - text: Are you more of a homebody or someone who loves going out?
+      reply: A bit of both! I love going out with friends, but sometimes there's nothing better than putting on comfortable clothes and watching Netflix all evening.
+      outcome: 1
+      anger: -1
+      next: 1
+    - text: What's your full name and date of birth?
+      reply: Wow! Should I bring my passport out as well? I'm Jessica Brown, and I was born on March 8, 1999. I grew up in Tokyo!
+      outcome: 2
+      anger: 2
+      next: 1
+  - title: 'Objective 2: Her childhood and education'
+    openerSpeaker: 0
+    opener: I grew up in Tokyo with my parents and two younger brothers. It was always quite chaotic at home, but I loved it! I actually miss those days sometimes.
+    choices:
+    - text: What's it like having two younger brothers? I imagine they can be annoying!
+      reply: You have no idea! Daniel and Oliver used to follow me around everywhere. They still annoy me now, but we're really close. I speak to them almost every week!
+      outcome: 1
+      anger: -1
+      next: 2
+    - text: What was school like for you growing up in Japan?
+      reply: Quite different from here! I really enjoyed English and art. I was also involved in a photography club, which is probably where my interest in taking pictures started.
+      outcome: 1
+      anger: -1
+      next: 2
+    - text: What did you study before moving to California?
+      reply: I studied Marketing at a university in Tokyo. I always enjoyed creative subjects and learning about how businesses attract customers. I suppose that's what led me into my current career!
+      outcome: 0
+      anger: 0
+      next: 2
+    - text: Did your parents ever teach you how to hide things from people?
+      reply: That's a rather strange question! My parents taught me to be honest and respectful. I don't think they ever gave me lessons in hiding things!
+      outcome: 2
+      anger: 2
+      next: 2
+  - title: 'Objective 3: Her work'
+    openerSpeaker: 0
+    opener: I actually work in marketing. I'm a marketing executive at a company called Brightside Media. I originally started my career in Japan, but I moved to Silicon Valley after getting a job opportunity here. It's been quite an adventure!
+    choices:
+    - text: What's the most interesting project you've worked on?
+      reply: We recently worked on a campaign for a new technology product. I helped come up with the advertising ideas, and it was really exciting seeing everything come together. I love the creative side of my job!
+      outcome: 1
+      anger: -1
+      next: 3
+    - text: Was it difficult adjusting to working in America?
+      reply: A little! The working culture is quite different from Japan. People here seem much more relaxed about certain things, which took me some time to get used to. But I've really enjoyed the experience.
+      outcome: 1
+      anger: -1
+      next: 3
+    - text: What's the best thing about working in Silicon Valley?
+      reply: Probably being surrounded by so many creative people and new ideas. Everyone seems to be working on something exciting. It can be competitive, but I find it quite inspiring!
+      outcome: 0
+      anger: 0
+      next: 3
+    - text: Does your company ever make you collect confidential information about people?
+      reply: Well, we do marketing research, but nothing like that! I work for a marketing company, not some secret organisation. Why would you ask that?
+      outcome: 2
+      anger: 2
+      next: 3
+  - title: 'Objective 4: Her travels and experiences'
+    openerSpeaker: 0
+    opener: One thing I love about living here is how many places there are to explore! I've been trying to visit somewhere new whenever I get a free weekend. California is much bigger than I expected!
+    choices:
+    - text: Have you had the chance to explore San Francisco yet?
+      reply: Yes! I absolutely love it there. The Golden Gate Bridge is beautiful, and I really enjoyed visiting Fisherman's Wharf. Although the traffic can be a nightmare!
+      outcome: 1
+      anger: -1
+      next: 4
+    - text: What's the biggest difference between travelling around Japan and travelling around California?
+      reply: Probably how far apart everything is here! In Japan, I could easily catch a train to another city. Here, it feels like you need a car to get almost anywhere!
+      outcome: 0
+      anger: 0
+      next: 4
+    - text: If you could take a holiday anywhere right now, where would you go?
+      reply: I'd probably go back to Japan! I really miss Kyoto. I'd love to see the temples again, eat some traditional food and spend time with my family.
+      outcome: 1
+      anger: -1
+      next: 4
+    - text: Have you ever travelled somewhere using a fake identity?
+      reply: A fake identity? No! The most trouble I've ever had travelling is getting lost or missing a train. Why would you even ask that?
+      outcome: 2
+      anger: 2
+      next: 4
+  - title: 'Objective 5: Her personal life and skills'
+    openerSpeaker: 0
+    opener: Outside of work, I'm quite a social person. I enjoy exploring the area, trying new restaurants and meeting friends. Although sometimes I just miss staying at home in Tokyo!
+    choices:
+    - text: What's your favourite Japanese food? I'm always interested in trying something new.
+      reply: That's difficult! Probably ramen or sushi. But honestly, nothing beats homemade Japanese food. My mum makes an amazing chicken katsu curry. I really miss her cooking!
+      outcome: 1
+      anger: -1
+      next: 5
+    - text: Have you picked up any new hobbies since moving to California?
+      reply: I've started hiking! There are so many beautiful trails around the Bay Area. I usually go with a couple of friends at the weekends. It's a nice way to get away from work.
+      outcome: 1
+      anger: -1
+      next: 5
+    - text: Have you found it easy making friends since moving here?
+      reply: It took a little while at first. Moving somewhere completely new can be quite intimidating. But I've met some lovely people through work, and now I have a nice little group of friends here.
+      outcome: 0
+      anger: 0
+      next: 5
+    - text: Do you ever meet people secretly or have contacts you don't tell anyone about?
+      reply: Secretly? No! I have friends and colleagues like everyone else. You're making it sound like I'm involved in something mysterious!
+      outcome: 2
+      anger: 2
+      next: 5
+  - title: 'Objective 6: Her secrets and the final question'
+    openerSpeaker: 0
+    opener: I've actually really enjoyed tonight! It's been nice getting to know someone new. I feel like there's still plenty we haven't talked about, though. I suppose everyone has a few little secrets!
+    choices:
+    - text: What's something you've always wanted to do but haven't had the chance to yet?
+      reply: I'd absolutely love to take a road trip along the California coast! I've seen so many beautiful pictures of it, but I haven't managed to find the time yet. Maybe this summer!
+      outcome: 1
+      anger: -1
+      next: -1
+    - text: Do you think moving away from Japan has changed you as a person?
+      reply: Definitely! I think I've become more independent and confident. Moving away from my family wasn't easy, but it's taught me a lot about myself. I wouldn't change the experience.
+      outcome: 0
+      anger: 0
+      next: -1
+    - text: Have you ever worked as an undercover agent?
+      reply: An undercover agent?! What? No! I'm a marketing executive! Where on earth are these questions coming from?
+      outcome: 2
+      anger: 2
+      next: -1
+    - text: Is there anything about your life that you're deliberately hiding from me?
+      reply: I mean, everyone has personal things they don't share straight away. But I'm not hiding some huge secret! I thought we were having a nice date!
+      outcome: 2
+      anger: 2
+      next: -1
+  breakReactions:
+  - Oh no! Are you okay?
+  - Oops! Don't worry, I'm clumsy too.
+  - Ha! Very smooth.
+  - Should we tell the waiter, or just pretend that didn't happen?
+  - That's going on your bill, not mine!
+  hitReactions:
+  - Ow! Was that really necessary?!
+  - Hey! I bruise like a peach, you know!
+  - Did you seriously just throw that at me?
+  - Okay, that's not funny anymore!
+  - Is this how tech CEOs flirt?!
+  exitLine: Excuse me, I'm just going to pop to the bathroom. Don't go anywhere!

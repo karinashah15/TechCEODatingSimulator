@@ -1,0 +1,913 @@
+{
+ "Audio/desk-phone-ringing-3": {
+  "qa": {
+   "heard": "A high-pitched rotary telephone bell ringing twice in close proximity with short bursts and clear pauses.",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/b2c1b36f-fb85-476f-baaf-9978c2797fec.mp3",
+  "name": "desk-phone-ringing-3",
+  "prompt": "desk-phone-ringing-3",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "b2c1b36f-fb85-476f-baaf-9978c2797fec"
+ },
+ "Audio/cutlery-set-down-wooden-table": {
+  "qa": {
+   "heard": "Single sharp impact of a piece of cutlery being placed down on a wooden surface.",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/559f4ef6-d737-4b3f-a868-b3d7dfb31c2e.mp3",
+  "name": "cutlery-set-down-wooden-table",
+  "prompt": "cutlery-set-down-wooden-table",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "559f4ef6-d737-4b3f-a868-b3d7dfb31c2e"
+ },
+ "Audio/one-short-naturally-recorded-4": {
+  "qa": {
+   "heard": "A single sharp ceramic cup clink against a saucer in close proximity.",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/d23ed16a-14ae-4d1e-993e-7a843027b118.mp3",
+  "name": "one-short-naturally-recorded-4",
+  "prompt": "one-short-naturally-recorded-4",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "d23ed16a-14ae-4d1e-993e-7a843027b118"
+ },
+ "Audio/generation/single_brief_rummage_inside_a_": {
+  "qa": {
+   "heard": "closely recorded paper rustling and handling noise",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/509c70e6-a665-4efd-83b2-08adde3917cb.mp3",
+  "name": "brief-rummage-leather-handbag",
+  "prompt": "single brief rummage inside a leather handbag as a small personal item is withdrawn, lining friction and crisp paper rustle, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "509c70e6-a665-4efd-83b2-08adde3917cb",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_clean_interface_button_": {
+  "qa": {
+   "heard": "A dry, compact interface button click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/0f557774-75ee-4011-bf98-b4d2831a16d7.mp3",
+  "name": "clean-interface-button-click",
+  "prompt": "single clean interface button click, compact tactile electronic tick, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "0f557774-75ee-4011-bf98-b4d2831a16d7",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_dining_chair_sliding_a_": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/c3581c77-eb02-4aad-9b62-01e092efedcd.mp3",
+  "name": "wooden-cafe-chair-being-pulled",
+  "prompt": "single dining chair sliding a short distance across tile, wooden legs scraping then stopping, close dry recording",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "c3581c77-eb02-4aad-9b62-01e092efedcd",
+  "similarity": 0.75
+ },
+ "Audio/generation/single_leather_handbag_flap_cl": {
+  "qa": {
+   "heard": "leather flap being folded and a soft magnetic clasp closing close-up",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/9dbb6e25-945e-4d10-a1d0-b2cb0a8c2605.mp3",
+  "name": "leather-handbag-flap-closing",
+  "prompt": "single leather handbag flap closing onto its magnetic clasp, leather fold and small clasp click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "9dbb6e25-945e-4d10-a1d0-b2cb0a8c2605",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_leather_handbag_flap_op": {
+  "qa": {
+   "heard": "close-up leather creak and soft magnetic snap",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/eb3a9a26-00eb-47c3-85e8-f49882340caf.mp3",
+  "name": "leather-handbag-flap-opening",
+  "prompt": "single leather handbag flap opening, leather flexing with a small magnetic clasp release, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "eb3a9a26-00eb-47c3-85e8-f49882340caf",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_open_palm_slap_against_": {
+  "qa": {
+   "heard": "A single sharp open palm slap against skin",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/388d1414-3f0d-40a4-8195-709e6c0313c7.mp3",
+  "name": "open-palm-slap-against-cheek",
+  "prompt": "single open palm slap against a cheek, sharp skin contact, no voice, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "388d1414-3f0d-40a4-8195-709e6c0313c7",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_short_tense_spy_interfa": {
+  "qa": {
+   "heard": "two quick electronic pulses with a sharp digital click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/e7e488ed-4335-4315-b4d0-9ab0f52328f7.mp3",
+  "name": "short-tense-spy-interface",
+  "prompt": "single short tense spy interface alert, two clipped electronic pulses ending in a sharp digital tick, no melody, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "e7e488ed-4335-4315-b4d0-9ab0f52328f7",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_small_handheld_object_s": {
+  "qa": {
+   "heard": "a small object snapping or sliding into a slot with a tiny click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/89371fd2-6b38-40e2-8a46-ef3db6500b37.mp3",
+  "name": "small-handheld-object-swiftly",
+  "prompt": "single small handheld object swiftly returned into its fitted resting place, brief air swish ending in a cushioned contact and tiny locking click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "89371fd2-6b38-40e2-8a46-ef3db6500b37",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_lifted_from_": {
+  "qa": {
+   "heard": "a crisp, dry click or snap sound consistent with picking up a small device",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/873fd231-6d58-437a-99f7-097d9a5cb1d0.mp3",
+  "name": "smartphone-lifted-wooden",
+  "prompt": "single smartphone lifted from a wooden tabletop, fingertip contact and a small casing separation tick, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "873fd231-6d58-437a-99f7-097d9a5cb1d0",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_picked_up_an": {
+  "qa": {
+   "heard": "smartphone pick up rustle and a short electronic beep",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/306aebcb-a7c5-4b1c-a115-091933643ec3.mp3",
+  "name": "smartphone-picked-up-answered",
+  "prompt": "single smartphone picked up and answered, casing contact followed by one short electronic connection chirp, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "306aebcb-a7c5-4b1c-a115-091933643ec3",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_touchscreen_": {
+  "qa": {
+   "heard": "single clean smartphone screen tap tick",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/d66f462e-8504-4c6a-93f0-41848fbcb71d.mp3",
+  "name": "smartphone-touchscreen",
+  "prompt": "single smartphone touchscreen selection tick, short clean electronic click, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "d66f462e-8504-4c6a-93f0-41848fbcb71d",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_spy_interface_success_n": {
+  "qa": {
+   "heard": "crisp double confirmation beep followed immediately by a heavy mechanical stamp sound",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/14ef2ddb-8541-4756-bd6a-c12a89e8c109.mp3",
+  "name": "spy-interface-success",
+  "prompt": "single spy interface success notification, crisp double confirmation beep followed by a decisive mechanical stamp, no music, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "14ef2ddb-8541-4756-bd6a-c12a89e8c109",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_brief_rummage_inside_a_#2": {
+  "qa": {
+   "heard": "close-up rustling of crisp paper or plastic, resembling rummaging inside a bag",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/a6b0e4d1-2f69-4a97-ab10-b6a7561ffc9d.mp3",
+  "name": "brief-rummage-leather-handbag",
+  "prompt": "single brief rummage inside a leather handbag as a small personal item is withdrawn, lining friction and crisp paper rustle, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "a6b0e4d1-2f69-4a97-ab10-b6a7561ffc9d",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_brief_rummage_inside_a_#3": {
+  "qa": {
+   "heard": "single rustle of paper and fabric, like rummaging in a bag",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/9495c9b2-cbcb-4cd9-abfc-8839629aca0e.mp3",
+  "name": "brief-rummage-leather-handbag",
+  "prompt": "single brief rummage inside a leather handbag as a small personal item is withdrawn, lining friction and crisp paper rustle, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "9495c9b2-cbcb-4cd9-abfc-8839629aca0e",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_clean_interface_button_#2": {
+  "qa": {
+   "heard": "clean interface tick clicks",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/12abb87f-580d-449b-86ca-4013a1616004.mp3",
+  "name": "clean-interface-button-click",
+  "prompt": "single clean interface button click, compact tactile electronic tick, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "12abb87f-580d-449b-86ca-4013a1616004",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_clean_interface_button_#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/3e790c1e-a900-4ad5-a9c6-f186b448f43e.mp3",
+  "name": "firm-press-release-mechanical",
+  "prompt": "single clean interface button click, compact tactile electronic tick, dry recording",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "3e790c1e-a900-4ad5-a9c6-f186b448f43e",
+  "similarity": 0.725
+ },
+ "Audio/generation/single_dining_chair_sliding_a_#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/3612ab55-d637-43f3-ba03-edab9b2f0db2.mp3",
+  "name": "wooden-chair-scraping-on-floor",
+  "prompt": "single dining chair sliding a short distance across tile, wooden legs scraping then stopping, close dry recording",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "3612ab55-d637-43f3-ba03-edab9b2f0db2",
+  "similarity": 0.741
+ },
+ "Audio/generation/single_dining_chair_sliding_a_#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/7e6dfb9a-04ee-4d93-a076-a57032c4206e.mp3",
+  "name": "wooden-chair-leg-dragging-2",
+  "prompt": "single dining chair sliding a short distance across tile, wooden legs scraping then stopping, close dry recording",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "7e6dfb9a-04ee-4d93-a076-a57032c4206e",
+  "similarity": 0.729
+ },
+ "Audio/generation/single_leather_handbag_flap_cl#2": {
+  "qa": {
+   "heard": "close-up crisp click of a leather bag magnetic clasp closing",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/13cb5374-ca29-4dfd-8d8a-89702eec5810.mp3",
+  "name": "leather-handbag-flap-closing",
+  "prompt": "single leather handbag flap closing onto its magnetic clasp, leather fold and small clasp click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "13cb5374-ca29-4dfd-8d8a-89702eec5810",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_leather_handbag_flap_cl#3": {
+  "qa": {
+   "heard": "dry rustle of leather followed by a small magnetic clasp snap",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/449ae586-ee1f-4fc4-923a-eae564f8e540.mp3",
+  "name": "leather-handbag-flap-closing",
+  "prompt": "single leather handbag flap closing onto its magnetic clasp, leather fold and small clasp click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "449ae586-ee1f-4fc4-923a-eae564f8e540",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_leather_handbag_flap_op#2": {
+  "qa": {
+   "heard": "single crisp leather flap opening with a distinct magnetic clasp click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/2225c07f-15d1-45e7-ae7c-897b7556958b.mp3",
+  "name": "leather-handbag-flap-opening",
+  "prompt": "single leather handbag flap opening, leather flexing with a small magnetic clasp release, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "2225c07f-15d1-45e7-ae7c-897b7556958b",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_leather_handbag_flap_op#3": {
+  "qa": {
+   "heard": "a close, dry recording of a leather handbag flap opening with leather flexing and a subtle magnetic clasp release",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/d4e422e2-b582-4368-acbe-431dd2b8dfba.mp3",
+  "name": "leather-handbag-flap-opening",
+  "prompt": "single leather handbag flap opening, leather flexing with a small magnetic clasp release, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "d4e422e2-b582-4368-acbe-431dd2b8dfba",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_open_palm_slap_against_#2": {
+  "qa": {
+   "heard": "a crisp, close skin slap or snapping sound",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/23a24a02-0465-42d2-8335-5282c5bafffd.mp3",
+  "name": "open-palm-slap-against-cheek",
+  "prompt": "single open palm slap against a cheek, sharp skin contact, no voice, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "23a24a02-0465-42d2-8335-5282c5bafffd",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_short_tense_spy_interfa#2": {
+  "qa": {
+   "heard": "two short electronic pulses followed by a sharp digital click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/bae99388-de63-47ed-b5fb-ca26880cfb58.mp3",
+  "name": "short-tense-spy-interface",
+  "prompt": "single short tense spy interface alert, two clipped electronic pulses ending in a sharp digital tick, no melody, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "bae99388-de63-47ed-b5fb-ca26880cfb58",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_small_handheld_object_s#2": {
+  "qa": {
+   "heard": "a brief swish followed by a quiet tap and click, matching a object docking",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/ce8d39bd-5b6c-481f-9499-e605a6d967a4.mp3",
+  "name": "small-handheld-object-swiftly",
+  "prompt": "single small handheld object swiftly returned into its fitted resting place, brief air swish ending in a cushioned contact and tiny locking click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "ce8d39bd-5b6c-481f-9499-e605a6d967a4",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_small_handheld_object_s#3": {
+  "qa": {
+   "heard": "A clean, dry recording of a small handheld object being inserted with a swift air swish, cushioned contact, and subtle locking click",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/3e50b2ab-c185-4dba-82b6-6ef2491f08ee.mp3",
+  "name": "small-handheld-object-swiftly",
+  "prompt": "single small handheld object swiftly returned into its fitted resting place, brief air swish ending in a cushioned contact and tiny locking click, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "3e50b2ab-c185-4dba-82b6-6ef2491f08ee",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_lifted_from_#2": {
+  "qa": {
+   "heard": "a crisp wooden click or snap sound",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/69bb8bae-701c-43b8-8d16-24963af6e5bc.mp3",
+  "name": "smartphone-lifted-wooden",
+  "prompt": "single smartphone lifted from a wooden tabletop, fingertip contact and a small casing separation tick, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "69bb8bae-701c-43b8-8d16-24963af6e5bc",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_picked_up_an#2": {
+  "qa": {
+   "heard": "a mechanical plastic click followed by a high-pitched electronic chirp",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/368ce353-11b7-4837-ba9e-af3ad9ad2e64.mp3",
+  "name": "smartphone-picked-up-answered",
+  "prompt": "single smartphone picked up and answered, casing contact followed by one short electronic connection chirp, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "368ce353-11b7-4837-ba9e-af3ad9ad2e64",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_picked_up_an#3": {
+  "qa": {
+   "heard": "casing contact followed by a brief digital button/chirp tone",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/86aeb8f8-5d1c-4b86-b9b1-08a5ef54d9cb.mp3",
+  "name": "smartphone-picked-up-answered",
+  "prompt": "single smartphone picked up and answered, casing contact followed by one short electronic connection chirp, close dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "86aeb8f8-5d1c-4b86-b9b1-08a5ef54d9cb",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_touchscreen_#2": {
+  "qa": {
+   "heard": "a single dry, crisp touchscreen tick/click",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/77f566dc-08c8-45ba-af58-bdf9618a0f89.mp3",
+  "name": "smartphone-touchscreen",
+  "prompt": "single smartphone touchscreen selection tick, short clean electronic click, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "77f566dc-08c8-45ba-af58-bdf9618a0f89",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_smartphone_touchscreen_#3": {
+  "qa": {
+   "heard": "a single dry electronic UI tap tick",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/bad022cd-a6e9-4af5-9428-224eb9b93e49.mp3",
+  "name": "smartphone-touchscreen",
+  "prompt": "single smartphone touchscreen selection tick, short clean electronic click, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "bad022cd-a6e9-4af5-9428-224eb9b93e49",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_spy_interface_failure_n#2": {
+  "qa": {
+   "heard": "a harsh electronic burst followed by a low mechanical thump",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/de6ec8c2-0d80-49cc-b2bf-936391357706.mp3",
+  "name": "spy-interface-failure",
+  "prompt": "single spy interface failure notification, short coarse electronic buzzer ending in a blunt mechanical stamp, no music, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "de6ec8c2-0d80-49cc-b2bf-936391357706",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_spy_interface_success_n#2": {
+  "qa": {
+   "heard": "a crisp double electronic beep followed by a heavy mechanical stamp",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/501b294b-5f54-4585-bfe0-0b386b05d723.mp3",
+  "name": "spy-interface-success",
+  "prompt": "single spy interface success notification, crisp double confirmation beep followed by a decisive mechanical stamp, no music, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "501b294b-5f54-4585-bfe0-0b386b05d723",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/single_spy_interface_success_n#3": {
+  "qa": {
+   "heard": "a double chime beep followed by a heavy door slam or impact sound",
+   "verdict": "pass"
+  },
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/a54aab57-00cf-4bd0-9b2e-d5500c919b46.mp3",
+  "name": "spy-interface-success",
+  "prompt": "single spy interface success notification, crisp double confirmation beep followed by a decisive mechanical stamp, no music, dry recording",
+  "reused": true,
+  "source": "generated",
+  "licence": "generated:elevenlabs",
+  "sampleId": "a54aab57-00cf-4bd0-9b2e-d5500c919b46",
+  "generator": {
+   "model": "eleven_text_to_sound_v2",
+   "provider": "elevenlabs"
+  }
+ },
+ "Audio/generation/six_restaurant_diners_conversi_1": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/acad44d4-072a-42d6-866a-e9aeafc40b7a.mp3",
+  "name": "wordless-conversational-crowd",
+  "prompt": "six restaurant diners conversing in a gentle overlapping murmur without intelligible words, no music, no individual foreground voices, no cutlery or footsteps, seamless ambience loop, consistent texture",
+  "reused": true,
+  "source": "library",
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "sampleId": "acad44d4-072a-42d6-866a-e9aeafc40b7a",
+  "similarity": 0.741
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__tile_vf09u1__t0": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/4feaf186-d7c4-42e1-b828-c3bf2c3cf048.mp3",
+  "sampleId": "4feaf186-d7c4-42e1-b828-c3bf2c3cf048",
+  "reused": true,
+  "prompt": "single small personal item landing on tile, short light impact, close dry recording",
+  "source": "library",
+  "name": "small-piece-metal-jewelry-set",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "similarity": 0.726,
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "sha256": "dc550402e6dc1b37dcc4adf0e28b816ee232887e2419022eff6c8bb7183e039e"
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__tile_vf09u1__t1": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/2527f1e9-7a86-413a-b735-1bd718fce729.mp3",
+  "sampleId": "2527f1e9-7a86-413a-b735-1bd718fce729",
+  "reused": true,
+  "prompt": "single small personal item landing on tile, short light impact, close dry recording",
+  "source": "library",
+  "name": "small-piece-metal-jewelry-2",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "similarity": 0.726,
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "sha256": "c4c09ee29901d613832029095ad007bc52598a5d70c74817963feee1de642af1"
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__tile_vf09u1__t2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/31894c49-4ce0-469d-924e-b2c95130d99b.mp3",
+  "sampleId": "31894c49-4ce0-469d-924e-b2c95130d99b",
+  "reused": true,
+  "prompt": "single small personal item landing on tile, short light impact, close dry recording",
+  "source": "library",
+  "name": "small-piece-metal-jewelry-3",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "similarity": 0.726,
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "sha256": "184d509d6411bc3f9bfb2cab7623d9a29197b66e463a5361c85665406ee3b278"
+ },
+ "Audio/generation/six_restaurant_diners_conversi_2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/acad44d4-072a-42d6-866a-e9aeafc40b7a.mp3",
+  "sampleId": "acad44d4-072a-42d6-866a-e9aeafc40b7a",
+  "reused": true,
+  "prompt": "six restaurant diners conversing in a gentle overlapping murmur without intelligible words, no music, no individual foreground voices, no cutlery or footsteps, seamless ambience loop, consistent texture",
+  "source": "library",
+  "name": "wordless-conversational-crowd",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "similarity": 0.741,
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "sha256": "bda73a924757c20f996685ab000374e89206374992e133599d0c4bb29e734934"
+ },
+ "Audio/generation/single_open_palm_slap_against_#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/64db65d8-9305-4e5c-8c43-b0dacacdda56.mp3",
+  "sampleId": "64db65d8-9305-4e5c-8c43-b0dacacdda56",
+  "reused": false,
+  "prompt": "single open palm slap against a cheek, sharp skin contact, no voice, close dry recording",
+  "source": "generated",
+  "name": "open-palm-slap-against-cheek",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single dry open palm slap against skin",
+   "verdict": "pass"
+  },
+  "sha256": "6b474e3597dc713db209d7aacd93e53383b00e3e55c4fcfc94387daf912b70f1"
+ },
+ "Audio/generation/single_smartphone_lifted_from_#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/0932ee5e-4cda-4039-b766-08a3c0cfba4c.mp3",
+  "sampleId": "0932ee5e-4cda-4039-b766-08a3c0cfba4c",
+  "reused": false,
+  "prompt": "single smartphone lifted from a wooden tabletop, fingertip contact and a small casing separation tick, close dry recording",
+  "source": "generated",
+  "name": "smartphone-lifted-wooden",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "crisp fingertip taps and small plastic clicks",
+   "verdict": "pass"
+  },
+  "sha256": "a79b9fe39c7d6e7c87415d32b8ebe3ee5c8fe6ab1459fce45a7d56f4e44af4d2"
+ },
+ "Audio/generation/single_short_tense_spy_interfa#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/1c473b9d-d7a2-44cc-8f7f-8c1443ecccb6.mp3",
+  "sampleId": "1c473b9d-d7a2-44cc-8f7f-8c1443ecccb6",
+  "reused": false,
+  "prompt": "single short tense spy interface alert, two clipped electronic pulses ending in a sharp digital tick, no melody, dry recording",
+  "source": "generated",
+  "name": "short-tense-spy-interface",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a two-note ascending chime followed by a quiet digital tick",
+   "verdict": "pass"
+  },
+  "sha256": "4d39c52a2f6de775287579a3d340614bd4b3ddd1047229220f30228374a90d5c"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__tile_vf09u1__t0": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/8b3040bb-c0eb-4f69-bbd0-a08f64cd1e0d.mp3",
+  "sampleId": "8b3040bb-c0eb-4f69-bbd0-a08f64cd1e0d",
+  "reused": true,
+  "prompt": "single walking footstep in a dress shoe on tile, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single dry, crisp footstep in a dress shoe on tile",
+   "verdict": "pass"
+  },
+  "sha256": "b993002b802d0bd23cf87a5db8346fd615446dd38576d0f3c500bfc10424b44e"
+ },
+ "Audio/generation/single_spy_interface_failure_n#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/795efbe7-9ce3-47ff-98a9-581ace5dc313.mp3",
+  "sampleId": "795efbe7-9ce3-47ff-98a9-581ace5dc313",
+  "reused": false,
+  "prompt": "single spy interface failure notification, short coarse electronic buzzer ending in a blunt mechanical stamp, no music, dry recording",
+  "source": "generated",
+  "name": "spy-interface-failure",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a short coarse electronic buzzer ending with a blunt click",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "sha256": "3bea17f2814f34a608a6296e2b4115bb4af68686ac2a253474f4de90a98d28f3"
+ },
+ "Audio/generation/single_spy_interface_failure_n": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/9dbb15a4-c61b-4761-b395-ae3d49877b95.mp3",
+  "sampleId": "9dbb15a4-c61b-4761-b395-ae3d49877b95",
+  "reused": false,
+  "prompt": "single spy interface failure notification, short coarse electronic buzzer ending in a blunt mechanical stamp, no music, dry recording",
+  "source": "generated",
+  "name": "spy-interface-failure",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "an electronic buzzer followed by a mechanical click/stamp sound",
+   "verdict": "pass"
+  },
+  "sha256": "ea78f16e1736d675b2b99d80076781e64f5b5321a2d1d081989c9205ab1b63ec"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__tile_vf09u1__t2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/33600d70-96eb-4a59-9176-0caa2246de24.mp3",
+  "sampleId": "33600d70-96eb-4a59-9176-0caa2246de24",
+  "reused": true,
+  "prompt": "single walking footstep in a dress shoe on tile, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single crisp footstep in a dress shoe landing on a hard tile surface",
+   "verdict": "pass"
+  },
+  "sha256": "c9f87af3962c8ec84dcc2a49136604ef417cbdef5cc575c480366338f001ccd9"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__tile_vf09u1__t1": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/d0f9a55e-09dc-423a-b1d4-a55bfc56ae2f.mp3",
+  "sampleId": "d0f9a55e-09dc-423a-b1d4-a55bfc56ae2f",
+  "reused": true,
+  "prompt": "single walking footstep in a dress shoe on tile, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single dry footstep in a hard-soled dress shoe on tile",
+   "verdict": "pass"
+  },
+  "sha256": "1af1c03d3c6b43dfdf6af518ee8ca0663821ae9a49e38ee2aa3e095be691c13f"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__wood_10tkiug__t2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/a69d61f1-a736-47fd-bc9d-28b455156cdf.mp3",
+  "sampleId": "a69d61f1-a736-47fd-bc9d-28b455156cdf",
+  "reused": false,
+  "prompt": "single walking footstep in a dress shoe on wood, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "A single crisp footstep in a dress shoe landing on a wooden floor",
+   "verdict": "pass"
+  },
+  "sha256": "fbba18d324be358c44f83c3e43f05e5128358c4acd721a272302771ebc17fc72"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__wood_10tkiug__t1": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/8dd86166-1b6b-4405-b306-809d6a3df4d8.mp3",
+  "sampleId": "8dd86166-1b6b-4405-b306-809d6a3df4d8",
+  "reused": false,
+  "prompt": "single walking footstep in a dress shoe on wood, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a crisp single footstep in a hard-soled dress shoe on a wooden floor",
+   "verdict": "pass"
+  },
+  "sha256": "87c4a7c0cc9d3def947d2bda5c7c14774b0df6686d5e066717bfef628ad8f85c"
+ },
+ "Audio/generation/single_walking_footstep_in_a_d_1rkh31i__wood_10tkiug__t0": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/fc6a021e-80ea-45d8-b013-052a65742e8f.mp3",
+  "sampleId": "fc6a021e-80ea-45d8-b013-052a65742e8f",
+  "reused": false,
+  "prompt": "single walking footstep in a dress shoe on wood, crisp sole contact, close dry recording",
+  "source": "generated",
+  "name": "walking-footstep-dress-shoe",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single dry footstep in a hard-soled dress shoe on a wooden surface",
+   "verdict": "pass"
+  },
+  "sha256": "3073bff5863450c0d64697c6d9ef7a6337144c3943b52f4141df7e037d793fa8"
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__wood_10tkiug__t1": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/7ec46609-af86-4237-b98b-9fb639f3edbe.mp3",
+  "sampleId": "7ec46609-af86-4237-b98b-9fb639f3edbe",
+  "reused": false,
+  "prompt": "single small personal item landing on wood, short light impact, close dry recording",
+  "source": "generated",
+  "name": "small-personal-item-landing",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a small light object dropping onto a wooden surface",
+   "verdict": "pass"
+  },
+  "sha256": "9cd567844a03812af59729058eb739c35acb4bac0f0b688bf7f1094e2d656061"
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__wood_10tkiug__t0": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/7ab850cd-0e43-4d1d-970b-084c228b95ed.mp3",
+  "sampleId": "7ab850cd-0e43-4d1d-970b-084c228b95ed",
+  "reused": false,
+  "prompt": "single small personal item landing on wood, short light impact, close dry recording",
+  "source": "generated",
+  "name": "small-personal-item-landing",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a light click or tap of a small object landing on wood",
+   "verdict": "pass"
+  },
+  "sha256": "162e69482c76b8e2b4b46b1991e9135d49f6c6034ed2a05a11e9ce347b39b56f"
+ },
+ "Audio/generation/single_small_personal_item_lan_7nq7nm__wood_10tkiug__t2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/826c1342-d92d-4c1e-81f9-8a7b6ee8b77c.mp3",
+  "sampleId": "826c1342-d92d-4c1e-81f9-8a7b6ee8b77c",
+  "reused": false,
+  "prompt": "single small personal item landing on wood, short light impact, close dry recording",
+  "source": "generated",
+  "name": "small-personal-item-landing",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a small light personal item, like a key or small plastic object, dropping onto wood",
+   "verdict": "pass"
+  },
+  "sha256": "3ca31cc2ba3709e279f6c292bae5f0d723368adabe552382f9ed103f0d9c061d"
+ }
+}

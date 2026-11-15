@@ -1,0 +1,1070 @@
+{
+  "schema": "satie.portable.bundle/2",
+  "profile": "satie.portable.scene/2",
+  "abi": 2,
+  "name": "First-person",
+  "bundleSha256": "a935ed9eeb667da305114865595069c8064a04d233fe0d8280944933f5db3f4d",
+  "sampleRate": 48000,
+  "seed": 7,
+  "normalizedLufs": -23,
+  "levels": {
+    "topLufs": -18,
+    "eventHeadroomDb": 12,
+    "windowDb": 55,
+    "limiter": true
+  },
+  "sources": [
+    {
+      "index": 0,
+      "id": "dining_murmur",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 1,
+      "id": "dining_murmur_x",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 2,
+      "id": "bar_cup",
+      "kind": "oneshot",
+      "host": "bar",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 3,
+      "id": "table_cutlery",
+      "kind": "oneshot",
+      "host": "table",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 4,
+      "id": "walking_footsteps",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "footstep",
+      "surfaces": [
+        "tile"
+      ]
+    },
+    {
+      "index": 5,
+      "id": "emily_chair",
+      "kind": "event",
+      "host": "emily",
+      "atListener": false,
+      "spatial": true,
+      "event": "chair_scrape",
+      "surfaces": []
+    },
+    {
+      "index": 6,
+      "id": "purse_open",
+      "kind": "event",
+      "host": "her_purse",
+      "atListener": false,
+      "spatial": true,
+      "event": "purse_open",
+      "surfaces": []
+    },
+    {
+      "index": 7,
+      "id": "purse_close",
+      "kind": "event",
+      "host": "her_purse",
+      "atListener": false,
+      "spatial": true,
+      "event": "purse_close",
+      "surfaces": []
+    },
+    {
+      "index": 8,
+      "id": "purse_item_out",
+      "kind": "event",
+      "host": "her_purse",
+      "atListener": false,
+      "spatial": true,
+      "event": "purse_item_out",
+      "surfaces": []
+    },
+    {
+      "index": 9,
+      "id": "item_drop",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "item_drop",
+      "surfaces": [
+        "wood",
+        "tile"
+      ]
+    },
+    {
+      "index": 10,
+      "id": "phone_pickup",
+      "kind": "event",
+      "host": "her_phone",
+      "atListener": false,
+      "spatial": true,
+      "event": "phone_pickup",
+      "surfaces": []
+    },
+    {
+      "index": 11,
+      "id": "phone_tap",
+      "kind": "event",
+      "host": "her_phone",
+      "atListener": false,
+      "spatial": true,
+      "event": "phone_tap",
+      "surfaces": []
+    },
+    {
+      "index": 12,
+      "id": "put_back",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "put_back",
+      "surfaces": []
+    },
+    {
+      "index": 13,
+      "id": "cia_ring",
+      "kind": "loop",
+      "host": "cia_phone",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 14,
+      "id": "cia_answer",
+      "kind": "event",
+      "host": "cia_phone",
+      "atListener": false,
+      "spatial": true,
+      "event": "cia_phone_answer",
+      "surfaces": []
+    },
+    {
+      "index": 15,
+      "id": "slap",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "slap",
+      "surfaces": []
+    },
+    {
+      "index": 16,
+      "id": "banner_alert",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "part_two_banner",
+      "surfaces": []
+    },
+    {
+      "index": 17,
+      "id": "menu_click",
+      "kind": "event",
+      "host": "",
+      "atListener": true,
+      "spatial": false,
+      "event": "menu_click",
+      "surfaces": []
+    },
+    {
+      "index": 18,
+      "id": "verdict_win",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "verdict_win",
+      "surfaces": []
+    },
+    {
+      "index": 19,
+      "id": "verdict_lose",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "verdict_lose",
+      "surfaces": []
+    }
+  ],
+  "events": {
+    "footstep": [
+      {
+        "source": 4,
+        "host": "",
+        "surfaces": [
+          "tile"
+        ]
+      }
+    ],
+    "chair_scrape": [
+      {
+        "source": 5,
+        "host": "emily",
+        "surfaces": []
+      }
+    ],
+    "purse_open": [
+      {
+        "source": 6,
+        "host": "her_purse",
+        "surfaces": []
+      }
+    ],
+    "purse_close": [
+      {
+        "source": 7,
+        "host": "her_purse",
+        "surfaces": []
+      }
+    ],
+    "purse_item_out": [
+      {
+        "source": 8,
+        "host": "her_purse",
+        "surfaces": []
+      }
+    ],
+    "item_drop": [
+      {
+        "source": 9,
+        "host": "",
+        "surfaces": [
+          "wood",
+          "tile"
+        ]
+      }
+    ],
+    "phone_pickup": [
+      {
+        "source": 10,
+        "host": "her_phone",
+        "surfaces": []
+      }
+    ],
+    "phone_tap": [
+      {
+        "source": 11,
+        "host": "her_phone",
+        "surfaces": []
+      }
+    ],
+    "put_back": [
+      {
+        "source": 12,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cia_phone_answer": [
+      {
+        "source": 14,
+        "host": "cia_phone",
+        "surfaces": []
+      }
+    ],
+    "slap": [
+      {
+        "source": 15,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "part_two_banner": [
+      {
+        "source": 16,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "menu_click": [
+      {
+        "source": 17,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "verdict_win": [
+      {
+        "source": 18,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "verdict_lose": [
+      {
+        "source": 19,
+        "host": "",
+        "surfaces": []
+      }
+    ]
+  },
+  "signals": {
+    "suspicion_timer": [
+      {
+        "source": 0,
+        "slot": 0
+      },
+      {
+        "source": 1,
+        "slot": 0
+      }
+    ],
+    "anger": [
+      {
+        "source": 5,
+        "slot": 2
+      }
+    ]
+  },
+  "signalRest": {
+    "anger": 0,
+    "suspicion_timer": 0
+  },
+  "rooms": [
+    {
+      "name": "dining_room",
+      "rt60S": 1.611,
+      "damping": 0
+    }
+  ],
+  "states": [
+    "date",
+    "cia_ringing",
+    "call",
+    "newspaper"
+  ],
+  "hosts": {
+    "bar": {
+      "object": "bar",
+      "position": [
+        -9.87,
+        0.38,
+        -2.35
+      ],
+      "sources": [
+        2
+      ]
+    },
+    "table": {
+      "object": "table",
+      "position": [
+        -17.3,
+        0.76,
+        1.36
+      ],
+      "sources": [
+        3
+      ]
+    },
+    "emily": {
+      "object": "emily",
+      "position": null,
+      "sources": [
+        5
+      ]
+    },
+    "her_purse": {
+      "object": "her_purse",
+      "position": null,
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    },
+    "her_phone": {
+      "object": "her_phone",
+      "position": null,
+      "sources": [
+        10,
+        11
+      ]
+    },
+    "cia_phone": {
+      "object": "cia_phone",
+      "position": null,
+      "sources": [
+        13,
+        14
+      ]
+    }
+  },
+  "eventList": [
+    {
+      "name": "footstep",
+      "answers": [
+        {
+          "source": 4,
+          "host": "",
+          "surfaces": [
+            "tile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "chair_scrape",
+      "answers": [
+        {
+          "source": 5,
+          "host": "emily",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "purse_open",
+      "answers": [
+        {
+          "source": 6,
+          "host": "her_purse",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "purse_close",
+      "answers": [
+        {
+          "source": 7,
+          "host": "her_purse",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "purse_item_out",
+      "answers": [
+        {
+          "source": 8,
+          "host": "her_purse",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "item_drop",
+      "answers": [
+        {
+          "source": 9,
+          "host": "",
+          "surfaces": [
+            "wood",
+            "tile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "phone_pickup",
+      "answers": [
+        {
+          "source": 10,
+          "host": "her_phone",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "phone_tap",
+      "answers": [
+        {
+          "source": 11,
+          "host": "her_phone",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "put_back",
+      "answers": [
+        {
+          "source": 12,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cia_phone_answer",
+      "answers": [
+        {
+          "source": 14,
+          "host": "cia_phone",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "slap",
+      "answers": [
+        {
+          "source": 15,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "part_two_banner",
+      "answers": [
+        {
+          "source": 16,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "menu_click",
+      "answers": [
+        {
+          "source": 17,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "verdict_win",
+      "answers": [
+        {
+          "source": 18,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "verdict_lose",
+      "answers": [
+        {
+          "source": 19,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    }
+  ],
+  "signalList": [
+    {
+      "name": "suspicion_timer",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 0,
+          "slot": 0
+        },
+        {
+          "source": 1,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "anger",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 5,
+          "slot": 2
+        }
+      ]
+    }
+  ],
+  "hostList": [
+    {
+      "id": "bar",
+      "object": "bar",
+      "hasPosition": true,
+      "position": [
+        -9.87,
+        0.38,
+        -2.35
+      ],
+      "sources": [
+        2
+      ]
+    },
+    {
+      "id": "table",
+      "object": "table",
+      "hasPosition": true,
+      "position": [
+        -17.3,
+        0.76,
+        1.36
+      ],
+      "sources": [
+        3
+      ]
+    },
+    {
+      "id": "emily",
+      "object": "emily",
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        5
+      ]
+    },
+    {
+      "id": "her_purse",
+      "object": "her_purse",
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "her_phone",
+      "object": "her_phone",
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "cia_phone",
+      "object": "cia_phone",
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "sources": [
+        13,
+        14
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "wordless_conversational_crowd_1e67a8.mp3",
+      "channels": 2,
+      "frames": 1056000,
+      "gainDb": 24,
+      "sha256": "c7a0b47924657f995cf9918c7c9c5a174765391ea7a72a3948ccd26595651f07"
+    },
+    {
+      "file": "wordless_conversational_crowd_b1d36d.mp3",
+      "channels": 2,
+      "frames": 1056000,
+      "gainDb": 24,
+      "sha256": "c7a0b47924657f995cf9918c7c9c5a174765391ea7a72a3948ccd26595651f07"
+    },
+    {
+      "file": "one_short_naturally_recorded_4_ab4166.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -2.57,
+      "sha256": "af96ee5c14d091dcd39688829471378246db86f8478f690b9aa16cbbfa3e7fcf"
+    },
+    {
+      "file": "cutlery_set_down_wooden_table_508f86.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 5.62,
+      "sha256": "8f1d4337eaf7f4898b630e12943060db1e4db8efbf9bfb3e9340ba58540f3344"
+    },
+    {
+      "file": "walking_footstep_dress_shoe_fcd9e5.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 0,
+      "sha256": "26ed89190b7dc1f42577e5bae8063c9f778d134dbc9cffa295d0ac7e061b3bc2"
+    },
+    {
+      "file": "walking_footstep_dress_shoe_57203c.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 0,
+      "sha256": "68877c602e99a287976523e7dbb2c4c190445b3c275f8b672bbd25bbe1429520"
+    },
+    {
+      "file": "walking_footstep_dress_shoe_782820.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 0,
+      "sha256": "859caaf958681cfd4c07d2da550489018aeeeafffb0eb5a72af709fd358dbd46"
+    },
+    {
+      "file": "wooden_cafe_chair_being_pulled_6624ec.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 1.11,
+      "sha256": "8a72ffe25ed4488b8907f140eec472cc82e2c73966e1e03f9ebcfabdfc99c311"
+    },
+    {
+      "file": "wooden_chair_scraping_on_floor_473a50.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -12.11,
+      "sha256": "8cbeab50da8dca1bb98fcc357625a12cb04cbc945434d5f666fc67b448147d73"
+    },
+    {
+      "file": "wooden_chair_leg_dragging_2_7ceb54.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -11.81,
+      "sha256": "398ce6e0e1c274ad96765b332709c57c91f40dde1a6869b0c825bd9bd9579769"
+    },
+    {
+      "file": "leather_handbag_flap_opening_87b040.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 8.64,
+      "sha256": "9c04f3f0ee70aa77e3c04a6bd71f875aabd25d6ac5c851dd48154a711a673723"
+    },
+    {
+      "file": "leather_handbag_flap_opening_0059a0.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 3.94,
+      "sha256": "d97aab9e8e8f2b2dfd45eb54d6b52ac30dc7b816ecefec74806e40e65d42a8c0"
+    },
+    {
+      "file": "leather_handbag_flap_opening_5bc9c0.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 10.01,
+      "sha256": "075e49c6c4ab409e4a8b8dd36a421d412e7f43250563af84ab7ca8f7b3dcd936"
+    },
+    {
+      "file": "leather_handbag_flap_closing_dda819.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 15.17,
+      "sha256": "3dec7c3c0845dea8bc6cb49795a00fc598156104a92c844a79d9a756bc4cf56f"
+    },
+    {
+      "file": "leather_handbag_flap_closing_28b3b5.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 8.25,
+      "sha256": "df0ba150e344bc2e9aac8bc720d8247e71cc921b036b5911bcb734858b9e5c5b"
+    },
+    {
+      "file": "leather_handbag_flap_closing_d34605.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 4.25,
+      "sha256": "a3ee59e473144f72c721759368025f89ee3f0a2b6be13265edc469e4ba94f8ba"
+    },
+    {
+      "file": "brief_rummage_leather_handbag_a56b97.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 9.77,
+      "sha256": "dbd46f0d5f8d29062216094e87f7b20523a860dbbef2714bf35ce5dbb1e7dc6a"
+    },
+    {
+      "file": "brief_rummage_leather_handbag_d45cbb.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 9.12,
+      "sha256": "7dc7203af19e90a31a1efd4a06f1c5d19085c20c105a7c1a994a5f710c569760"
+    },
+    {
+      "file": "brief_rummage_leather_handbag_afcd9e.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 7.17,
+      "sha256": "7254d8642b3dec7796b7ba65571f4988bda41094899f57ea51db6795485857a0"
+    },
+    {
+      "file": "small_personal_item_landing_6d1987.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "fe209f4188333d4a84c4f507a3ef01a5198337b6f9207b77606f1ac04db97dcb"
+    },
+    {
+      "file": "small_personal_item_landing_137455.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 9.56,
+      "sha256": "3287ee0260e3c52db40a38cc851a0370ac8c3c6877a38b1504ff9e97bdbf4767"
+    },
+    {
+      "file": "small_personal_item_landing_669a32.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 0,
+      "sha256": "e4486dda96c87d52577ee30cd1e6cf7ed9c6355752bea385c6c95a9d5320f41f"
+    },
+    {
+      "file": "small_piece_metal_jewelry_set_53609a.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 10.97,
+      "sha256": "e5336752938cd1859b0a863051e92d2f36926bdb24e0ea7f9dd87f477cf3a3bd"
+    },
+    {
+      "file": "small_piece_metal_jewelry_2_49093e.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 2.85,
+      "sha256": "15c8f6e207b340b67b8288be7f5a53c8854ab408bc209238d2ba2eb4ba9423fe"
+    },
+    {
+      "file": "small_piece_metal_jewelry_3_eacd0a.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 20.67,
+      "sha256": "92307d585c79a61a72e6414ad5926bc9cf85b2fe0af23d296b4f5a99e8f08a2e"
+    },
+    {
+      "file": "smartphone_lifted_wooden_e68c1a.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -0.75,
+      "sha256": "345b1a91ac7a9a792f481a73e2a63ebb28fbc24633cffa1868769d686795ea23"
+    },
+    {
+      "file": "smartphone_lifted_wooden_b83d31.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 2.99,
+      "sha256": "880abebda994c6f1eebbd89bc8abed12b614f6109c0210b5274847d7e8187799"
+    },
+    {
+      "file": "smartphone_lifted_wooden_9c530e.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 3.1,
+      "sha256": "09864a15b57ab09f3eb91a6d8cb0c0a95c1c855f6e32a9761d45170c1ee66a64"
+    },
+    {
+      "file": "smartphone_touchscreen_dd422f.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -1.59,
+      "sha256": "00e7d3670cbba78ffb62cfacf6b21da725545236d3730a009f4f2094c05874b3"
+    },
+    {
+      "file": "smartphone_touchscreen_0b9a19.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -0.94,
+      "sha256": "0794af0730fd9c8675c955e7bdc07cc80381aa0ddfa67df7cc7aecdd1c7c6def"
+    },
+    {
+      "file": "smartphone_touchscreen_b0ffe8.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -1.44,
+      "sha256": "eb008825f8ab34b4278bf159f455ecee85f53b066ae0b1bb95aee49aa7cc4d3e"
+    },
+    {
+      "file": "small_handheld_object_swiftly_f3a3f5.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 5.62,
+      "sha256": "42c17886a9e3164055ea88b481ffe5d96afdaad8c0679ccdee16fa91d57f07e0"
+    },
+    {
+      "file": "small_handheld_object_swiftly_036ade.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 18.29,
+      "sha256": "478e1609544f7e180cf63e78e6028ff32d97ba06e3790de15fc447320ec1192a"
+    },
+    {
+      "file": "small_handheld_object_swiftly_9de895.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 7.35,
+      "sha256": "0359bc2b09648dbaba504a846053d2709a6b9f34b44d469731574ac6d7de2512"
+    },
+    {
+      "file": "desk_phone_ringing_3_e9aebc.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -6.81,
+      "sha256": "fd86979c6c111e8a8590fb2cae29c82836dabf5f101909cbd96573215fc3cfc0"
+    },
+    {
+      "file": "smartphone_picked_up_answered_d75ff0.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -4.47,
+      "sha256": "04e5c965e8084803ff2605ee4ac43416f3f1277a398e27931a18c821dc4750f4"
+    },
+    {
+      "file": "smartphone_picked_up_answered_ef7fd7.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -5.82,
+      "sha256": "79bd8bad56cb0036ecae693a2a1407132c411b2042a64c3968361f7aca03b581"
+    },
+    {
+      "file": "smartphone_picked_up_answered_bac02a.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -12.57,
+      "sha256": "b1fb55b409e141285594120787b556147b4ffd080a9904372531b916e1aa9e46"
+    },
+    {
+      "file": "open_palm_slap_against_cheek_055331.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -1.2,
+      "sha256": "3377e5d2197b11efee4dc78071831106c7d189742918f60af32731a33e8d082e"
+    },
+    {
+      "file": "open_palm_slap_against_cheek_3774d3.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 0.95,
+      "sha256": "5351adf2cf9924627769525637e2ede1bd22fbf0b5cc9ac9bc3fe8af26921eac"
+    },
+    {
+      "file": "open_palm_slap_against_cheek_fd23a0.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 2.53,
+      "sha256": "dcfa6ecc7a2a4dc3ede80d256d26f4489348c53b95f294d1891eb597fe3f6e99"
+    },
+    {
+      "file": "short_tense_spy_interface_277491.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 24,
+      "sha256": "12358b5d5990829cfb12cf97f0445b9465aae45ffa98eee31176876c509ee1b7"
+    },
+    {
+      "file": "short_tense_spy_interface_b8b8a1.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -6.8,
+      "sha256": "df4e46d0c67db48380565442a0e7e2fb1c502f5bad9e5198e546845c2e156f06"
+    },
+    {
+      "file": "short_tense_spy_interface_32d206.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -5.72,
+      "sha256": "4fe717aa29ce89695564096ab6d5cdec199dd92cd2155a492aac3d58ab4a864a"
+    },
+    {
+      "file": "clean_interface_button_click_d438ec.mp3",
+      "channels": 2,
+      "frames": 192000,
+      "gainDb": -0.8,
+      "sha256": "423fe2b2147a97180ccf8ced9b23693d02fc7ea55253505859bb4e0bf0902b85"
+    },
+    {
+      "file": "clean_interface_button_click_ffa8ce.mp3",
+      "channels": 2,
+      "frames": 192000,
+      "gainDb": 6.26,
+      "sha256": "e732d3b51ad948d58868a16ad22e0c1ea31f17282d8d969e5d9b1ee2b6bc80d9"
+    },
+    {
+      "file": "firm_press_release_mechanical_337d08.mp3",
+      "channels": 2,
+      "frames": 192000,
+      "gainDb": -0.33,
+      "sha256": "0f37f2b5a0f1a10bcc44e0a02a4692406bedbf40e75d9b415df32ec3df51a3a9"
+    },
+    {
+      "file": "spy_interface_success_8803f7.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -11.05,
+      "sha256": "d3a080ad4e9097af10fa978ffa5ddae639d133e01266980dea31d370aecfdc0b"
+    },
+    {
+      "file": "spy_interface_success_cc3ef5.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -7.35,
+      "sha256": "77ffb1002704e0cf6dab3a1eafb93259797c3a46c6edf1c99a9ca9cde1353fdc"
+    },
+    {
+      "file": "spy_interface_success_ad4910.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -5.14,
+      "sha256": "4f62bfdcd5222bbd76a77b305cfe5272acdb9b61c61401232a0b3fa6db68e64a"
+    },
+    {
+      "file": "spy_interface_failure_70b8dd.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -14.94,
+      "sha256": "12a12a65af8ef56d1149b2ec3a104dfe93f500a42322cfb5f7adda8bcb648b35"
+    },
+    {
+      "file": "spy_interface_failure_c7c0f9.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -11.49,
+      "sha256": "b3efdf1400f6a0749ca7da78f4c890af4301a3d782b0211783df8a87fd40b1fd"
+    },
+    {
+      "file": "spy_interface_failure_bbc02e.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -8.69,
+      "sha256": "accae393551db377bd455fd14c17b83056d58f500c482c736814195f1873027b"
+    }
+  ],
+  "notRendered": [
+    "Walls worked out from room geometry (a voice in another room heard through its wall): only the occlusion a voice states or binds to a signal is rendered, and every room's reverb is heard wherever the listener stands.",
+    "Event voices overlap: a new fire does not cut the previous one."
+  ]
+}

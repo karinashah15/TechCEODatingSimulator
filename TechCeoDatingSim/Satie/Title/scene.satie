@@ -1,0 +1,86 @@
+# the level's rooms, from the developer's geometry
+room title_dining_room
+  size 13 2.92 11
+  place 0 1.46 4.5
+  floor tile
+  ceiling flat, low
+  walls painted plaster, windows
+
+gen dining_murmur
+    prompt seven seated diners conversing gently at five tables, low conversational murmur without intelligible words, no distinct foreground remarks, no cutlery or dishes, no music, dry recording, seamless ambience loop, consistent texture
+    duration 30
+    loopable
+
+loop dining_murmur
+    fade_out 0.8
+    source_id dining_context
+    source_role ambience
+    randomstart
+    radius 4
+    zone menu strict
+    at diners
+    spl 44
+    distance_model free_field_v1
+    in title_dining_room
+    visual sphere
+
+on phone_buzz gen single smartphone vibration notification against a cloth-covered wooden tabletop, two restrained mechanical buzzing pulses within 0.45 seconds, low resonant vibration, no ringtone, dry recording
+    fade_out 0.8
+    source_id her_phone_notification
+    radius 0.08
+    zone menu strict
+    at her_phone
+    spl 56
+    cooldown 0.6
+    distance_model free_field_v1
+    in title_dining_room
+    variants 3
+    visual sphere
+
+on button_hover gen single crisp mechanical typewriter key tick, miniature metal mechanism with a brief paper catch, 0.06 seconds, no bell, dry recording
+    fade_out 0.8
+    source_id dossier_hover
+    zone menu strict
+    at menu
+    spl 57
+    cooldown 0.09
+    distance_model free_field_v1
+    in title_dining_room
+    variants 3
+    visual sphere
+
+on button_click gen single rubber office stamp pressed firmly onto a paper case file, compact papery impact with a crisp mechanical finish, 0.14 seconds, dry recording
+    fade_out 0.8
+    source_id dossier_confirm
+    zone menu strict
+    at menu
+    spl 62
+    cooldown 0.2
+    distance_model free_field_v1
+    in title_dining_room
+    variants 3
+    visual sphere
+
+on button_disabled gen single locked filing cabinet latch pressed against its stop, dull compact mechanical thunk, short deadened decay, 0.16 seconds, dry recording
+    fade_out 0.8
+    source_id dossier_locked
+    zone menu strict
+    at menu
+    spl 59
+    cooldown 0.3
+    distance_model free_field_v1
+    in title_dining_room
+    variants 3
+    visual sphere
+
+on start_date gen single heavy cardstock case file folder closing, decisive paper flap and compact cardboard tap, 0.25 seconds, dry recording
+    zone menu strict
+    fade_out 0.8
+    source_id dossier_departure
+    at menu
+    spl 57
+    cooldown 1
+    distance_model free_field_v1
+    in title_dining_room
+    variants 3
+    visual sphere

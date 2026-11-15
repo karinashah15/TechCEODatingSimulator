@@ -1,0 +1,156 @@
+{
+ "scene": {
+  "engine": "unity",
+  "unitsPerMeter": 1,
+  "listener": "first_person",
+  "player": "player",
+  "objects": [
+   {
+    "id": "player",
+    "label": "You",
+    "motion": "moves",
+    "notes": "Unity object 'XR Origin Hands (XR Rig)' at the origin; head is the listener, facing +Z."
+   },
+   {
+    "id": "date_table",
+    "label": "Date table",
+    "position": [
+     0,
+     0.76,
+     1.05
+    ],
+    "radiusM": 0.5,
+    "material": "wood, cloth",
+    "notes": "Unity object 'Date Table'. Table for two right in front of the player."
+   },
+   {
+    "id": "candle",
+    "label": "Candle",
+    "position": [
+     0.15,
+     0.85,
+     1.06
+    ],
+    "radiusM": 0.05,
+    "material": "wax, brass holder",
+    "notes": "Unity object 'Candle'. Lit candle with a flickering flame."
+   },
+   {
+    "id": "her_phone",
+    "label": "Her phone",
+    "position": [
+     -0.36,
+     0.77,
+     1.45
+    ],
+    "radiusM": 0.08,
+    "material": "glass and metal on a tablecloth",
+    "notes": "Unity object 'Her Phone'. Every 3.5-6 s the screen lights up and the phone buzzes against the tablecloth for 0.45 s (PhoneNotificationPulse). Foreshadows the phone search."
+   },
+   {
+    "id": "her_clutch",
+    "label": "Her clutch",
+    "position": [
+     0.36,
+     0.79,
+     1.52
+    ],
+    "radiusM": 0.12,
+    "material": "leather",
+    "notes": "Unity object 'Her Clutch'. Static prop."
+   },
+   {
+    "id": "diners",
+    "label": "Diners",
+    "position": [
+     0,
+     0.5,
+     6
+    ],
+    "radiusM": 4,
+    "occludes": false,
+    "material": "people seated at wood tables",
+    "notes": "Unity object 'Diners'. Seven diners at five tables 3.9-7.6 m away (Table 1 -3.1,0,3.9; Table 2 3.3,0,4.3; Table 3 -1.2,0,6.9; Table 4 4.6,0,7.6; Table 5 -5.2,0,7.1), animated chatting, no audio."
+   },
+   {
+    "id": "menu",
+    "label": "Menu",
+    "position": [
+     0,
+     1.5,
+     2.6
+    ],
+    "sizeM": [
+     1.6,
+     1.2,
+     0.02
+    ],
+    "occludes": false,
+    "material": "UI panel (no physical material)",
+    "notes": "Unity object 'Title Canvas'. World-space menu with buttons."
+   }
+  ],
+  "rooms": [
+   {
+    "id": "title_dining_room",
+    "label": "Title dining room",
+    "sizeM": [
+     13,
+     2.92,
+     11
+    ],
+    "position": [
+     0,
+     1.46,
+     4.5
+    ],
+    "floor": "tile",
+    "ceiling": "flat, low",
+    "walls": "painted plaster, windows"
+   }
+  ],
+  "environment": {
+   "setting": "title screen: a quiet corner of a candle-lit restaurant at night, a floating 'classified case file' menu",
+   "time": "night",
+   "ground": "tile",
+   "enclosure": "small indoor dining room, low ceiling",
+   "notes": "VR title screen. The player is at the origin facing +Z toward a world-space menu canvas 2.6 m ahead (FIRST DATE / SECOND DATE / THIRD DATE / QUIT, a spy 'top secret' case-file look). Just in front is the date table with a candle, her clutch with an ID card, and her phone which buzzes every few seconds. Five other tables with diners further back."
+  },
+  "events": [
+   {
+    "name": "phone_buzz",
+    "description": "Fires each time her phone lights up and buzzes against the tablecloth (every 3.5-6 s, 0.45 s long).",
+    "with": "her_phone"
+   },
+   {
+    "name": "button_hover",
+    "description": "XR ray enters a menu button (it scales up).",
+    "by": "player"
+   },
+   {
+    "name": "button_click",
+    "description": "A menu button is pressed (FIRST/SECOND DATE, QUIT).",
+    "by": "player"
+   },
+   {
+    "name": "button_disabled",
+    "description": "Pressing the greyed out THIRD DATE (COMING SOON) button.",
+    "by": "player"
+   },
+   {
+    "name": "start_date",
+    "description": "A date was chosen: the screen fades to black over 0.8 s and the restaurant scene loads."
+   }
+  ],
+  "states": [
+   {
+    "name": "menu",
+    "description": "Menu is up and waiting (fades in over 0.8 s at start)."
+   },
+   {
+    "name": "leaving",
+    "description": "Fading to black after a date was chosen; everything fades out."
+   }
+  ]
+ }
+}

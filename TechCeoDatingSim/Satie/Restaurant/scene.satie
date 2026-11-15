@@ -1,0 +1,215 @@
+# First-person VR spy-comedy dating sim: the developer's layout, as fixtures
+world First-person VR spy-comedy dating sim
+  seed 1
+  size 39
+  terrain relief 0 roughness 0
+  ground tile weight 1
+  ground wood weight 0.5
+  fixture table Your table size 1.2x1.36x1.2 material wood table, ceramic plates, metal cutlery, glassware at -17.3,1.36
+  fixture bar Bar size 7.43x0.75x1.69 material wood counter at -9.87,-2.35
+  fixture cash_register Cash register size 0.4x1.08x0.4 material metal at -13.08,-2.74
+  fixture double_doors Double doors size 5.6x2.26x0.38 material wood at -9.79,11.54
+  fixture diners Other diners size 18x9.5x18 material people seated at wood tables with ceramic plates porous 1 at -9.79,5.58
+  weather rain 0 wind 0.2 fog 0
+  time 19:30 season summer temp 18
+
+# the level's rooms, from the developer's geometry
+room dining_room
+  size 23.15 2.27 22.77
+  place -9.79 1.13 5.58
+  floor tile
+  ceiling flat painted ceiling, low
+  walls painted plaster with many large glass windows
+
+gen restaurant_murmur
+    prompt six restaurant diners conversing in a gentle overlapping murmur without intelligible words, no music, no individual foreground voices, no cutlery or footsteps, seamless ambience loop, consistent texture
+    duration 30
+    loopable
+
+2 * loop restaurant_murmur
+    source_id dining_murmur
+    randomstart
+    bed
+    zone date
+    move static
+    spl 42
+    volume follow suspicion_timer 0to1 1to0.55
+    in dining_room
+    visual none
+
+oneshot one-short-naturally-recorded-4 every 35to65
+    source_id bar_cup
+    radius 0.3
+    zone date strict
+    at bar
+    spl 53
+    in dining_room
+    distance_model free_field_v1
+    visual sphere
+
+oneshot cutlery-set-down-wooden-table every 45to85
+    source_id table_cutlery
+    radius 0.3
+    zone date strict
+    at table
+    spl 43
+    in dining_room
+    distance_model free_field_v1
+    visual sphere
+
+on footstep gen single walking footstep in a dress shoe on {text}, crisp sole contact, close dry recording
+    source_id walking_footsteps
+    spl 65
+    cooldown 0.13
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual trail
+
+on chair_scrape gen single dining chair sliding a short distance across tile, wooden legs scraping then stopping, close dry recording
+    source_id emily_chair
+    at emily
+    spl follow anger 0to1 53to58
+    cooldown 0.5
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on purse_open gen single leather handbag flap opening, leather flexing with a small magnetic clasp release, close dry recording
+    source_id purse_open
+    at her_purse
+    spl 53
+    cooldown 0.25
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on purse_close gen single leather handbag flap closing onto its magnetic clasp, leather fold and small clasp click, close dry recording
+    source_id purse_close
+    at her_purse
+    spl 52
+    cooldown 0.25
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on purse_item_out gen single brief rummage inside a leather handbag as a small personal item is withdrawn, lining friction and crisp paper rustle, close dry recording
+    source_id purse_item_out
+    at her_purse
+    spl 52
+    cooldown 0.18
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on item_drop gen single small personal item landing on {text}, short light impact, close dry recording
+    source_id item_drop
+    spl 55
+    cooldown 0.13
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on phone_pickup gen single smartphone lifted from a wooden tabletop, fingertip contact and a small casing separation tick, close dry recording
+    source_id phone_pickup
+    at her_phone
+    spl 51
+    cooldown 0.25
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on phone_tap gen single smartphone touchscreen selection tick, short clean electronic click, dry recording
+    source_id phone_tap
+    at her_phone
+    spl 49
+    cooldown 0.1
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on put_back gen single small handheld object swiftly returned into its fitted resting place, brief air swish ending in a cushioned contact and tiny locking click, close dry recording
+    source_id put_back
+    spl 56
+    cooldown 0.25
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual trail
+
+loop desk-phone-ringing-3
+    source_id cia_ring
+    radius 0.1
+    zone cia_ringing strict
+    at cia_phone
+    spl 68
+    in dining_room
+    distance_model free_field_v1
+    visual sphere
+
+on cia_phone_answer gen single smartphone picked up and answered, casing contact followed by one short electronic connection chirp, close dry recording
+    source_id cia_answer
+    at cia_phone
+    spl 58
+    cooldown 0.4
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on slap gen single open palm slap against a cheek, sharp skin contact, no voice, close dry recording
+    source_id slap
+    attach listener
+    spl 74
+    cooldown 0.6
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on part_two_banner gen single short tense spy interface alert, two clipped electronic pulses ending in a sharp digital tick, no melody, dry recording
+    source_id banner_alert
+    attach listener
+    spl 61
+    cooldown 0.5
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on menu_click gen single clean interface button click, compact tactile electronic tick, dry recording
+    source_id menu_click
+    attach listener
+    spl 51
+    cooldown 0.1
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on verdict_win gen single spy interface success notification, crisp double confirmation beep followed by a decisive mechanical stamp, no music, dry recording
+    source_id verdict_win
+    attach listener
+    spl 63
+    cooldown 1
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere
+
+on verdict_lose gen single spy interface failure notification, short coarse electronic buzzer ending in a blunt mechanical stamp, no music, dry recording
+    source_id verdict_lose
+    attach listener
+    spl 63
+    cooldown 1
+    in dining_room
+    distance_model free_field_v1
+    variants 3
+    visual sphere

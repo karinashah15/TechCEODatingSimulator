@@ -1,0 +1,265 @@
+{
+ "scene": {
+  "engine": "unity",
+  "unitsPerMeter": 4.255,
+  "listener": "first_person",
+  "player": "player",
+  "objects": [
+   {
+    "id": "player",
+    "label": "You",
+    "motion": "moves",
+    "notes": "Unity object 'XR Origin Hands (XR Rig)'. Seated at Player Seat Marker (-17.92, 0, 1.99 m) facing his date across the table. Head (Main Camera) is the listener, about 1.2 m up while seated."
+   },
+   {
+    "id": "emily",
+    "label": "Emily",
+    "material": "fabric (clothing), person",
+    "motion": "moves",
+    "notes": "Unity object 'woman 1 - Seated_Date'. The date. Sits across the table (starts at -16.74, 0, 0.79 m). Walks to the bathroom past the bar and back, and walks out at the end. Slaps the player if her anger fills."
+   },
+   {
+    "id": "waiter",
+    "label": "Waiter",
+    "material": "fabric (clothing), person",
+    "motion": "moves",
+    "notes": "Unity object 'Waiter', spawned at runtime out of sight behind the central partition (-9.75, 0, 2.82 m), walks past the bar to stand beside Emily holding a notepad, takes her order for ~40 s, then walks off."
+   },
+   {
+    "id": "her_purse",
+    "label": "Emily's purse",
+    "material": "leather",
+    "motion": "moves",
+    "notes": "Unity object 'Her Purse'. Hangs on her chair (-16.41, 0.87, 0.94 m). Player grabs it while she is away, opens the flap, pulls out items (licence, banknotes, folded note, gum, lipstick, hair tie, photo), then aims it back at the chair and it flies back and locks."
+   },
+   {
+    "id": "her_phone",
+    "label": "Emily's phone",
+    "material": "glass and metal",
+    "motion": "moves",
+    "notes": "Unity object 'Her Phone'. On the table by her place; takeable while the waiter distracts her. Holding it opens a phone browser panel (messages, email, photos). Put back the same way as the purse."
+   },
+   {
+    "id": "cia_phone",
+    "label": "CIA phone",
+    "material": "plastic and glass",
+    "motion": "moves",
+    "notes": "Unity object 'Your Phone (ringing)'. Appears on the table in front of the player after Emily leaves at the end, ringing until picked up; picking it up opens the CIA call panel (She's a spy / She's innocent)."
+   },
+   {
+    "id": "table",
+    "label": "Your table",
+    "position": [
+     -17.3,
+     0.76,
+     1.36
+    ],
+    "radiusM": 0.6,
+    "material": "wood table, ceramic plates, metal cutlery, glassware",
+    "notes": "Unity object 'Table Setting'. Table for two with a candle, dinners, cutlery, a champagne and absinthe bottle."
+   },
+   {
+    "id": "bar",
+    "label": "Bar",
+    "position": [
+     -9.87,
+     0.38,
+     -2.35
+    ],
+    "sizeM": [
+     7.43,
+     0.75,
+     1.69
+    ],
+    "material": "wood counter",
+    "notes": "Unity objects 'Bar2' ... 'Bar2 (8)'. Long bar counter with stools, beer glasses on top. Bottle shelves behind it at about (-9.77, 1.2, -3.87 m). No bartender model."
+   },
+   {
+    "id": "cash_register",
+    "label": "Cash register",
+    "position": [
+     -13.08,
+     0.88,
+     -2.74
+    ],
+    "radiusM": 0.2,
+    "material": "metal",
+    "notes": "Unity object 'Appliance_cash_register1' at the end of the bar."
+   },
+   {
+    "id": "double_doors",
+    "label": "Double doors",
+    "position": [
+     -9.79,
+     1.13,
+     11.54
+    ],
+    "sizeM": [
+     5.6,
+     2.26,
+     0.38
+    ],
+    "material": "wood",
+    "notes": "Unity objects 'Door1'. The only doors: lead to the bathroom/exit. Emily walks through them; the doors are not animated."
+   },
+   {
+    "id": "diners",
+    "label": "Other diners",
+    "position": [
+     -9.79,
+     0.5,
+     5.58
+    ],
+    "radiusM": 9,
+    "occludes": false,
+    "material": "people seated at wood tables with ceramic plates",
+    "notes": "Unity group 'Date Setup/People'. Six other diners seated in pairs at tables across the room, chatting (animated, no audio), plus empty tables with plates of food and coffee."
+   }
+  ],
+  "rooms": [
+   {
+    "id": "dining_room",
+    "label": "Restaurant dining room",
+    "sizeM": [
+     23.15,
+     2.27,
+     22.77
+    ],
+    "position": [
+     -9.79,
+     1.13,
+     5.58
+    ],
+    "floor": "tile",
+    "ceiling": "flat painted ceiling, low",
+    "walls": "painted plaster with many large glass windows"
+   }
+  ],
+  "environment": {
+   "setting": "stylish modern restaurant and bar, evening date night",
+   "time": "evening, dusk outside the windows",
+   "weather": "none heard (indoors, windows closed)",
+   "ground": "tile",
+   "enclosure": "one large open indoor dining room with a long bar, low ceiling, many large windows",
+   "notes": "VR, the player stays seated at a table for two in the far window corner for the whole level. All dialogue is text on a floating chat board; there is no voice acting. The level is a spy-comedy date: the player is a tech CEO secretly searching his date's purse and phone. Bathroom is offstage beyond the double doors."
+  },
+  "events": [
+   {
+    "name": "footstep",
+    "description": "Footsteps of Emily (host emily) while walking to the bathroom, back, and out at the end, and of the waiter (host waiter). Fired per step at the walker.",
+    "surfaces": [
+     "tile"
+    ]
+   },
+   {
+    "name": "chair_scrape",
+    "description": "Emily pushes her chair back on the tile to stand up (bathroom trip, ending) or pulls it in to sit down.",
+    "with": "emily"
+   },
+   {
+    "name": "purse_open",
+    "description": "Player squeezes the trigger and the purse flap opens.",
+    "with": "her_purse",
+    "by": "player"
+   },
+   {
+    "name": "purse_close",
+    "description": "Flap closes (also when it flies back).",
+    "with": "her_purse",
+    "by": "player"
+   },
+   {
+    "name": "purse_item_out",
+    "description": "Player pulls an item out of the purse (cards, paper, small objects rummaged).",
+    "with": "her_purse",
+    "by": "player"
+   },
+   {
+    "name": "item_drop",
+    "description": "A pulled-out item falls on the table or floor.",
+    "surfaces": [
+     "wood",
+     "tile"
+    ]
+   },
+   {
+    "name": "phone_pickup",
+    "description": "Player picks up Emily's phone; the browser panel opens.",
+    "with": "her_phone",
+    "by": "player"
+   },
+   {
+    "name": "phone_tap",
+    "description": "Player taps a tab (Messages/Email/Photos) or an item on the phone panel.",
+    "with": "her_phone",
+    "by": "player"
+   },
+   {
+    "name": "put_back",
+    "description": "Purse or phone flies back to its spot and locks (a quick whoosh and a soft settle). Fired at the item."
+   },
+   {
+    "name": "cia_phone_answer",
+    "description": "Player picks up the ringing phone; the ringing stops and the call panel opens.",
+    "with": "cia_phone",
+    "by": "player"
+   },
+   {
+    "name": "slap",
+    "description": "Anger full: Emily slaps the player and storms off.",
+    "with": "emily"
+   },
+   {
+    "name": "part_two_banner",
+    "description": "Big banner appears: PART TWO: INFORMATION / Quick! Search her purse! (and later Check her phone!). A short tense UI sting."
+   },
+   {
+    "name": "menu_click",
+    "description": "Chat board answer buttons and CIA call buttons pressed.",
+    "by": "player"
+   },
+   {
+    "name": "verdict_win",
+    "description": "Newspaper: Spy captured! (win)."
+   },
+   {
+    "name": "verdict_lose",
+    "description": "Newspaper: Tech CEO caught cheating!!! (lose)."
+   }
+  ],
+  "states": [
+   {
+    "name": "date",
+    "description": "Normal play: the date, the snooping, the waiter."
+   },
+   {
+    "name": "cia_ringing",
+    "description": "Emily has left; the CIA phone on the table is ringing until picked up."
+   },
+   {
+    "name": "call",
+    "description": "CIA call panel open: restaurant ambience ducks so it feels private."
+   },
+   {
+    "name": "newspaper",
+    "description": "Game over newspaper screen (win or lose): the restaurant fades way down."
+   }
+  ],
+  "signals": [
+   {
+    "name": "anger",
+    "description": "Emily's anger meter (0 calm, 0.7 defensive, 0.9 she ends the date).",
+    "min": 0,
+    "max": 1,
+    "unit": "fraction"
+   },
+   {
+    "name": "suspicion_timer",
+    "description": "While she is walking back from the bathroom or ordering, how close she is to catching the player (0 safe, 1 caught).",
+    "min": 0,
+    "max": 1,
+    "unit": "fraction"
+   }
+  ]
+ }
+}

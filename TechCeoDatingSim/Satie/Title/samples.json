@@ -1,0 +1,251 @@
+{
+ "Audio/generation/seven_seated_diners_conversing": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/acad44d4-072a-42d6-866a-e9aeafc40b7a.mp3",
+  "sampleId": "acad44d4-072a-42d6-866a-e9aeafc40b7a",
+  "reused": true,
+  "prompt": "seven seated diners conversing gently at five tables, low conversational murmur without intelligible words, no distinct foreground remarks, no cutlery or dishes, no music, dry recording, seamless ambience loop, consistent texture",
+  "source": "library",
+  "name": "wordless-conversational-crowd",
+  "license": "Generated (ElevenLabs, via Satie)",
+  "similarity": 0.758,
+  "licence": "Generated (ElevenLabs, via Satie)",
+  "sha256": "bda73a924757c20f996685ab000374e89206374992e133599d0c4bb29e734934"
+ },
+ "Audio/generation/single_smartphone_vibration_no#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/5867e699-7b41-40ee-a751-e1d3f88e9eb5.mp3",
+  "sampleId": "5867e699-7b41-40ee-a751-e1d3f88e9eb5",
+  "reused": false,
+  "prompt": "single smartphone vibration notification against a cloth-covered wooden tabletop, two restrained mechanical buzzing pulses within 0.45 seconds, low resonant vibration, no ringtone, dry recording",
+  "source": "generated",
+  "name": "smartphone-vibration",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "two short smartphone vibration pulses on a surface",
+   "verdict": "pass"
+  },
+  "sha256": "cdb5784ea3ade5eb1a999c7b7fe8a0484ab4605a0b24475b495e35114d4d13f9"
+ },
+ "Audio/generation/single_crisp_mechanical_typewr#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/0bcd9ee3-0ea8-4dec-ba92-34cc79dcf6e0.mp3",
+  "sampleId": "0bcd9ee3-0ea8-4dec-ba92-34cc79dcf6e0",
+  "reused": false,
+  "prompt": "single crisp mechanical typewriter key tick, miniature metal mechanism with a brief paper catch, 0.06 seconds, no bell, dry recording",
+  "source": "generated",
+  "name": "crisp-mechanical-typewriter",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "single crisp mechanical typewriter key click",
+   "verdict": "pass"
+  },
+  "sha256": "9176ae1bdd31f05db868253d330c84a4bf814351dcd9e7f6c91ca4a09a6021cc"
+ },
+ "Audio/generation/single_smartphone_vibration_no": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/20eab680-ad31-4906-a1ae-ec96e9551605.mp3",
+  "sampleId": "20eab680-ad31-4906-a1ae-ec96e9551605",
+  "reused": false,
+  "prompt": "single smartphone vibration notification against a cloth-covered wooden tabletop, two restrained mechanical buzzing pulses within 0.45 seconds, low resonant vibration, no ringtone, dry recording",
+  "source": "generated",
+  "name": "smartphone-vibration",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "two short smartphone vibration pulses on a surface",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "sha256": "319250fcddd6c5af25d993105d3e6a03279891812b535593f1aeb3ccf76800d5"
+ },
+ "Audio/generation/single_crisp_mechanical_typewr#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/66a17755-39f4-44ac-b213-ec04a41f42d8.mp3",
+  "sampleId": "66a17755-39f4-44ac-b213-ec04a41f42d8",
+  "reused": false,
+  "prompt": "single crisp mechanical typewriter key tick, miniature metal mechanism with a brief paper catch, 0.06 seconds, no bell, dry recording",
+  "source": "generated",
+  "name": "crisp-mechanical-typewriter",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a crisp mechanical typewriter key press and paper click",
+   "verdict": "pass"
+  },
+  "sha256": "385191dc1bf3af87c2aecc2533aaef31458dff970726032bb36614afb4610ff7"
+ },
+ "Audio/generation/single_rubber_office_stamp_pre": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/97073f5e-ae62-4232-91cf-a1945e012fff.mp3",
+  "sampleId": "97073f5e-ae62-4232-91cf-a1945e012fff",
+  "reused": false,
+  "prompt": "single rubber office stamp pressed firmly onto a paper case file, compact papery impact with a crisp mechanical finish, 0.14 seconds, dry recording",
+  "source": "generated",
+  "name": "rubber-office-stamp-pressed",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "sharp rubber stamp clicks on paper",
+   "verdict": "pass"
+  },
+  "sha256": "4d1982d55870395099c512a6ad3415b995b365e2397d185cd4b5fdd446ac16d0"
+ },
+ "Audio/generation/single_rubber_office_stamp_pre#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/e0b6b019-a43e-4a92-afdc-a3a798ef1c15.mp3",
+  "sampleId": "e0b6b019-a43e-4a92-afdc-a3a798ef1c15",
+  "reused": false,
+  "prompt": "single rubber office stamp pressed firmly onto a paper case file, compact papery impact with a crisp mechanical finish, 0.14 seconds, dry recording",
+  "source": "generated",
+  "name": "rubber-office-stamp-pressed",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "sharp rubber stamp impacts on paper",
+   "verdict": "pass"
+  },
+  "sha256": "45802ec03dbb9ace6de9d1a7c18c687346033ba734d8f88568ac55938922563c"
+ },
+ "Audio/generation/single_locked_filing_cabinet_l": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/85ecfa26-df60-4583-89c9-d77acdf765ad.mp3",
+  "sampleId": "85ecfa26-df60-4583-89c9-d77acdf765ad",
+  "reused": false,
+  "prompt": "single locked filing cabinet latch pressed against its stop, dull compact mechanical thunk, short deadened decay, 0.16 seconds, dry recording",
+  "source": "generated",
+  "name": "locked-filing-cabinet-latch",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "A dry, close-up latch click and metallic mechanical thunk",
+   "verdict": "pass"
+  },
+  "sha256": "b5549afb562fe5da7061e6657a9fff1dd8b39ee511da1797325949c48e5c3310"
+ },
+ "Audio/generation/single_locked_filing_cabinet_l#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/f15373df-66e9-4909-b330-e98b97f9e039.mp3",
+  "sampleId": "f15373df-66e9-4909-b330-e98b97f9e039",
+  "reused": false,
+  "prompt": "single locked filing cabinet latch pressed against its stop, dull compact mechanical thunk, short deadened decay, 0.16 seconds, dry recording",
+  "source": "generated",
+  "name": "locked-filing-cabinet-latch",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "A dry, single metallic latch click and thunk",
+   "verdict": "pass"
+  },
+  "sha256": "77461f9039593f86d7ad0f272164f4314c46e787ea4a0aab33ed02832cac3723"
+ },
+ "Audio/generation/single_locked_filing_cabinet_l#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/e60c9420-a425-45ca-a5a9-a3ffc8bf93fb.mp3",
+  "sampleId": "e60c9420-a425-45ca-a5a9-a3ffc8bf93fb",
+  "reused": false,
+  "prompt": "single locked filing cabinet latch pressed against its stop, dull compact mechanical thunk, short deadened decay, 0.16 seconds, dry recording",
+  "source": "generated",
+  "name": "locked-filing-cabinet-latch",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a mechanical latch or lock clicking shut firmly",
+   "verdict": "pass"
+  },
+  "sha256": "5562fb8dfba367db499a7f7bdf26a049e92bc630d3cfd644ac325774210900d5"
+ },
+ "Audio/generation/single_rubber_office_stamp_pre#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/e45c2e3e-90db-4ef4-bdad-4374bb1f3765.mp3",
+  "sampleId": "e45c2e3e-90db-4ef4-bdad-4374bb1f3765",
+  "reused": false,
+  "prompt": "single rubber office stamp pressed firmly onto a paper case file, compact papery impact with a crisp mechanical finish, 0.14 seconds, dry recording",
+  "source": "generated",
+  "name": "rubber-office-stamp-pressed",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a single dry rubber stamp sound effect repeated with silence in between",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "sha256": "9835c241c327d7e61aaff3ef87121c2e7f119edf2a034de7646e95c36b469d6b"
+ },
+ "Audio/generation/single_heavy_cardstock_case_fi": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/19e5040f-cce8-4e5a-bd96-8a8962542161.mp3",
+  "sampleId": "19e5040f-cce8-4e5a-bd96-8a8962542161",
+  "reused": false,
+  "prompt": "single heavy cardstock case file folder closing, decisive paper flap and compact cardboard tap, 0.25 seconds, dry recording",
+  "source": "generated",
+  "name": "heavy-cardstock-case-folder",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a heavy paper folder closing with a solid tap",
+   "verdict": "pass"
+  },
+  "sha256": "1b1cdb8440503278a960e9490aea21cf74753b351af9a5b1a105e8291fa23b30"
+ },
+ "Audio/generation/single_heavy_cardstock_case_fi#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/96da3d24-1409-49b4-9d66-c95741e8aa9e.mp3",
+  "sampleId": "96da3d24-1409-49b4-9d66-c95741e8aa9e",
+  "reused": false,
+  "prompt": "single heavy cardstock case file folder closing, decisive paper flap and compact cardboard tap, 0.25 seconds, dry recording",
+  "source": "generated",
+  "name": "heavy-cardstock-case-folder",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a heavy folder closing with a crisp paper slap and cardboard thud",
+   "verdict": "pass"
+  },
+  "sha256": "f59dff031de5c354fe57e9c3c48169cedaafe4727b6a51dab947fecb6eb72818"
+ },
+ "Audio/generation/single_heavy_cardstock_case_fi#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/bebafd60-5431-4696-bd68-587f1c5be292/game-takes/161a33cf-da73-492f-a7d2-dd1d05d41a1e.mp3",
+  "sampleId": "161a33cf-da73-492f-a7d2-dd1d05d41a1e",
+  "reused": false,
+  "prompt": "single heavy cardstock case file folder closing, decisive paper flap and compact cardboard tap, 0.25 seconds, dry recording",
+  "source": "generated",
+  "name": "heavy-cardstock-case-folder",
+  "licence": "generated:elevenlabs",
+  "generator": {
+   "provider": "elevenlabs",
+   "model": "eleven_text_to_sound_v2"
+  },
+  "qa": {
+   "heard": "a close, heavy paper or cardstock folder flap closing with a dry tap",
+   "verdict": "pass",
+   "regenerated": true
+  },
+  "sha256": "98471536eb8401ccba6757daddcb1cf47b8e142bb12c52351aa6a9ca251cb66a"
+ }
+}

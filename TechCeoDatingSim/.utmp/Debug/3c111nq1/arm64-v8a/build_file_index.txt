@@ -1,0 +1,2 @@
+/Users/ethanglenn/UnityProjects/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/CMakeLists.txt
+/Users/ethanglenn/UnityProjects/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/CMakeLists.txt

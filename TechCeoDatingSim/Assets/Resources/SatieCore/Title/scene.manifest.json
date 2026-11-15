@@ -1,0 +1,368 @@
+{
+  "schema": "satie.portable.bundle/2",
+  "profile": "satie.portable.scene/2",
+  "abi": 2,
+  "name": "satie-scene",
+  "bundleSha256": "3e104207d3c9524983b018ff2fa156d682d1ef461bc1b4d280ec65924b246f25",
+  "sampleRate": 48000,
+  "seed": 7,
+  "normalizedLufs": -23,
+  "levels": {
+    "topLufs": -18,
+    "eventHeadroomDb": 12,
+    "windowDb": 55,
+    "limiter": true
+  },
+  "sources": [
+    {
+      "index": 0,
+      "id": "dining_context",
+      "kind": "loop",
+      "host": "diners",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": []
+    },
+    {
+      "index": 1,
+      "id": "her_phone_notification",
+      "kind": "event",
+      "host": "her_phone",
+      "atListener": false,
+      "spatial": true,
+      "event": "phone_buzz",
+      "surfaces": []
+    },
+    {
+      "index": 2,
+      "id": "dossier_hover",
+      "kind": "event",
+      "host": "menu",
+      "atListener": false,
+      "spatial": true,
+      "event": "button_hover",
+      "surfaces": []
+    },
+    {
+      "index": 3,
+      "id": "dossier_confirm",
+      "kind": "event",
+      "host": "menu",
+      "atListener": false,
+      "spatial": true,
+      "event": "button_click",
+      "surfaces": []
+    },
+    {
+      "index": 4,
+      "id": "dossier_locked",
+      "kind": "event",
+      "host": "menu",
+      "atListener": false,
+      "spatial": true,
+      "event": "button_disabled",
+      "surfaces": []
+    },
+    {
+      "index": 5,
+      "id": "dossier_departure",
+      "kind": "event",
+      "host": "menu",
+      "atListener": false,
+      "spatial": true,
+      "event": "start_date",
+      "surfaces": []
+    }
+  ],
+  "events": {
+    "phone_buzz": [
+      {
+        "source": 1,
+        "host": "her_phone",
+        "surfaces": []
+      }
+    ],
+    "button_hover": [
+      {
+        "source": 2,
+        "host": "menu",
+        "surfaces": []
+      }
+    ],
+    "button_click": [
+      {
+        "source": 3,
+        "host": "menu",
+        "surfaces": []
+      }
+    ],
+    "button_disabled": [
+      {
+        "source": 4,
+        "host": "menu",
+        "surfaces": []
+      }
+    ],
+    "start_date": [
+      {
+        "source": 5,
+        "host": "menu",
+        "surfaces": []
+      }
+    ]
+  },
+  "signals": {},
+  "signalRest": {},
+  "rooms": [
+    {
+      "name": "title_dining_room",
+      "rt60S": 1.44,
+      "damping": 0
+    }
+  ],
+  "states": [
+    "menu",
+    "leaving"
+  ],
+  "hosts": {
+    "diners": {
+      "object": "diners",
+      "position": [
+        0,
+        0.5,
+        6
+      ],
+      "sources": [
+        0
+      ]
+    },
+    "her_phone": {
+      "object": "her_phone",
+      "position": [
+        -0.36,
+        0.77,
+        1.45
+      ],
+      "sources": [
+        1
+      ]
+    },
+    "menu": {
+      "object": "menu",
+      "position": [
+        0,
+        1.5,
+        2.6
+      ],
+      "sources": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "eventList": [
+    {
+      "name": "phone_buzz",
+      "answers": [
+        {
+          "source": 1,
+          "host": "her_phone",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "button_hover",
+      "answers": [
+        {
+          "source": 2,
+          "host": "menu",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "button_click",
+      "answers": [
+        {
+          "source": 3,
+          "host": "menu",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "button_disabled",
+      "answers": [
+        {
+          "source": 4,
+          "host": "menu",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "start_date",
+      "answers": [
+        {
+          "source": 5,
+          "host": "menu",
+          "surfaces": []
+        }
+      ]
+    }
+  ],
+  "signalList": [],
+  "hostList": [
+    {
+      "id": "diners",
+      "object": "diners",
+      "hasPosition": true,
+      "position": [
+        0,
+        0.5,
+        6
+      ],
+      "sources": [
+        0
+      ]
+    },
+    {
+      "id": "her_phone",
+      "object": "her_phone",
+      "hasPosition": true,
+      "position": [
+        -0.36,
+        0.77,
+        1.45
+      ],
+      "sources": [
+        1
+      ]
+    },
+    {
+      "id": "menu",
+      "object": "menu",
+      "hasPosition": true,
+      "position": [
+        0,
+        1.5,
+        2.6
+      ],
+      "sources": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "file": "wordless_conversational_crowd_5c95ee.mp3",
+      "channels": 1,
+      "frames": 1056000,
+      "gainDb": 24,
+      "sha256": "f4b2a49852bc2bc31528099239ea3cebf2e93af21148ced7b96b3a0de8fc2750"
+    },
+    {
+      "file": "smartphone_vibration_8dfa28.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -18.34,
+      "sha256": "68807f6b444f0bb71b794ebfb0931f7a5b33ebe467277ee5c633f0cf384d030d"
+    },
+    {
+      "file": "smartphone_vibration_c6885e.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -15.45,
+      "sha256": "54bb82084e87e8fa355b15983d5b7cbee440ad99a6516fbb51d58979ef0e3645"
+    },
+    {
+      "file": "crisp_mechanical_typewriter_fc0b68.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 0.24,
+      "sha256": "9f29c3132c0631b68033b545331a65411a9eeeaa27f8819f170b1a883c74c2e3"
+    },
+    {
+      "file": "crisp_mechanical_typewriter_9f1057.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 2.68,
+      "sha256": "22d1fa39ce4009e8ac4117bcc93cb5ee4acc55f4053c36e188522c2a9d88eaa7"
+    },
+    {
+      "file": "rubber_office_stamp_pressed_004907.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -2.88,
+      "sha256": "c669076cb1ad54027c37a224d8912e6fce4501b6194922b4df275a820da5fcae"
+    },
+    {
+      "file": "rubber_office_stamp_pressed_31b083.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -0.95,
+      "sha256": "c33ab65e77c8f1c5a5b2cf18d05644a19f2417a238a6df7cdbf21ae72a5fcfd8"
+    },
+    {
+      "file": "rubber_office_stamp_pressed_241767.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -2.08,
+      "sha256": "7d1a7c1ea569a659f9706a875ad2eb962711d003a6241acd70942efbd8b6e4ab"
+    },
+    {
+      "file": "locked_filing_cabinet_latch_d53972.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 5.48,
+      "sha256": "d71509f454f9472d42e7f4946395e94ff0bed14bf444a47478e3287a558d61f1"
+    },
+    {
+      "file": "locked_filing_cabinet_latch_a4e504.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 12.25,
+      "sha256": "13165a6daf961cff0b231e5ed5fd54691c896961768949a90da8db5da6bfdcae"
+    },
+    {
+      "file": "locked_filing_cabinet_latch_fcc569.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 2.96,
+      "sha256": "f1a784dded15f544fe1a86d1269427f3698e0c577d77edf356c7ca33aea204d2"
+    },
+    {
+      "file": "heavy_cardstock_case_folder_25ac65.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -0.83,
+      "sha256": "cde39bc31983d362404f926d8c33d708772a7d67567cb2a5afef1514e1b09d54"
+    },
+    {
+      "file": "heavy_cardstock_case_folder_508737.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -1.15,
+      "sha256": "fbd296bf24a7b059ddd720bd8f597d7c630258157887e4ee0c97bfa238051501"
+    },
+    {
+      "file": "heavy_cardstock_case_folder_8b0a1b.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -3.01,
+      "sha256": "a12e1ce74219a3dfe3e6b6f3e529e335492b4d0b36a2131abd0f906677b71d8f"
+    }
+  ],
+  "notRendered": [
+    "Walls worked out from room geometry (a voice in another room heard through its wall): only the occlusion a voice states or binds to a signal is rendered, and every room's reverb is heard wherever the listener stands.",
+    "`fade_out`: a stopped voice ends at once.",
+    "Event voices overlap: a new fire does not cut the previous one."
+  ]
+}

@@ -1,0 +1,236 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78673d47efa0424bb8eac86eb5b8c20f, type: 3}
+  m_Name: Emily - Phone
+  m_EditorClassIdentifier: Assembly-CSharp::TechCeoDatingSim.DateScene.UI.PhoneContents
+  owner: "Emily"
+  notifications:
+  - app: "Messages"
+    title: "Sophie"
+    text: "Sooo how is your date going?? Is he cute??"
+    time: "8:31 PM"
+    opens: "Sophie"
+  - app: "Messages"
+    title: "M.R."
+    text: "Any luck tonight? Don't forget Thursday."
+    time: "8:12 PM"
+    opens: "M.R."
+  - app: "Messages"
+    title: "Mom"
+    text: "Have fun tonight! Still raining in London? Sunny here in Geneva x"
+    time: "7:58 PM"
+    opens: "Mom"
+  - app: "Instagram"
+    title: "giulia.palermo"
+    text: "Allora ci vediamo giovedi a Palermo? :)"
+    time: "7:41 PM"
+    opens: "giulia.palermo"
+  - app: "Calendar"
+    title: "Dinner"
+    text: "In 30 min (7:30 PM)"
+    time: "7:00 PM"
+    opens: ""
+  - app: "Calendar"
+    title: "A.V."
+    text: "In 30 min (7:30 PM)"
+    time: "7:00 PM"
+    opens: ""
+  - app: "Email"
+    title: "EuroSky Airlines"
+    text: "Your flight to Palermo leaves in 2 days"
+    time: "6:15 PM"
+    opens: "Your flight to Palermo leaves in 2 days"
+  instagram:
+  - contact: "giulia.palermo"
+    time: "7:41 PM"
+    messages:
+    - fromHer: 0
+      text: "Ciao bella! Ti ho vista a Roma, perche non mi hai detto niente??"
+    - fromHer: 1
+      text: "Scusa! Ero li solo un giorno, per lavoro"
+    - fromHer: 0
+      text: "Allora ci vediamo giovedi a Palermo? :)"
+  - contact: "sophie.r.travels"
+    time: "Yesterday"
+    messages:
+    - fromHer: 0
+      text: "Your Vienna pics!! When were you there??"
+    - fromHer: 1
+      text: "Quick work thing :)"
+  - contact: "londonswimclub"
+    time: "Last week"
+    messages:
+    - fromHer: 0
+      text: "Saturday swim, 8am at the lido. See you there!"
+  calendar:
+  - day: "TODAY"
+    time: "7:30 PM"
+    title: "Dinner"
+    place: "The restaurant"
+  - day: "TODAY"
+    time: "7:30 PM"
+    title: "A.V."
+    place: "The restaurant"
+  - day: "THU"
+    time: "9:00 PM"
+    title: "Dinner"
+    place: "Palermo"
+  - day: "MON 3 NOV"
+    time: "10:00 AM"
+    title: "K."
+    place: "Vienna"
+  - day: "WED 29 OCT"
+    time: "1:00 PM"
+    title: "Lunch - V."
+    place: "Geneva"
+  - day: "FRI 24 OCT"
+    time: "8:00 PM"
+    title: "D.L."
+    place: "Rome"
+  - day: "TUE 14 OCT"
+    time: "11:00 AM"
+    title: "Conference"
+    place: "Istanbul"
+  - day: "THU 9 OCT"
+    time: "6:30 PM"
+    title: "M.R."
+    place: "Prague"
+  contacts:
+  - name: "A.V."
+    detail: "+39 091 555 0142"
+  - name: "D.L."
+    detail: "+39 06 555 0199"
+  - name: "Dad"
+    detail: "+41 22 555 0118"
+  - name: "Dentist"
+    detail: "+44 20 7946 0321"
+  - name: "K."
+    detail: "+43 1 555 0123"
+  - name: "M.R."
+    detail: "no number saved"
+  - name: "Mom"
+    detail: "+41 22 555 0118"
+  - name: "Office"
+    detail: "+44 20 7946 0988"
+  - name: "Sophie"
+    detail: "+44 7700 900155"
+  - name: "V."
+    detail: "+41 22 555 0164"
+  notes:
+  - title: "Thursday"
+    time: "Yesterday"
+    body: "21:00 - usual place\nBring the drive"
+  - title: "Tonight"
+    time: "Today"
+    body: "Let him do the talking.\nAsk about the new project.\nFind out where he keeps the files.\nKeep my phone in my bag."
+  - title: "Shopping list"
+    time: "Monday"
+    body: "Milk\nNew swimming goggles\nSun cream (Sicily)\nCharger for the other phone"
+  threads:
+  - contact: "Sophie"
+    time: "8:31 PM"
+    messages:
+    - fromHer: 0
+      text: "Good luck tonight!! Text me if you need an emergency phone call"
+    - fromHer: 1
+      text: "Ha, I'll be fine. It's just dinner"
+    - fromHer: 0
+      text: "Just dinner. With a TECH CEO. Lucky you"
+    - fromHer: 1
+      text: "Purely professional interest ;)"
+    - fromHer: 0
+      text: "Sooo how is your date going?? Is he cute??"
+  - contact: "M.R."
+    time: "8:12 PM"
+    messages:
+    - fromHer: 0
+      text: "Still on for Thursday?"
+    - fromHer: 1
+      text: "Yes. Same place."
+    - fromHer: 0
+      text: "Good. Bring everything."
+    - fromHer: 1
+      text: "I always do."
+    - fromHer: 0
+      text: "A giovedi."
+    - fromHer: 0
+      text: "Any luck tonight? Don't forget Thursday."
+  - contact: "Mom"
+    time: "7:58 PM"
+    messages:
+    - fromHer: 0
+      text: "Papa says hello. Are you still coming home for Christmas?"
+    - fromHer: 1
+      text: "Of course! Wouldn't miss it"
+    - fromHer: 0
+      text: "Have fun tonight! Still raining in London? Sunny here in Geneva x"
+  - contact: "K."
+    time: "Monday"
+    messages:
+    - fromHer: 0
+      text: "It arrived safely. Thank you for Vienna."
+    - fromHer: 1
+      text: "Any time."
+  emails:
+  - from: "EuroSky Airlines"
+    subject: "Your flight to Palermo leaves in 2 days"
+    time: "6:15 PM"
+    body: "Dear Ms Rossi,\n\nYour trip is almost here!\n\nPassenger: Elena Rossi\nFlight ES 482, London Heathrow (LHR) to Palermo (PMO)\nThursday, 7:05 AM, seat 3A\n\nOnline check-in opens 24 hours before departure.\n\nEuroSky Airlines"
+  - from: "A.V."
+    subject: "Thursday"
+    time: "4:02 PM"
+    body: "All arranged for Thursday. The usual place, 21:00.\n\nBring whatever you get from him tonight.\n\nA."
+  - from: "Smith International Consulting"
+    subject: "Welcome to the team!"
+    time: "3 weeks ago"
+    body: "Dear Emily,\n\nWelcome to Smith International Consulting! Your email account is now set up, and your business cards will arrive next week.\n\nWe're so glad to have you with us.\n\nBest wishes,\nThe Smith International team"
+  - from: "London Lido"
+    subject: "Your membership has been renewed"
+    time: "Last week"
+    body: "Hi Emily,\n\nThanks for renewing! Your membership now runs until next November.\n\nSee you in the water,\nLondon Lido"
+  photos:
+  - caption: "Rome - last week"
+    image: {fileID: 0}
+    colour: {r: 0.86, g: 0.52, b: 0.36, a: 1}
+    scene: "rome"
+  - caption: "Vienna - Monday"
+    image: {fileID: 0}
+    colour: {r: 0.62, g: 0.55, b: 0.78, a: 1}
+    scene: "vienna"
+  - caption: "Istanbul - October"
+    image: {fileID: 0}
+    colour: {r: 0.9, g: 0.62, b: 0.32, a: 1}
+    scene: "istanbul"
+  - caption: "Prague - October"
+    image: {fileID: 0}
+    colour: {r: 0.5, g: 0.6, b: 0.72, a: 1}
+    scene: "prague"
+  - caption: "Palermo - September"
+    image: {fileID: 0}
+    colour: {r: 0.35, g: 0.68, b: 0.82, a: 1}
+    scene: "palermo"
+  - caption: "Lisbon - August"
+    image: {fileID: 0}
+    colour: {r: 0.92, g: 0.75, b: 0.42, a: 1}
+    scene: "lisbon"
+  - caption: "Home - Geneva, Switzerland"
+    image: {fileID: 0}
+    colour: {r: 0.45, g: 0.72, b: 0.62, a: 1}
+    scene: "geneva"
+  - caption: "Saturday swim"
+    image: {fileID: 0}
+    colour: {r: 0.4, g: 0.62, b: 0.9, a: 1}
+    scene: "pool"
+  - caption: "Mom and Dad"
+    image: {fileID: 0}
+    colour: {r: 0.72, g: 0.6, b: 0.52, a: 1}
+    scene: "parents"

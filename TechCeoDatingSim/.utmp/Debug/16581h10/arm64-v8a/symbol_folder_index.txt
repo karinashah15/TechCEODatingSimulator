@@ -1,0 +1,1 @@
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/build/intermediates/cxx/Debug/16581h10/obj/arm64-v8a

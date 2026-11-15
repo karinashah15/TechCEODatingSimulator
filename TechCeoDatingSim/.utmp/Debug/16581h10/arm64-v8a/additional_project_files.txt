@@ -1,0 +1,17 @@
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/GAToUnityCallbacks.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/MacroEnd.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/MacroHeaderBegin.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/MacroSourceBegin.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGAApplication.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGAConfiguration.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGADebug.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGAEvents.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGAInput.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboard.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGASoftKeyboardCallbacks.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGATypes.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UGAVersion.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UnityToGACallbacks.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UnityToGAConfigurationCallbacks.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UnityToGAKeyEventCallbacks.h
+/Users/karina/Downloads/TechCeoDatingSim/Library/PramData/AndroidApplicationController/Cache/com.DefaultCompany.VRTemplate/gradle-project/unityLibrary/src/main/cpp/GameActivity/UnityToGAMotionEventCallbacks.h

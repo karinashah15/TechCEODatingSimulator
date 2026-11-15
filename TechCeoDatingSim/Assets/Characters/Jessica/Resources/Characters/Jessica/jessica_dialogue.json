@@ -1,0 +1,517 @@
+{
+  "_note": "Single source of truth for Jessica. Menu 'Tech CEO Dating Sim > Jessica > Build Jessica' turns this into the team's Conversation Script, Phone Contents, purse items and her date scene. Objective 1 is a DRAFT (the design doc's version was not available). Objectives 2-6 are from the design doc, with only PDF-merged words split apart.",
+  "characterId": "jessica",
+  "characterNumber": 2,
+  "displayName": "Jessica Brown",
+  "isSpy": false,
+  "profile": {
+    "name": "Jessica Brown",
+    "origin": "Tokyo, Japan",
+    "currentResidence": "San Jose, California (Silicon Valley)",
+    "occupation": "Marketing executive at Brightside Media",
+    "age": 27,
+    "dateOfBirth": "1999-03-08",
+    "education": "Marketing at a university in Tokyo",
+    "family": "PROPOSED: British dad (hence the surname Brown), mum is Japanese (she grew up in Tokyo), two younger brothers Daniel and Oliver. Her grandmother (Obaachan) lives in Kyoto.",
+    "personality": ["funny", "outgoing", "caring", "confident", "honest"],
+    "playerObjective": "Get to know Jessica by questioning her and investigating her belongings. Discover that she is not a spy."
+  },
+  "objectives": [
+    {
+      "id": "obj1",
+      "title": "Getting to know her",
+      "_note": "DRAFT: the design doc's objective 1 was not available. These are the earlier objective 1 lines, with option D changed from Birmingham to Tokyo. Replace with the real lines when you have them.",
+      "opening": {
+        "lineId": "jessica.obj1.opening",
+        "speaker": "Jessica",
+        "text": "Hey! You must be my date. I'm Jessica! I was starting to think you'd stood me up. Only joking! It's lovely to meet you."
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj1.A.question", "speaker": "Guy", "text": "What's your idea of a perfect first date?" },
+          "answer": { "lineId": "jessica.obj1.A.answer", "speaker": "Jessica", "text": "Good food, lots of laughter and hopefully someone who doesn't spend the entire evening looking at their phone! Simple, really." }
+        },
+        {
+          "id": "B",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj1.B.question", "speaker": "Guy", "text": "What's your most embarrassing moment?" },
+          "answer": { "lineId": "jessica.obj1.B.answer", "speaker": "Jessica", "text": "Oh no, you're starting with that?! I once walked into the wrong meeting room at work and sat there for ten minutes before realising. Everyone just stared at me!" }
+        },
+        {
+          "id": "C",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj1.C.question", "speaker": "Guy", "text": "Are you more of a homebody or someone who loves going out?" },
+          "answer": { "lineId": "jessica.obj1.C.answer", "speaker": "Jessica", "text": "A bit of both! I love going out with friends, but sometimes there's nothing better than putting on comfortable clothes and watching Netflix all evening." }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj1.D.question", "speaker": "Guy", "text": "What's your full name and date of birth?" },
+          "answer": { "lineId": "jessica.obj1.D.answer", "speaker": "Jessica", "text": "Wow! Should I bring my passport out as well? I'm Jessica Brown, and I was born on March 8, 1999. I grew up in Tokyo!" }
+        }
+      ]
+    },
+    {
+      "id": "obj2",
+      "title": "Her childhood and education",
+      "opening": {
+        "lineId": "jessica.obj2.opening",
+        "speaker": "Jessica",
+        "text": "I grew up in Tokyo with my parents and two younger brothers. It was always quite chaotic at home, but I loved it! I actually miss those days sometimes."
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj2.A.question", "speaker": "Guy", "text": "What's it like having two younger brothers? I imagine they can be annoying!" },
+          "answer": { "lineId": "jessica.obj2.A.answer", "speaker": "Jessica", "text": "You have no idea! Daniel and Oliver used to follow me around everywhere. They still annoy me now, but we're really close. I speak to them almost every week!" }
+        },
+        {
+          "id": "B",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj2.B.question", "speaker": "Guy", "text": "What was school like for you growing up in Japan?" },
+          "answer": { "lineId": "jessica.obj2.B.answer", "speaker": "Jessica", "text": "Quite different from here! I really enjoyed English and art. I was also involved in a photography club, which is probably where my interest in taking pictures started." }
+        },
+        {
+          "id": "C",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj2.C.question", "speaker": "Guy", "text": "What did you study before moving to California?" },
+          "answer": { "lineId": "jessica.obj2.C.answer", "speaker": "Jessica", "text": "I studied Marketing at a university in Tokyo. I always enjoyed creative subjects and learning about how businesses attract customers. I suppose that's what led me into my current career!" }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj2.D.question", "speaker": "Guy", "text": "Did your parents ever teach you how to hide things from people?" },
+          "answer": { "lineId": "jessica.obj2.D.answer", "speaker": "Jessica", "text": "That's a rather strange question! My parents taught me to be honest and respectful. I don't think they ever gave me lessons in hiding things!" }
+        }
+      ]
+    },
+    {
+      "id": "obj3",
+      "title": "Her work",
+      "opening": {
+        "lineId": "jessica.obj3.opening",
+        "speaker": "Jessica",
+        "text": "I actually work in marketing. I'm a marketing executive at a company called Brightside Media. I originally started my career in Japan, but I moved to Silicon Valley after getting a job opportunity here. It's been quite an adventure!"
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj3.A.question", "speaker": "Guy", "text": "What's the most interesting project you've worked on?" },
+          "answer": { "lineId": "jessica.obj3.A.answer", "speaker": "Jessica", "text": "We recently worked on a campaign for a new technology product. I helped come up with the advertising ideas, and it was really exciting seeing everything come together. I love the creative side of my job!" }
+        },
+        {
+          "id": "B",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj3.B.question", "speaker": "Guy", "text": "Was it difficult adjusting to working in America?" },
+          "answer": { "lineId": "jessica.obj3.B.answer", "speaker": "Jessica", "text": "A little! The working culture is quite different from Japan. People here seem much more relaxed about certain things, which took me some time to get used to. But I've really enjoyed the experience." }
+        },
+        {
+          "id": "C",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj3.C.question", "speaker": "Guy", "text": "What's the best thing about working in Silicon Valley?" },
+          "answer": { "lineId": "jessica.obj3.C.answer", "speaker": "Jessica", "text": "Probably being surrounded by so many creative people and new ideas. Everyone seems to be working on something exciting. It can be competitive, but I find it quite inspiring!" }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj3.D.question", "speaker": "Guy", "text": "Does your company ever make you collect confidential information about people?" },
+          "answer": { "lineId": "jessica.obj3.D.answer", "speaker": "Jessica", "text": "Well, we do marketing research, but nothing like that! I work for a marketing company, not some secret organisation. Why would you ask that?" }
+        }
+      ]
+    },
+    {
+      "id": "obj4",
+      "title": "Her travels and experiences",
+      "opening": {
+        "lineId": "jessica.obj4.opening",
+        "speaker": "Jessica",
+        "text": "One thing I love about living here is how many places there are to explore! I've been trying to visit somewhere new whenever I get a free weekend. California is much bigger than I expected!"
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj4.A.question", "speaker": "Guy", "text": "Have you had the chance to explore San Francisco yet?" },
+          "answer": { "lineId": "jessica.obj4.A.answer", "speaker": "Jessica", "text": "Yes! I absolutely love it there. The Golden Gate Bridge is beautiful, and I really enjoyed visiting Fisherman's Wharf. Although the traffic can be a nightmare!" }
+        },
+        {
+          "id": "B",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj4.B.question", "speaker": "Guy", "text": "What's the biggest difference between travelling around Japan and travelling around California?" },
+          "answer": { "lineId": "jessica.obj4.B.answer", "speaker": "Jessica", "text": "Probably how far apart everything is here! In Japan, I could easily catch a train to another city. Here, it feels like you need a car to get almost anywhere!" }
+        },
+        {
+          "id": "C",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj4.C.question", "speaker": "Guy", "text": "If you could take a holiday anywhere right now, where would you go?" },
+          "answer": { "lineId": "jessica.obj4.C.answer", "speaker": "Jessica", "text": "I'd probably go back to Japan! I really miss Kyoto. I'd love to see the temples again, eat some traditional food and spend time with my family." }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj4.D.question", "speaker": "Guy", "text": "Have you ever travelled somewhere using a fake identity?" },
+          "answer": { "lineId": "jessica.obj4.D.answer", "speaker": "Jessica", "text": "A fake identity? No! The most trouble I've ever had travelling is getting lost or missing a train. Why would you even ask that?" }
+        }
+      ]
+    },
+    {
+      "id": "obj5",
+      "title": "Her personal life and skills",
+      "opening": {
+        "lineId": "jessica.obj5.opening",
+        "speaker": "Jessica",
+        "text": "Outside of work, I'm quite a social person. I enjoy exploring the area, trying new restaurants and meeting friends. Although sometimes I just miss staying at home in Tokyo!"
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj5.A.question", "speaker": "Guy", "text": "What's your favourite Japanese food? I'm always interested in trying something new." },
+          "answer": { "lineId": "jessica.obj5.A.answer", "speaker": "Jessica", "text": "That's difficult! Probably ramen or sushi. But honestly, nothing beats homemade Japanese food. My mum makes an amazing chicken katsu curry. I really miss her cooking!" }
+        },
+        {
+          "id": "B",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj5.B.question", "speaker": "Guy", "text": "Have you picked up any new hobbies since moving to California?" },
+          "answer": { "lineId": "jessica.obj5.B.answer", "speaker": "Jessica", "text": "I've started hiking! There are so many beautiful trails around the Bay Area. I usually go with a couple of friends at the weekends. It's a nice way to get away from work." }
+        },
+        {
+          "id": "C",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj5.C.question", "speaker": "Guy", "text": "Have you found it easy making friends since moving here?" },
+          "answer": { "lineId": "jessica.obj5.C.answer", "speaker": "Jessica", "text": "It took a little while at first. Moving somewhere completely new can be quite intimidating. But I've met some lovely people through work, and now I have a nice little group of friends here." }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj5.D.question", "speaker": "Guy", "text": "Do you ever meet people secretly or have contacts you don't tell anyone about?" },
+          "answer": { "lineId": "jessica.obj5.D.answer", "speaker": "Jessica", "text": "Secretly? No! I have friends and colleagues like everyone else. You're making it sound like I'm involved in something mysterious!" }
+        }
+      ]
+    },
+    {
+      "id": "obj6",
+      "title": "Her secrets and the final question",
+      "opening": {
+        "lineId": "jessica.obj6.opening",
+        "speaker": "Jessica",
+        "text": "I've actually really enjoyed tonight! It's been nice getting to know someone new. I feel like there's still plenty we haven't talked about, though. I suppose everyone has a few little secrets!"
+      },
+      "options": [
+        {
+          "id": "A",
+          "outcome": "GOOD",
+          "angerDelta": -1,
+          "question": { "lineId": "jessica.obj6.A.question", "speaker": "Guy", "text": "What's something you've always wanted to do but haven't had the chance to yet?" },
+          "answer": { "lineId": "jessica.obj6.A.answer", "speaker": "Jessica", "text": "I'd absolutely love to take a road trip along the California coast! I've seen so many beautiful pictures of it, but I haven't managed to find the time yet. Maybe this summer!" }
+        },
+        {
+          "id": "B",
+          "outcome": "NEUTRAL",
+          "angerDelta": 0,
+          "question": { "lineId": "jessica.obj6.B.question", "speaker": "Guy", "text": "Do you think moving away from Japan has changed you as a person?" },
+          "answer": { "lineId": "jessica.obj6.B.answer", "speaker": "Jessica", "text": "Definitely! I think I've become more independent and confident. Moving away from my family wasn't easy, but it's taught me a lot about myself. I wouldn't change the experience." }
+        },
+        {
+          "id": "C",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj6.C.question", "speaker": "Guy", "text": "Have you ever worked as an undercover agent?" },
+          "answer": { "lineId": "jessica.obj6.C.answer", "speaker": "Jessica", "text": "An undercover agent?! What? No! I'm a marketing executive! Where on earth are these questions coming from?" }
+        },
+        {
+          "id": "D",
+          "outcome": "BAD",
+          "angerDelta": 2,
+          "question": { "lineId": "jessica.obj6.D.question", "speaker": "Guy", "text": "Is there anything about your life that you're deliberately hiding from me?" },
+          "answer": { "lineId": "jessica.obj6.D.answer", "speaker": "Jessica", "text": "I mean, everyone has personal things they don't share straight away. But I'm not hiding some huge secret! I thought we were having a nice date!" }
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "_note": "Purse and phone are PROPOSED (design doc purse list plus the gun / tampons / carry licence). Everything is innocent: every suspicious thing lists what explains it (explainedBy = purse, phone or dialogue ids; clearedBy = a purse item found deeper in the purse). Phone text must be plain English letters (the phone font has nothing else).",
+    "proposed": true,
+    "purse": {
+      "_note": "Items come out of the purse in this order (depth 1 = on top). kind = a built-in team item (Lipstick, HairTie, Gum, Money, Note, Photo) or one of Jessica's own props (Gun, Tampon, DriversLicenseUS, CarryLicense).",
+      "hasSign": false,
+      "items": [
+        { "id": "lipstick", "label": "Lipstick", "kind": "Lipstick", "text": "", "depth": 1, "verdict": "normal", "note": "" },
+        { "id": "hairTie", "label": "Hair tie", "kind": "HairTie", "text": "", "depth": 1, "verdict": "normal", "note": "" },
+        { "id": "gum", "label": "Pack of gum", "kind": "Gum", "text": "", "depth": 1, "verdict": "normal", "note": "" },
+        {
+          "id": "money", "label": "British pounds", "kind": "Money", "text": "", "depth": 2, "verdict": "suspicious",
+          "explainedBy": ["dad", "flightLondon"],
+          "note": "Why does a Californian carry pounds? Pocket money from her British granddad on last month's work trip to London."
+        },
+        {
+          "id": "drivingLicense", "label": "California driver license", "kind": "DriversLicenseUS", "text": "", "depth": 2, "verdict": "suspicious",
+          "license": { "fullName": "Jessica Brown", "dateOfBirth": "1999-03-08", "hometown": "San Jose, CA", "issuingRegion": "California, USA" },
+          "explainedBy": ["jessica.obj3.opening"],
+          "note": "Name and age match, but the address is San Jose while she says she grew up in Tokyo. She told you she moved to Silicon Valley for work."
+        },
+        {
+          "id": "note", "label": "Handwritten note in Japanese", "kind": "Note",
+          "text": "Jessica-chan e,\nChanto tabete ne. Nichiyoubi\nni wa obaachan ni denwa shite!\nDaisuki yo. Obaachan",
+          "depth": 2, "verdict": "suspicious",
+          "explainedBy": ["obaachan"],
+          "note": "Japanese (in English letters): 'To Jessica: eat properly, and call your grandma on Sundays! Love you. Obaachan'. A letter from her Japanese grandmother."
+        },
+        {
+          "id": "photo", "label": "Photo of a house", "kind": "Photo", "text": "Kyoto, Japan", "depth": 2, "verdict": "suspicious",
+          "explainedBy": ["obaachan", "photoObaachanHouse"],
+          "note": "Her grandmother's house in Kyoto, where she spent every childhood summer. She grew up in Tokyo."
+        },
+        {
+          "id": "gun", "label": "Compact handgun", "kind": "Gun", "text": "", "depth": 3, "verdict": "suspicious",
+          "clearedBy": "concealedCarryLicence",
+          "explainedBy": ["rangeDay", "ccwRenewal", "photoRangeDay"],
+          "note": "RED HERRING. Looks like a spy until the player digs past the tampons and finds her carry licence."
+        },
+        { "id": "tampon1", "label": "Tampon", "kind": "Tampon", "text": "", "depth": 4, "verdict": "normal", "note": "Comedic speed bump in front of the carry licence." },
+        { "id": "tampon2", "label": "Tampon", "kind": "Tampon", "text": "", "depth": 4, "verdict": "normal", "note": "" },
+        { "id": "tampon3", "label": "Tampon", "kind": "Tampon", "text": "", "depth": 4, "verdict": "normal", "note": "" },
+        { "id": "tampon4", "label": "Tampon", "kind": "Tampon", "text": "", "depth": 4, "verdict": "normal", "note": "" },
+        {
+          "id": "concealedCarryLicence", "label": "California concealed carry licence", "kind": "CarryLicense", "text": "", "depth": 5, "verdict": "clears",
+          "clears": "gun",
+          "license": { "fullName": "Jessica Brown", "dateOfBirth": "1999-03-08", "hometown": "San Jose, CA", "issuingRegion": "Santa Clara County, California" },
+          "note": "Found only after digging past the tampons. Makes the gun legal and chill."
+        }
+      ]
+    },
+    "phone": {
+      "owner": "Jessica",
+      "_note": "notifications = her home screen, newest first. app: Messages, Instagram, Email or Calendar. opens = the thread contact, Instagram name or email subject it opens (empty: just the app).",
+      "notifications": [
+        { "app": "Messages", "title": "Hannah (Work)", "text": "She is going to cry. 30 candles!!", "time": "8:47 PM", "opens": "Hannah (Work)" },
+        { "app": "Email", "title": "Sweet Crumbs Bakery", "text": "Your order is ready to collect", "time": "8:40 PM", "opens": "Your order is ready to collect" },
+        { "app": "Instagram", "title": "yuki.kyoto", "text": "Konnichiwa, Jess! Obaachan says you never call :(", "time": "8:20 PM", "opens": "yuki.kyoto" },
+        { "app": "Messages", "title": "Obaachan", "text": "I'll try! Summers at your house were the best", "time": "7:15 PM", "opens": "Obaachan" },
+        { "app": "Calendar", "title": "Dinner date", "text": "In 30 min (7:30 PM)", "time": "7:00 PM", "opens": "" },
+        { "app": "Messages", "title": "Priya", "text": "Bring your permit, the new guy at the desk checks everything", "time": "Yesterday", "opens": "Priya" }
+      ],
+      "instagram": [
+        {
+          "id": "yuki", "contact": "yuki.kyoto", "time": "8:20 PM", "category": "normal", "redHerring": true,
+          "innocentExplanation": "Japanese written in English letters, from Kyoto. It is her cousin Yuki (mum's side of the family).",
+          "messages": [
+            { "fromHer": false, "text": "Konnichiwa, Jess! Obaachan says you never call :(" },
+            { "fromHer": true, "text": "Konnichiwa! I called on Sunday, she forgot again" },
+            { "fromHer": false, "text": "Ha! Come this summer, we all miss you" }
+          ]
+        },
+        {
+          "id": "trails", "contact": "bayarea.trails", "time": "Yesterday", "category": "normal", "redHerring": false,
+          "messages": [
+            { "fromHer": false, "text": "Mission Peak sunrise hike this Sunday, 6am. Who's in?" },
+            { "fromHer": true, "text": "Me!! Saving you a spot on the summit" }
+          ]
+        },
+        {
+          "id": "brightsideInsta", "contact": "brightside.media", "time": "Last week", "category": "normal", "redHerring": false,
+          "messages": [
+            { "fromHer": false, "text": "Congrats to the team on the campaign launch!" }
+          ]
+        }
+      ],
+      "calendar": [
+        { "day": "TODAY", "time": "7:30 PM", "title": "Dinner date", "place": "The restaurant" },
+        { "day": "TOMORROW", "time": "8:00 AM", "title": "Pick up the cake", "place": "Sweet Crumbs Bakery" },
+        { "day": "TOMORROW", "time": "12:30 PM", "title": "Megan's surprise party", "place": "Office kitchen" },
+        { "day": "SAT", "time": "10:00 AM", "title": "Range day - Priya", "place": "Bay Area Shooting Range" },
+        { "day": "SUN", "time": "6:00 AM", "title": "Mission Peak hike", "place": "Fremont" },
+        { "day": "SUN", "time": "5:00 PM", "title": "Video call Obaachan", "place": "Kyoto (10 AM Mon there)" },
+        { "day": "MON", "time": "10:00 AM", "title": "Campaign review", "place": "Brightside Media" },
+        { "day": "MON 12 OCT", "time": "9:00 AM", "title": "Marketing summit", "place": "London" }
+      ],
+      "contacts": [
+        { "name": "Obaachan", "detail": "+81 75 555 0187" },
+        { "name": "Brightside Media", "detail": "+1 408 555 0100" },
+        { "name": "Dad", "detail": "+81 3 5555 0142" },
+        { "name": "Daniel", "detail": "+81 90 5555 0177" },
+        { "name": "Granddad (London)", "detail": "+44 20 7946 0555" },
+        { "name": "Hannah (Work)", "detail": "+1 408 555 0163" },
+        { "name": "Mum", "detail": "+81 3 5555 0142" },
+        { "name": "Oliver", "detail": "+81 90 5555 0188" },
+        { "name": "Priya", "detail": "+1 669 555 0121" },
+        { "name": "Sweet Crumbs Bakery", "detail": "+1 408 555 0190" }
+      ],
+      "notes": [
+        {
+          "id": "noteParty", "title": "Megan's party", "time": "Today", "category": "normal", "redHerring": false,
+          "body": "Cake: Sweet Crumbs, pick up 8am\nCandles x30\nCard - get everyone to sign\nDon't tell Megan!!"
+        },
+        {
+          "id": "noteTonight", "title": "Tonight", "time": "Today", "category": "normal", "redHerring": true,
+          "innocentExplanation": "Sounds like she is hiding something, but it is first-date nerves: she doesn't want the gun hobby to scare him off.",
+          "body": "Be yourself!\nDon't talk about work all night\nAsk about his favourite food\nDon't mention range day yet lol"
+        },
+        {
+          "id": "noteObaachan", "title": "Obaachan", "time": "Monday", "category": "normal", "redHerring": false,
+          "innocentExplanation": "Explains the Japanese note and Yuki's messages: her family in Kyoto.",
+          "body": "Call Obaachan Sunday 5pm (Mon 10am in Kyoto)\nSend photos of the new apartment\nMatcha she likes: Uji, from the shop on Valencia"
+        }
+      ],
+      "threads": [
+        {
+          "id": "hannah", "contact": "Hannah (Work)", "time": "8:47 PM", "category": "normal", "redHerring": true,
+          "innocentExplanation": "Sounds like a handover, but it is a surprise birthday cake for their coworker Megan. The bakery email backs it up.",
+          "messages": [
+            { "fromHer": false, "text": "The package is ready for pickup. Don't tell her!" },
+            { "fromHer": true, "text": "My lips are sealed. I'll grab it before work tomorrow" },
+            { "fromHer": false, "text": "She is going to cry. 30 candles!!" }
+          ]
+        },
+        {
+          "id": "obaachan", "contact": "Obaachan", "time": "7:15 PM", "category": "normal", "redHerring": false,
+          "innocentExplanation": "Explains the Japanese note and the Kyoto photo.",
+          "messages": [
+            { "fromHer": false, "text": "Did my letter arrive? I wrote it by hand, like the old days!" },
+            { "fromHer": true, "text": "It did! I keep it in my purse. Miss you so much" },
+            { "fromHer": false, "text": "Come to Kyoto this summer. Your old room at my house is waiting" },
+            { "fromHer": true, "text": "I'll try! Summers at your house were the best" }
+          ]
+        },
+        {
+          "id": "mum", "contact": "Mum", "time": "6:02 PM", "category": "normal", "redHerring": false,
+          "messages": [
+            { "fromHer": false, "text": "Have fun on your date tonight! Be nice!" },
+            { "fromHer": true, "text": "I'm always nice! Love you x" },
+            { "fromHer": false, "text": "Text us when you're home safe. Dad says hi" }
+          ]
+        },
+        {
+          "id": "rangeDay", "contact": "Priya", "time": "Yesterday", "category": "normal", "redHerring": true,
+          "innocentExplanation": "A friend inviting her to a licensed shooting range. Backs up the gun and the carry licence.",
+          "messages": [
+            { "fromHer": false, "text": "Range day Saturday 10am? Loser buys brunch!" },
+            { "fromHer": true, "text": "You're on. I've been practising" },
+            { "fromHer": false, "text": "Bring your permit, the new guy at the desk checks everything" }
+          ]
+        },
+        {
+          "id": "dad", "contact": "Dad", "time": "Tuesday", "category": "normal", "redHerring": false,
+          "innocentExplanation": "Explains the British pounds.",
+          "messages": [
+            { "fromHer": false, "text": "How was London? Did you see Granddad?" },
+            { "fromHer": true, "text": "Yes! He still gives me pocket money like I'm ten. The pounds are still in my purse" },
+            { "fromHer": false, "text": "Ha! Typical. He misses you" }
+          ]
+        },
+        {
+          "id": "brothers", "contact": "Oliver", "time": "Sunday", "category": "normal", "redHerring": false,
+          "messages": [
+            { "fromHer": false, "text": "Are you coming home to Tokyo for New Year?" },
+            { "fromHer": true, "text": "Yes! Tell Daniel he owes me ramen" }
+          ]
+        }
+      ],
+      "emails": [
+        {
+          "id": "bakery", "from": "Sweet Crumbs Bakery", "subject": "Your order is ready to collect", "time": "8:40 PM", "category": "normal", "redHerring": false,
+          "innocentExplanation": "Explains Hannah's 'package' message.",
+          "body": "Hi Jessica,\n\nYour order (1 x chocolate birthday cake, 'Happy 30th Megan!') is ready to collect from 8am tomorrow.\n\nThanks,\nSweet Crumbs Bakery"
+        },
+        {
+          "id": "work", "from": "Brightside Media", "subject": "Campaign review moved to Monday", "time": "Yesterday", "category": "normal", "redHerring": false,
+          "body": "Hi team,\n\nThe campaign review has moved to Monday at 10am. Please bring your latest ad ideas.\n\nThanks,\nBrightside Media"
+        },
+        {
+          "id": "ccwRenewal", "from": "Santa Clara County Sheriff", "subject": "Your CCW license renewal", "time": "Last week", "category": "normal", "redHerring": true,
+          "innocentExplanation": "An official email from the sheriff sounds alarming, but it is just her legal carry licence renewal.",
+          "body": "Dear Jessica Brown,\n\nThis is a reminder that your concealed carry (CCW) license is valid until March 2028. No action is needed right now.\n\nSanta Clara County Sheriff's Office"
+        },
+        {
+          "id": "flightLondon", "from": "SkyLine Airways", "subject": "Trip receipt: San Francisco - London", "time": "Oct 2", "category": "normal", "redHerring": false,
+          "innocentExplanation": "Explains the British pounds.",
+          "body": "Thank you for flying with us, Jessica.\n\nSFO to London Heathrow, Oct 12\nLondon Heathrow to SFO, Oct 19\n\nBooked by: Brightside Media travel"
+        }
+      ],
+      "_photosNote": "picture = a drawing in the team's PhonePictures shape language (see PhonePictures.cs); scene = one of the team's own drawings.",
+      "photos": [
+        {"id": "photoRangeDay", "caption": "Range day with Priya - Saturday", "colour": "#8C8C99", "picture": "grad 0 1 0.42 0.42 0.45 0.62 0.62 0.65\nrect 0.1 0.18 0.13 1 0.3 0.3 0.33\nrect 0.87 0.18 0.9 1 0.3 0.3 0.33\nline 0.5 0.86 0.5 1 0.006 0.2 0.2 0.2\nrect 0.31 0.24 0.69 0.86 0.96 0.95 0.9\ncircle 0.5 0.6 0.16 0.12 0.12 0.12\ncircle 0.5 0.6 0.125 0.96 0.95 0.9\ncircle 0.5 0.6 0.09 0.12 0.12 0.12\ncircle 0.5 0.6 0.055 0.96 0.95 0.9\ncircle 0.5 0.6 0.03 0.85 0.15 0.15\ncircle 0.515 0.61 0.009 0.05 0.05 0.05\ncircle 0.49 0.585 0.009 0.05 0.05 0.05\ncircle 0.53 0.575 0.009 0.05 0.05 0.05\ncircle 0.47 0.63 0.009 0.05 0.05 0.05\nrect 0 0 1 0.18 0.34 0.3 0.26\nrect 0 0.15 1 0.18 0.45 0.4 0.34\nellipse 0.24 0.2 0.06 0.035 0.9 0.5 0.15\nellipse 0.36 0.2 0.06 0.035 0.9 0.5 0.15\nrect 0.24 0.215 0.36 0.235 0.2 0.2 0.2", "category": "normal", "redHerring": true, "innocentExplanation": "At a licensed shooting range with a friend."},
+        {"id": "photoHike", "caption": "Mission Peak sunrise", "colour": "#66B3A6", "picture": "grad 0.2 1 1 0.78 0.52 0.52 0.7 0.95\ncircle 0.72 0.44 0.08 1 0.9 0.55\ntri -0.1 0.2 0.45 0.72 0.95 0.2 0.72 0.58 0.32\ntri 0.45 0.2 0.85 0.56 1.25 0.2 0.6 0.5 0.28\nrect 0 0 1 0.22 0.5 0.6 0.28\nline 0.05 0.04 0.3 0.3 0.014 0.82 0.72 0.5\nline 0.3 0.3 0.2 0.45 0.012 0.82 0.72 0.5\nline 0.2 0.45 0.4 0.64 0.01 0.82 0.72 0.5\nrect 0.445 0.71 0.455 0.8 0.3 0.24 0.18\nrect 0.455 0.76 0.5 0.79 0.85 0.2 0.2\ncircle 0.27 0.42 0.018 0.2 0.15 0.12\nrect 0.258 0.33 0.282 0.405 0.25 0.35 0.6\nrect 0.282 0.36 0.296 0.395 0.85 0.4 0.2\nrect 0.26 0.29 0.268 0.33 0.2 0.15 0.12\nrect 0.272 0.29 0.28 0.33 0.2 0.15 0.12", "category": "normal", "redHerring": false},
+        {"id": "photoGoldenGate", "caption": "Golden Gate Bridge", "colour": "#D9734E", "picture": "grad 0.3 1 0.98 0.72 0.5 0.45 0.62 0.88\ncircle 0.14 0.68 0.06 1 0.9 0.6\nrect 0 0 1 0.3 0.18 0.36 0.56\nrect 0 0.12 1 0.125 0.3 0.5 0.7\npoly 4 0.78 0.3 1 0.3 1 0.52 0.88 0.44 0.32 0.44 0.3\nline 0 0.56 0.265 0.86 0.012 0.82 0.3 0.18\nline 0.265 0.86 0.5 0.47 0.012 0.82 0.3 0.18\nline 0.5 0.47 0.705 0.86 0.012 0.82 0.3 0.18\nline 0.705 0.86 1 0.56 0.012 0.82 0.3 0.18\nrect 0.24 0.22 0.29 0.88 0.8 0.27 0.16\nrect 0.68 0.22 0.73 0.88 0.8 0.27 0.16\nrect 0.24 0.6 0.29 0.62 0.62 0.2 0.12\nrect 0.24 0.74 0.29 0.76 0.62 0.2 0.12\nrect 0.68 0.6 0.73 0.62 0.62 0.2 0.12\nrect 0.68 0.74 0.73 0.76 0.62 0.2 0.12\nrect 0 0.36 1 0.395 0.72 0.24 0.14\nline 0.1 0.395 0.1 0.6 0.004 0.82 0.3 0.18\nline 0.4 0.395 0.4 0.58 0.004 0.82 0.3 0.18\nline 0.6 0.395 0.6 0.58 0.004 0.82 0.3 0.18\nline 0.88 0.395 0.88 0.62 0.004 0.82 0.3 0.18", "category": "normal", "redHerring": false},
+        {"id": "photoObaachanHouse", "caption": "Summers at Obaachan's house, Kyoto", "colour": "#C9A27A", "picture": "grad 0.25 1 0.75 0.88 0.98 0.42 0.64 0.93\ncircle 0.5 0.9 0.05 1 0.95 0.7\nrect 0 0 1 0.25 0.42 0.66 0.3\nrect 0.12 0.25 0.155 0.82 0.95 0.95 0.92\nrect 0.12 0.42 0.155 0.435 0.15 0.15 0.15\nrect 0.125 0.58 0.155 0.595 0.15 0.15 0.15\nrect 0.12 0.7 0.145 0.71 0.15 0.15 0.15\ncircle 0.1 0.82 0.07 0.38 0.6 0.24\ncircle 0.17 0.86 0.07 0.42 0.66 0.27\nrect 0.83 0.25 0.865 0.76 0.95 0.95 0.92\nrect 0.83 0.48 0.86 0.495 0.15 0.15 0.15\nrect 0.835 0.63 0.865 0.645 0.15 0.15 0.15\ncircle 0.82 0.78 0.07 0.38 0.6 0.24\ncircle 0.89 0.74 0.06 0.42 0.66 0.27\nrect 0.32 0.25 0.72 0.55 0.66 0.44 0.26\nrect 0.32 0.32 0.72 0.325 0.55 0.35 0.2\nrect 0.32 0.42 0.72 0.425 0.55 0.35 0.2\nrect 0.6 0.62 0.64 0.74 0.5 0.32 0.26\ntri 0.28 0.55 0.76 0.55 0.52 0.74 0.28 0.5 0.36\nrect 0.37 0.34 0.45 0.46 0.95 0.95 0.85\nrect 0.405 0.34 0.415 0.46 0.66 0.44 0.26\nrect 0.59 0.34 0.67 0.46 0.95 0.95 0.85\nrect 0.625 0.34 0.635 0.46 0.66 0.44 0.26\narch 0.49 0.25 0.55 0.43 0.42 0.26 0.16\nrect 0.2 0.25 0.3 0.31 0.85 0.4 0.55\nrect 0.74 0.25 0.8 0.3 0.95 0.8 0.3", "category": "normal", "redHerring": false, "innocentExplanation": "Same house as the photo in her purse."},
+        {"id": "photoKyoto", "caption": "Kyoto temples with Mum", "colour": "#8FBF7A", "picture": "grad 0.2 1 0.98 0.86 0.76 0.62 0.78 0.93\ncircle 0.8 0.8 0.07 1 0.96 0.86\ntri -0.1 0.2 0.3 0.52 0.62 0.2 0.58 0.66 0.72\ntri 0.4 0.2 0.78 0.56 1.1 0.2 0.52 0.6 0.68\nrect 0 0 1 0.2 0.36 0.56 0.32\nrect 0.455 0.2 0.545 0.72 0.6 0.2 0.15\npoly 4 0.3 0.3 0.7 0.3 0.6 0.36 0.4 0.36 0.24 0.18 0.18\npoly 4 0.33 0.43 0.67 0.43 0.59 0.49 0.41 0.49 0.24 0.18 0.18\npoly 4 0.36 0.56 0.64 0.56 0.575 0.61 0.425 0.61 0.24 0.18 0.18\npoly 4 0.39 0.68 0.61 0.68 0.56 0.72 0.44 0.72 0.24 0.18 0.18\nline 0.5 0.72 0.5 0.86 0.012 0.85 0.68 0.3\nrect 0.475 0.2 0.525 0.27 0.25 0.12 0.08\nrect 0.17 0.2 0.19 0.36 0.4 0.25 0.15\ncircle 0.18 0.42 0.09 0.96 0.72 0.82\ncircle 0.12 0.38 0.06 0.94 0.66 0.78\ncircle 0.25 0.38 0.06 0.97 0.76 0.85\nrect 0.8 0.2 0.82 0.32 0.4 0.25 0.15\ncircle 0.81 0.36 0.07 0.96 0.72 0.82", "category": "normal", "redHerring": false},
+        {"id": "photoTokyo", "caption": "Home - Tokyo", "colour": "#3A3366", "picture": "grad 0 1 0.2 0.14 0.34 0.04 0.05 0.14\ncircle 0.82 0.84 0.05 0.96 0.95 0.86\ncircle 0.2 0.9 0.004 1 1 1\ncircle 0.35 0.82 0.004 1 1 1\ncircle 0.62 0.93 0.004 1 1 1\nrect 0 0 0.14 0.42 0.16 0.16 0.24\nrect 0.12 0 0.26 0.58 0.2 0.2 0.3\nrect 0.24 0 0.36 0.36 0.14 0.14 0.22\npoly 4 0.4 0 0.6 0 0.515 0.78 0.485 0.78 0.9 0.32 0.2\nrect 0.44 0.3 0.56 0.34 0.95 0.9 0.85\nrect 0.465 0.52 0.535 0.55 0.95 0.9 0.85\nline 0.5 0.78 0.5 0.88 0.008 0.9 0.32 0.2\nrect 0.62 0 0.74 0.5 0.18 0.18 0.28\nrect 0.72 0 0.86 0.64 0.22 0.2 0.32\nrect 0.86 0 1 0.44 0.15 0.15 0.23\nrect 0.03 0.3 0.05 0.32 1 0.85 0.4\nrect 0.08 0.2 0.1 0.22 1 0.85 0.4\nrect 0.15 0.46 0.17 0.48 1 0.85 0.4\nrect 0.2 0.3 0.22 0.32 1 0.85 0.4\nrect 0.15 0.2 0.17 0.22 1 0.85 0.4\nrect 0.28 0.24 0.3 0.26 1 0.85 0.4\nrect 0.65 0.4 0.67 0.42 1 0.85 0.4\nrect 0.69 0.22 0.71 0.24 1 0.85 0.4\nrect 0.76 0.52 0.78 0.54 1 0.85 0.4\nrect 0.8 0.3 0.82 0.32 1 0.85 0.4\nrect 0.9 0.34 0.92 0.36 1 0.85 0.4\nrect 0.93 0.16 0.95 0.18 1 0.85 0.4", "category": "normal", "redHerring": false},
+        {"id": "photoParents", "caption": "Mum and Dad", "colour": "#B89985", "scene": "parents", "category": "normal", "redHerring": false}
+      ]
+    }
+  },
+  "game": {
+    "_note": "PROPOSED text for the team's systems (anger scale, reactions, ending). Edit freely.",
+    "model": "woman 4",
+    "angerPerPoint": 0.17,
+    "exitLine": "Excuse me, I'm just going to pop to the bathroom. Don't go anywhere!",
+    "breakReactions": [
+      "Oh no! Are you okay?",
+      "Oops! Don't worry, I'm clumsy too.",
+      "Ha! Very smooth.",
+      "Should we tell the waiter, or just pretend that didn't happen?",
+      "That's going on your bill, not mine!"
+    ],
+    "hitReactions": [
+      "Ow! Was that really necessary?!",
+      "Hey! I bruise like a peach, you know!",
+      "Did you seriously just throw that at me?",
+      "Okay, that's not funny anymore!",
+      "Is this how tech CEOs flirt?!"
+    ],
+    "purseCaughtLine": "Is that my PURSE?! Please tell me you weren't going through my things!",
+    "phoneCaughtLine": "Hey! Is that my PHONE?! Those are my private messages!",
+    "goodbye": "Thank you for tonight! I haven't laughed this much in ages. Text me?",
+    "_orderNote": "What she and the waiter say while she orders (speaker Waiter or Jessica), spread over the order time.",
+    "orderLines": [
+      { "speaker": "Waiter", "text": "Good evening! Are you ready to order?" },
+      { "speaker": "Jessica", "text": "I think so! Is there anything you'd recommend?" },
+      { "speaker": "Waiter", "text": "The mushroom risotto is excellent tonight." },
+      { "speaker": "Jessica", "text": "Ooh. Do you have anything a bit spicy?" },
+      { "speaker": "Waiter", "text": "The chef does a lovely chilli prawn linguine." },
+      { "speaker": "Jessica", "text": "Perfect, I'll have that, please!" },
+      { "speaker": "Waiter", "text": "And anything else to drink?" },
+      { "speaker": "Jessica", "text": "Just sparkling water, thank you. I'm driving!" }
+    ],
+    "failure": {
+      "_note": "The newspaper when the date ends badly (she's too angry, or catches you snooping).",
+      "headline": "Tech CEO forced to resign!!!",
+      "subheadline": "Caught cheating on his wife at a dinner date that ended in a slap",
+      "secondStory": "Board names interim chief executive"
+    },
+    "ending": {
+      "briefing": "We've had eyes on your date all evening. We need your call, and we need it now. Is Jessica Brown a foreign spy? If you say she's clean, we stand down and you can see her again.",
+      "winHeadline": "Love at first date!",
+      "winSubheadline": "A tech CEO trusts his gut, keeps the CIA out of it and lands a second date with marketing star Jessica Brown",
+      "loseHeadline": "Tech CEO calls CIA on innocent date!!!",
+      "loseSubheadline": "Agents stormed dinner over a letter from her grandma. She has blocked his number",
+      "loseSecondStory": "CIA apologises to Kyoto grandmother",
+      "winCaption": "Jessica Brown and her date were seen toasting their second date.",
+      "loseCaption": "Agents lead marketing executive Jessica Brown away over a letter from her grandmother."
+    }
+  }
+}
