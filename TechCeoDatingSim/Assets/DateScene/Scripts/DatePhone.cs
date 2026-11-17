@@ -14,6 +14,7 @@ namespace TechCeoDatingSim.DateScene
     /// at. While she's distracted (see <see cref="SetAvailable"/>) you can take it: it glows, and
     /// while you hold it her phone opens up in a panel beside you (her messages, email and
     /// photos, from <see cref="m_Contents"/>). Put it back the way you put her purse back.
+    /// Taking it never makes her angry; she only notices if it isn't back when she's done ordering.
     /// </summary>
     public class DatePhone : MonoBehaviour
     {
@@ -117,6 +118,11 @@ namespace TechCeoDatingSim.DateScene
             rb.interpolation = RigidbodyInterpolation.Interpolate;
             rb.collisionDetectionMode = CollisionDetectionMode.ContinuousSpeculative;
             DateScenePhysics.MakeHoldable(phone, m_WorldScale);
+            // she's turned away while you have it, so taking it (or brushing her hand with it,
+            // putting it back) doesn't make her angry: she only finds out if it isn't back in time
+            // (see DateOrder)
+            if (phone.TryGetComponent(out TableProp prop))
+                prop.PassThroughDate();
             m_PutBack = phone.AddComponent<PutBack>();
             m_PutBack.Setup(m_WorldScale, PropMeshes.phoneBounds.center, m_Font);
             m_PutBack.SetLabels("HER PHONE", "to put it back on the table", "", 0.16f);

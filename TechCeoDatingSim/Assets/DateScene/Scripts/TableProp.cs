@@ -25,6 +25,7 @@ namespace TechCeoDatingSim.DateScene
         bool m_Initialized;
         bool m_Grabbed;
         bool m_Restoring;
+        bool m_PassThroughDate;
 
         void Awake() => Init();
 
@@ -76,6 +77,18 @@ namespace TechCeoDatingSim.DateScene
             SetIgnored(true);
         }
 
+        /// <summary>
+        /// Keeps passing through the date even after it's picked up, and never counts as hitting
+        /// her (her phone: she isn't looking while you have it, and it goes back right beside her hand).
+        /// </summary>
+        public void PassThroughDate()
+        {
+            Init();
+            m_PassThroughDate = true;
+            m_Restoring = false;
+            SetIgnored(true);
+        }
+
         /// <summary>Carries on where the prop this came from (e.g. the plate it fell off) left off.</summary>
         public void ContinueFrom(TableProp source)
         {
@@ -92,6 +105,12 @@ namespace TechCeoDatingSim.DateScene
         void OnGrabbed(SelectEnterEventArgs args)
         {
             m_Grabbed = true;
+            if (m_PassThroughDate)
+            {
+                // again, in case its colliders were switched off and on since (e.g. flying back home)
+                SetIgnored(true);
+                return;
+            }
             m_Restoring = m_Ignored.Count > 0;
         }
 
@@ -109,7 +128,7 @@ namespace TechCeoDatingSim.DateScene
         // point for a hit and two for a hard one, and says something (see ConversationController).
         void OnCollisionEnter(Collision collision)
         {
-            if (!m_Grabbed || Time.time < s_NextHit)
+            if (!m_Grabbed || m_PassThroughDate || Time.time < s_NextHit)
                 return;
             var physics = DateScenePhysics.instance;
             if (physics == null)
