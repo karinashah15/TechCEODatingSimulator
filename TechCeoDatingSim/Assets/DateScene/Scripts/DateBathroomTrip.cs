@@ -179,6 +179,8 @@ namespace TechCeoDatingSim.DateScene
         public bool away { get; private set; }
         /// <summary>True once she's walked away from the table (until she's back).</summary>
         public bool hasLeftTable { get; private set; }
+        /// <summary>True once the date's over and she's getting up to go home (or has gone).</summary>
+        public bool leavingForGood => stage == Stage.LeavingForGood || stage == Stage.Gone;
         /// <summary>The purse she left on her chair (null until she gets up).</summary>
         public GameObject purse => m_Purse;
         /// <summary>Her head (where speech bubbles go), or her root if there's no head bone.</summary>

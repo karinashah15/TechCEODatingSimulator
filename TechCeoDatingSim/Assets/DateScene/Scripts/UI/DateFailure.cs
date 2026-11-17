@@ -63,6 +63,10 @@ namespace TechCeoDatingSim.DateScene.UI
 
         DateAnger Anger => m_Anger != null ? m_Anger : DateAnger.instance;
 
+        // Once she's getting up to go home (the date's over), nothing ends it in failure any more:
+        // her anger doesn't matter, and she never turns back to slap you.
+        bool DateIsOver => m_Date != null && m_Date.leavingForGood;
+
         void OnEnable()
         {
             if (Anger != null)
@@ -80,14 +84,14 @@ namespace TechCeoDatingSim.DateScene.UI
         void Update()
         {
             var anger = Anger;
-            if (!m_Triggered && anger != null && (anger.isFurious || anger.anger >= m_EndAt - 0.001f))
+            if (!m_Triggered && !DateIsOver && anger != null && (anger.isFurious || anger.anger >= m_EndAt - 0.001f))
                 Fail();
         }
 
-        /// <summary>Ends the date in failure (called when her anger bar fills).</summary>
+        /// <summary>Ends the date in failure (called when her anger bar fills). Does nothing once she's left for home.</summary>
         public void Fail()
         {
-            if (m_Triggered)
+            if (m_Triggered || DateIsOver)
                 return;
             m_Triggered = true;
             // she's ended the date (at 9 of 10 points, or caught you): her bar climbs the rest of the
@@ -115,7 +119,7 @@ namespace TechCeoDatingSim.DateScene.UI
         /// </summary>
         public void Caught(string line)
         {
-            if (m_Triggered)
+            if (m_Triggered || DateIsOver)
                 return;
             m_CaughtLine = line ?? "";
             PropSounds.PlayAlert();

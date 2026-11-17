@@ -20,9 +20,19 @@ namespace TechCeoDatingSim.DateScene
 
         public static DateAnger instance { get; private set; }
 
+        bool m_Locked;
+
         /// <summary>Current anger, 0 (calm) to 1 (furious).</summary>
         public float anger => m_Anger;
         public bool isFurious => m_Anger >= 0.999f;
+        /// <summary>True once the date's over: her anger no longer changes (see <see cref="Lock"/>).</summary>
+        public bool isLocked => m_Locked;
+
+        /// <summary>
+        /// The date's over and she's going home: from now on nothing changes her anger (breaking
+        /// things after she's gone doesn't count).
+        /// </summary>
+        public void Lock() => m_Locked = true;
 
         /// <summary>Raised with (previous, current) anger whenever it changes.</summary>
         public event Action<float, float> changed;
@@ -54,6 +64,8 @@ namespace TechCeoDatingSim.DateScene
 
         public void Set(float value)
         {
+            if (m_Locked)
+                return;
             float previous = m_Anger;
             bool wasFurious = isFurious;
             m_Anger = Mathf.Clamp01(value);

@@ -170,6 +170,10 @@ namespace TechCeoDatingSim.DateScene.UI
             // ...takes her things and goes (in her own time: the phone doesn't wait for her to be
             // out of the door)
             stage = Stage.Leaving;
+            // the date's over: nothing you do from here makes her angry (DateFailure also ignores
+            // anger once she's getting up to go, so she never turns back to slap you)
+            if (DateAnger.instance != null)
+                DateAnger.instance.Lock();
             if (m_AngerBar != null)
                 m_AngerBar.Hide();
             if (m_Phone != null && m_Phone.phone != null)
