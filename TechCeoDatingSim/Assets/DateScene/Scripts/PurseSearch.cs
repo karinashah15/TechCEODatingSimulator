@@ -5,6 +5,7 @@ using TechCeoDatingSim.Shared;
 using TMPro;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
+using UnityEngine.XR.Interaction.Toolkit.Filtering;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
@@ -15,6 +16,8 @@ namespace TechCeoDatingSim.DateScene
     /// holding it shuts and opens it again): inside is nothing but a black void. Put your other
     /// hand into the opening (the void glows faintly) and pull that hand's trigger, and the next
     /// thing in the purse comes up out of it and hangs there for you to grab; one thing per pull.
+    /// It's only searched in your hand, and only one hand can hold it (the other is for reaching
+    /// in), so you can pick it up or put it back whenever you like, however much is left in it.
     /// A small label over the purse says what to do while you hold it. What comes out, in order, is the
     /// <see cref="Item"/> list it was set up with; once that's empty, nothing more comes out.
     /// Taking it and putting it back (open or shut: it closes itself as it goes back) is
@@ -167,6 +170,34 @@ namespace TechCeoDatingSim.DateScene
             m_Grab.selectEntered.AddListener(OnGrabbed);
             // once it's back (it shuts itself as it goes), what was taken out of it is gone
             m_PutBack.putBack += OnPutBack;
+
+            // One hand holds it, the other reaches in: while it's in a hand, no other hand can take
+            // hold of it. Otherwise a hand gripping at its mouth for what's coming out (which can't be
+            // taken until it's all the way out) takes hold of the purse too, and then letting go with
+            // the first hand doesn't put it back or set it down, as the other hand still has it.
+            m_Grab.hoverFilters.Add(new XRHoverFilterDelegate((hand, _) => IsFreeFor(hand)));
+            m_Grab.selectFilters.Add(new XRSelectFilterDelegate((hand, _) => IsFreeFor(hand)));
+
+            // A hand going for it measures how close it is from its opening, not from its bottom
+            // (where its origin is), so it's the purse you pick up, not something taken out of it
+            // that's hanging over it or lying on it. (Only for choosing what a hand takes: once
+            // taken, it's held wherever it was grabbed.)
+            var grabPoint = new GameObject("Grab Point").transform;
+            grabPoint.SetParent(transform, false);
+            grabPoint.localPosition = PropMeshes.purseOpening;
+            m_Grab.attachTransform = grabPoint;
+        }
+
+        // nobody's holding it, or this hand already is
+        bool IsFreeFor(IXRInteractor hand)
+        {
+            if (!m_Grab.isSelected)
+                return true;
+            var holders = m_Grab.interactorsSelecting;
+            for (int i = 0; i < holders.Count; i++)
+                if (ReferenceEquals(holders[i], hand))
+                    return true;
+            return false;
         }
 
         void OnDestroy()
@@ -253,8 +284,15 @@ namespace TechCeoDatingSim.DateScene
             PoseHandle();
             UpdateLabel();
 
-            if (m_PutBack.isLocked || !m_PutBack.isAvailable)
+            // It's searched in your hand. Sitting on her chair or the table, a hand at its mouth is
+            // picking it up, not reaching in: its trigger mustn't pop the next thing out (which then
+            // hangs right where your hand is, and is what that hand grabs instead of the purse).
+            if (m_PutBack.isLocked || !m_PutBack.isAvailable || !m_Grab.isSelected)
+            {
+                m_HandInside = false;
+                SetVoidLit(false);
                 return;
+            }
 
             // a hand that isn't holding the purse, put into its mouth, takes the next thing out
             // when its trigger is pulled (one thing per pull)
